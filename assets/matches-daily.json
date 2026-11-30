@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-11-30T02:45:44.000Z",
+ "generated_at": "2026-11-30T14:45:10.000Z",
  "date": "2026-11-30",
  "model": "user-provided",
  "stats": {
-  "total": 47,
-  "withChannel": 47,
+  "total": 54,
+  "withChannel": 54,
   "bySport": {
-   "football": 32,
+   "football": 39,
    "basketball": 15
   },
   "warnings": 0,
@@ -3453,6 +3453,199 @@
    ]
   },
   {
+   "id": "football-20261130-js-el-biar-aso-chlef",
+   "sport": "football",
+   "competitionId": "alg_l1",
+   "tier": "regional",
+   "competition": {
+    "tr": "Cezayir Ligue 1",
+    "en": "Algerian Ligue 1",
+    "de": "Algerische Ligue 1",
+    "es": "Liga de Argelia",
+    "fr": "Ligue 1 Mobilis",
+    "it": "Ligue 1 algerina",
+    "pt": "Liga Argelina",
+    "ar": "الرابطة الجزائرية المحترفة الأولى"
+   },
+   "home": "JS El Biar",
+   "away": "ASO Chlef",
+   "homeNames": {
+    "tr": "JS El Biar",
+    "en": "JS El Biar",
+    "de": "JS El Biar",
+    "es": "JS El Biar",
+    "fr": "JS El Biar",
+    "it": "JS El Biar",
+    "pt": "JS El Biar",
+    "ar": "JS El Biar"
+   },
+   "awayNames": {
+    "tr": "ASO Chlef",
+    "en": "ASO Chlef",
+    "de": "ASO Chlef",
+    "es": "ASO Chlef",
+    "fr": "ASO Chlef",
+    "it": "ASO Chlef",
+    "pt": "ASO Chlef",
+    "ar": "أولمبي الشلف"
+   },
+   "kickoffUtc": "2026-11-30T13:00:00Z",
+   "broadcasts": {
+    "DZ": [
+     "ENTV"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
+   ]
+  },
+  {
+   "id": "football-20261130-us-biskra-mb-rouissat",
+   "sport": "football",
+   "competitionId": "alg_l1",
+   "tier": "regional",
+   "competition": {
+    "tr": "Cezayir Ligue 1",
+    "en": "Algerian Ligue 1",
+    "de": "Algerische Ligue 1",
+    "es": "Liga de Argelia",
+    "fr": "Ligue 1 Mobilis",
+    "it": "Ligue 1 algerina",
+    "pt": "Liga Argelina",
+    "ar": "الرابطة الجزائرية المحترفة الأولى"
+   },
+   "home": "US Biskra",
+   "away": "MB Rouissat",
+   "homeNames": {
+    "tr": "US Biskra",
+    "en": "US Biskra",
+    "de": "US Biskra",
+    "es": "US Biskra",
+    "fr": "US Biskra",
+    "it": "US Biskra",
+    "pt": "US Biskra",
+    "ar": "اتحاد بسكرة"
+   },
+   "awayNames": {
+    "tr": "MB Rouissat",
+    "en": "MB Rouissat",
+    "de": "MB Rouissat",
+    "es": "MB Rouissat",
+    "fr": "MB Rouissat",
+    "it": "MB Rouissat",
+    "pt": "MB Rouissat",
+    "ar": "مستقبل بلدية الرويسات"
+   },
+   "kickoffUtc": "2026-11-30T13:00:00Z",
+   "broadcasts": {
+    "DZ": [
+     "ENTV"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
+   ]
+  },
+  {
+   "id": "football-20261130-usm-khenchela-es-setif",
+   "sport": "football",
+   "competitionId": "alg_l1",
+   "tier": "regional",
+   "competition": {
+    "tr": "Cezayir Ligue 1",
+    "en": "Algerian Ligue 1",
+    "de": "Algerische Ligue 1",
+    "es": "Liga de Argelia",
+    "fr": "Ligue 1 Mobilis",
+    "it": "Ligue 1 algerina",
+    "pt": "Liga Argelina",
+    "ar": "الرابطة الجزائرية المحترفة الأولى"
+   },
+   "home": "USM Khenchela",
+   "away": "ES Setif",
+   "homeNames": {
+    "tr": "USM Khenchela",
+    "en": "USM Khenchela",
+    "de": "USM Khenchela",
+    "es": "USM Khenchela",
+    "fr": "USM Khenchela",
+    "it": "USM Khenchela",
+    "pt": "USM Khenchela",
+    "ar": "اتحاد خنشلة"
+   },
+   "awayNames": {
+    "tr": "ES Setif",
+    "en": "ES Setif",
+    "de": "ES Setif",
+    "es": "ES Setif",
+    "fr": "ES Setif",
+    "it": "ES Setif",
+    "pt": "ES Setif",
+    "ar": "وفاق سطيف"
+   },
+   "kickoffUtc": "2026-11-30T13:00:00Z",
+   "broadcasts": {
+    "DZ": [
+     "ENTV"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
+   ]
+  },
+  {
+   "id": "football-20261130-fk-zemun-fk-radnicki-1923",
+   "sport": "football",
+   "competitionId": "rs_superliga",
+   "tier": "regional",
+   "competition": {
+    "tr": "Sırbistan SuperLiga",
+    "en": "Serbian SuperLiga",
+    "de": "Serbische SuperLiga",
+    "es": "SuperLiga de Serbia",
+    "fr": "SuperLiga serbe",
+    "it": "SuperLiga serba",
+    "pt": "SuperLiga Sérvia",
+    "ar": "الدوري الصربي",
+    "sr": "Superliga Srbije"
+   },
+   "home": "FK Zemun",
+   "away": "FK Radnicki 1923",
+   "homeNames": {
+    "tr": "FK Zemun",
+    "en": "FK Zemun",
+    "de": "FK Zemun",
+    "es": "FK Zemun",
+    "fr": "FK Zemun",
+    "it": "FK Zemun",
+    "pt": "FK Zemun",
+    "ar": "إف ك زيمون"
+   },
+   "awayNames": {
+    "tr": "FK Radnicki 1923",
+    "en": "FK Radnicki 1923",
+    "de": "FK Radnicki 1923",
+    "es": "FK Radnicki 1923",
+    "fr": "FK Radnicki 1923",
+    "it": "FK Radnicki 1923",
+    "pt": "FK Radnicki 1923",
+    "ar": "رادنيكي"
+   },
+   "kickoffUtc": "2026-11-30T13:00:00Z",
+   "broadcasts": {
+    "RS": [
+     "Arena Sport"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
+   ]
+  },
+  {
    "id": "football-20261130-goztepe-trabzonspor",
    "sport": "football",
    "competitionId": "superlig",
@@ -3559,6 +3752,58 @@
     ],
     "DE": [
      "Digiturk Euro"
+    ],
+    "SA": [
+     "beIN Sports MENA 2",
+     "beIN Sports MAX 4"
+    ],
+    "QA": [
+     "beIN Sports MENA 2",
+     "beIN Sports MAX 4"
+    ],
+    "AE": [
+     "beIN Sports MENA 2",
+     "beIN Sports MAX 4"
+    ],
+    "EG": [
+     "beIN Sports MENA 2",
+     "beIN Sports MAX 4"
+    ],
+    "MA": [
+     "beIN Sports MENA 2",
+     "beIN Sports MAX 4"
+    ],
+    "DZ": [
+     "beIN Sports MENA 2",
+     "beIN Sports MAX 4"
+    ],
+    "TN": [
+     "beIN Sports MENA 2",
+     "beIN Sports MAX 4"
+    ],
+    "IQ": [
+     "beIN Sports MENA 2",
+     "beIN Sports MAX 4"
+    ],
+    "JO": [
+     "beIN Sports MENA 2",
+     "beIN Sports MAX 4"
+    ],
+    "OM": [
+     "beIN Sports MENA 2",
+     "beIN Sports MAX 4"
+    ],
+    "LY": [
+     "beIN Sports MENA 2",
+     "beIN Sports MAX 4"
+    ],
+    "KW": [
+     "beIN Sports MENA 2",
+     "beIN Sports MAX 4"
+    ],
+    "BH": [
+     "beIN Sports MENA 2",
+     "beIN Sports MAX 4"
     ]
    },
    "sources": [
@@ -4073,10 +4318,145 @@
     ],
     "DE": [
      "Digiturk Euro"
+    ],
+    "SA": [
+     "beIN Sports MENA 1"
+    ],
+    "QA": [
+     "beIN Sports MENA 1"
+    ],
+    "AE": [
+     "beIN Sports MENA 1"
+    ],
+    "EG": [
+     "beIN Sports MENA 1"
+    ],
+    "DZ": [
+     "beIN Sports MENA 1"
+    ],
+    "TN": [
+     "beIN Sports MENA 1"
+    ],
+    "IQ": [
+     "beIN Sports MENA 1"
+    ],
+    "JO": [
+     "beIN Sports MENA 1"
+    ],
+    "OM": [
+     "beIN Sports MENA 1"
+    ],
+    "LY": [
+     "beIN Sports MENA 1"
+    ],
+    "KW": [
+     "beIN Sports MENA 1"
+    ],
+    "BH": [
+     "beIN Sports MENA 1"
     ]
    },
    "sources": [
     "fotmob"
+   ]
+  },
+  {
+   "id": "football-20261130-lillestroem-hamarkameratene",
+   "sport": "football",
+   "competitionId": "eliteserien",
+   "tier": "regional",
+   "competition": {
+    "tr": "Norveç Eliteserien",
+    "en": "Eliteserien",
+    "de": "Eliteserien",
+    "es": "Eliteserien",
+    "fr": "Eliteserien",
+    "it": "Eliteserien",
+    "pt": "Eliteserien",
+    "ar": "الدوري النرويجي",
+    "nb": "Eliteserien"
+   },
+   "home": "Lillestroem",
+   "away": "Hamarkameratene",
+   "homeNames": {
+    "tr": "Lillestroem",
+    "en": "Lillestroem",
+    "de": "Lillestroem",
+    "es": "Lillestroem",
+    "fr": "Lillestroem",
+    "it": "Lillestroem",
+    "pt": "Lillestroem",
+    "ar": "ليلستروم"
+   },
+   "awayNames": {
+    "tr": "Hamarkameratene",
+    "en": "Hamarkameratene",
+    "de": "Hamarkameratene",
+    "es": "Hamarkameratene",
+    "fr": "Hamarkameratene",
+    "it": "Hamarkameratene",
+    "pt": "Hamarkameratene",
+    "ar": "هاماركاميراتين"
+   },
+   "kickoffUtc": "2026-11-30T18:00:00Z",
+   "broadcasts": {
+    "NO": [
+     "TV 2 Play"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
+   ]
+  },
+  {
+   "id": "football-20261130-universitatea-craiova-dinamo-bucuresti",
+   "sport": "football",
+   "competitionId": "ro_liga1",
+   "tier": "regional",
+   "competition": {
+    "tr": "Romanya SuperLiga",
+    "en": "Romanian SuperLiga",
+    "de": "Rumänische SuperLiga",
+    "es": "SuperLiga de Rumanía",
+    "fr": "SuperLiga roumaine",
+    "it": "SuperLiga rumena",
+    "pt": "SuperLiga Romena",
+    "ar": "الدوري الروماني",
+    "ro": "SuperLiga"
+   },
+   "home": "Universitatea Craiova",
+   "away": "Dinamo Bucuresti",
+   "homeNames": {
+    "tr": "Universitatea Craiova",
+    "en": "Universitatea Craiova",
+    "de": "Universitatea Craiova",
+    "es": "Universitatea Craiova",
+    "fr": "Universitatea Craiova",
+    "it": "Universitatea Craiova",
+    "pt": "Universitatea Craiova",
+    "ar": "يونيفيرسيتاتيا كرايوفا"
+   },
+   "awayNames": {
+    "tr": "Dinamo Bucuresti",
+    "en": "Dinamo Bucuresti",
+    "de": "Dinamo Bucuresti",
+    "es": "Dinamo Bucuresti",
+    "fr": "Dinamo Bucuresti",
+    "it": "Dinamo Bucuresti",
+    "pt": "Dinamo Bucuresti",
+    "ar": "دينامو بوخارست"
+   },
+   "kickoffUtc": "2026-11-30T18:00:00Z",
+   "broadcasts": {
+    "RO": [
+     "Digi Sport",
+     "Prima Sport"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
    ]
   },
   {
@@ -4660,10 +5040,67 @@
     ],
     "ML": [
      "Canal+"
+    ],
+    "KW": [
+     "beIN Sports MENA 2",
+     "TOD TV"
+    ],
+    "BH": [
+     "beIN Sports MENA 2",
+     "TOD TV"
     ]
    },
    "sources": [
     "fotmob"
+   ]
+  },
+  {
+   "id": "football-20261130-ittihad-tanger-hassania-agadir",
+   "sport": "football",
+   "competitionId": "botola",
+   "tier": "regional",
+   "competition": {
+    "tr": "Fas Botola Pro",
+    "en": "Botola Pro",
+    "de": "Botola Pro",
+    "es": "Botola Pro",
+    "fr": "Botola Pro",
+    "it": "Botola Pro",
+    "pt": "Botola Pro",
+    "ar": "البطولة الاحترافية"
+   },
+   "home": "Ittihad Tanger",
+   "away": "Hassania Agadir",
+   "homeNames": {
+    "tr": "Ittihad Tanger",
+    "en": "Ittihad Tanger",
+    "de": "Ittihad Tanger",
+    "es": "Ittihad Tanger",
+    "fr": "Ittihad Tanger",
+    "it": "Ittihad Tanger",
+    "pt": "Ittihad Tanger",
+    "ar": "إتحاد طنجة"
+   },
+   "awayNames": {
+    "tr": "Hassania Agadir",
+    "en": "Hassania Agadir",
+    "de": "Hassania Agadir",
+    "es": "Hassania Agadir",
+    "fr": "Hassania Agadir",
+    "it": "Hassania Agadir",
+    "pt": "Hassania Agadir",
+    "ar": "حسنية أغادير"
+   },
+   "kickoffUtc": "2026-11-30T20:00:00Z",
+   "broadcasts": {
+    "MA": [
+     "SNRT Live",
+     "Arryadia"
+    ]
+   },
+   "sources": [
+    "fotmob",
+    "kooora"
    ]
   },
   {
@@ -4752,6 +5189,65 @@
     ],
     "EC": [
      "Arena Sport 2"
+    ],
+    "AR": [
+     "DGO",
+     "DSports 2"
+    ],
+    "CO": [
+     "DGO",
+     "DSports 2"
+    ],
+    "PE": [
+     "DGO",
+     "DSports 2"
+    ],
+    "CL": [
+     "DGO",
+     "DSports 2"
+    ],
+    "UY": [
+     "DGO",
+     "DSports 2"
+    ],
+    "SA": [
+     "beIN Sports MAX 4"
+    ],
+    "QA": [
+     "beIN Sports MAX 4"
+    ],
+    "AE": [
+     "beIN Sports MAX 4"
+    ],
+    "EG": [
+     "beIN Sports MAX 4"
+    ],
+    "MA": [
+     "beIN Sports MAX 4"
+    ],
+    "DZ": [
+     "beIN Sports MAX 4"
+    ],
+    "TN": [
+     "beIN Sports MAX 4"
+    ],
+    "IQ": [
+     "beIN Sports MAX 4"
+    ],
+    "JO": [
+     "beIN Sports MAX 4"
+    ],
+    "OM": [
+     "beIN Sports MAX 4"
+    ],
+    "LY": [
+     "beIN Sports MAX 4"
+    ],
+    "KW": [
+     "beIN Sports MAX 4"
+    ],
+    "BH": [
+     "beIN Sports MAX 4"
     ]
    },
    "sources": [
