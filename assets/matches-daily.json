@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-03T03:19:54.000Z",
+ "generated_at": "2026-12-03T12:17:11.000Z",
  "date": "2026-12-03",
  "model": "user-provided",
  "stats": {
-  "total": 48,
-  "withChannel": 48,
+  "total": 51,
+  "withChannel": 51,
   "bySport": {
    "basketball": 27,
-   "football": 21
+   "football": 24
   },
   "warnings": 0,
   "searches": 0
@@ -2565,10 +2565,149 @@
     ],
     "US": [
      "Fox Sports"
+    ],
+    "QA": [
+     "Thmanyah"
+    ],
+    "AE": [
+     "Thmanyah"
+    ],
+    "EG": [
+     "Thmanyah"
+    ],
+    "MA": [
+     "Thmanyah"
+    ],
+    "DZ": [
+     "Thmanyah"
+    ],
+    "TN": [
+     "Thmanyah"
+    ],
+    "IQ": [
+     "Thmanyah"
+    ],
+    "JO": [
+     "Thmanyah"
+    ],
+    "OM": [
+     "Thmanyah"
+    ],
+    "LY": [
+     "Thmanyah"
+    ],
+    "KW": [
+     "Thmanyah"
+    ],
+    "BH": [
+     "Thmanyah"
     ]
    },
    "sources": [
     "fotmob"
+   ]
+  },
+  {
+   "id": "football-20261203-al-taawoun-abha",
+   "sport": "football",
+   "competitionId": "saudi_pl",
+   "tier": "global",
+   "competition": {
+    "tr": "Suudi Pro Lig",
+    "en": "Saudi Pro League",
+    "de": "Saudi Pro League",
+    "es": "Liga Profesional Saudí",
+    "fr": "Saudi Pro League",
+    "it": "Saudi Pro League",
+    "pt": "Liga Saudita",
+    "ar": "دوري روشن السعودي"
+   },
+   "home": "Al Taawoun",
+   "away": "Abha",
+   "homeNames": {
+    "tr": "Al-Taawoun",
+    "en": "Al-Taawoun",
+    "de": "Al-Taawoun",
+    "es": "Al-Taawoun",
+    "fr": "Al-Taawoun",
+    "it": "Al-Taawoun",
+    "pt": "Al-Taawoun",
+    "ar": "التعاون"
+   },
+   "awayNames": {
+    "tr": "Abha",
+    "en": "Abha",
+    "de": "Abha",
+    "es": "Abha",
+    "fr": "Abha",
+    "it": "Abha",
+    "pt": "Abha",
+    "ar": "أبها"
+   },
+   "kickoffUtc": "2026-12-03T14:45:00Z",
+   "broadcasts": {
+    "SA": [
+     "Thmanyah"
+    ],
+    "QA": [
+     "Thmanyah"
+    ],
+    "AE": [
+     "Thmanyah"
+    ],
+    "EG": [
+     "Thmanyah"
+    ],
+    "MA": [
+     "Thmanyah"
+    ],
+    "DZ": [
+     "Thmanyah"
+    ],
+    "TN": [
+     "Thmanyah"
+    ],
+    "IQ": [
+     "Thmanyah"
+    ],
+    "JO": [
+     "Thmanyah"
+    ],
+    "OM": [
+     "Thmanyah"
+    ],
+    "LY": [
+     "Thmanyah"
+    ],
+    "KW": [
+     "Thmanyah"
+    ],
+    "BH": [
+     "Thmanyah"
+    ],
+    "TR": [
+     "HT Spor",
+     "S Sport Plus"
+    ],
+    "DE": [
+     "DAZN"
+    ],
+    "AT": [
+     "DAZN"
+    ],
+    "CH": [
+     "DAZN"
+    ],
+    "FR": [
+     "DAZN"
+    ],
+    "US": [
+     "Fox Sports"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
    ]
   },
   {
@@ -2668,6 +2807,9 @@
    "broadcasts": {
     "MA": [
      "Shoof"
+    ],
+    "QA": [
+     "ALKASS Five"
     ]
    },
    "sources": [
@@ -2816,6 +2958,55 @@
    ]
   },
   {
+   "id": "football-20261203-ferencvaros-kispest-honved",
+   "sport": "football",
+   "competitionId": "hu_nb1",
+   "tier": "regional",
+   "competition": {
+    "tr": "Macaristan NB I",
+    "en": "Hungarian NB I",
+    "de": "Ungarische NB I",
+    "es": "NB I de Hungría",
+    "fr": "NB I hongroise",
+    "it": "NB I ungherese",
+    "pt": "NB I da Hungria",
+    "ar": "الدوري المجري",
+    "hu": "NB I"
+   },
+   "home": "Ferencvaros",
+   "away": "Kispest Honved",
+   "homeNames": {
+    "tr": "Ferencváros",
+    "en": "Ferencváros",
+    "de": "Ferencváros",
+    "es": "Ferencváros",
+    "fr": "Ferencváros",
+    "it": "Ferencváros",
+    "pt": "Ferencváros",
+    "ar": "فيرينتسفاروشي"
+   },
+   "awayNames": {
+    "tr": "Kispest Honved",
+    "en": "Kispest Honved",
+    "de": "Kispest Honved",
+    "es": "Kispest Honved",
+    "fr": "Kispest Honved",
+    "it": "Kispest Honved",
+    "pt": "Kispest Honved",
+    "ar": "بودابست هونفيد"
+   },
+   "kickoffUtc": "2026-12-03T16:45:00Z",
+   "broadcasts": {
+    "HU": [
+     "M4 Sport"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
+   ]
+  },
+  {
    "id": "basketball-20261203-cinkarna-celje-nyon",
    "sport": "basketball",
    "competitionId": "eurocup_women",
@@ -2949,11 +3140,60 @@
    "kickoffUtc": "2026-12-03T17:00:00Z",
    "broadcasts": {
     "TR": [
-     "FIBA TV"
+     "TRT Spor Yıldız"
     ]
    },
    "sources": [
     "sporekrani.com"
+   ]
+  },
+  {
+   "id": "football-20261203-rijeka-dinamo-zagreb",
+   "sport": "football",
+   "competitionId": "hnl",
+   "tier": "regional",
+   "competition": {
+    "tr": "Hırvatistan HNL",
+    "en": "Croatian HNL",
+    "de": "Kroatische HNL",
+    "es": "HNL de Croacia",
+    "fr": "HNL croate",
+    "it": "HNL croata",
+    "pt": "HNL da Croácia",
+    "ar": "الدوري الكرواتي",
+    "hr": "SuperSport HNL"
+   },
+   "home": "Rijeka",
+   "away": "Dinamo Zagreb",
+   "homeNames": {
+    "tr": "Rijeka",
+    "en": "Rijeka",
+    "de": "Rijeka",
+    "es": "Rijeka",
+    "fr": "Rijeka",
+    "it": "Rijeka",
+    "pt": "Rijeka",
+    "ar": "رايكا"
+   },
+   "awayNames": {
+    "tr": "Dinamo Zagreb",
+    "en": "Dinamo Zagreb",
+    "de": "Dinamo Zagreb",
+    "es": "Dinamo Zagreb",
+    "fr": "Dinamo Zagreb",
+    "it": "Dinamo Zagreb",
+    "pt": "Dinamo Zagreb",
+    "ar": "دينامو زغرب"
+   },
+   "kickoffUtc": "2026-12-03T17:00:00Z",
+   "broadcasts": {
+    "HR": [
+     "MAXtv"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
    ]
   },
   {
@@ -3129,6 +3369,42 @@
     "SA": [
      "Thmanyah",
      "STC TV"
+    ],
+    "QA": [
+     "Thmanyah"
+    ],
+    "AE": [
+     "Thmanyah"
+    ],
+    "EG": [
+     "Thmanyah"
+    ],
+    "MA": [
+     "Thmanyah"
+    ],
+    "DZ": [
+     "Thmanyah"
+    ],
+    "TN": [
+     "Thmanyah"
+    ],
+    "IQ": [
+     "Thmanyah"
+    ],
+    "JO": [
+     "Thmanyah"
+    ],
+    "OM": [
+     "Thmanyah"
+    ],
+    "LY": [
+     "Thmanyah"
+    ],
+    "KW": [
+     "Thmanyah"
+    ],
+    "BH": [
+     "Thmanyah"
     ]
    },
    "sources": [
@@ -3175,7 +3451,9 @@
    "kickoffUtc": "2026-12-03T17:30:00Z",
    "broadcasts": {
     "TR": [
-     "S Sport Plus"
+     "S Sport Plus",
+     "S Sport 2",
+     "Idman TV"
     ]
    },
    "sources": [
@@ -3269,7 +3547,8 @@
    "kickoffUtc": "2026-12-03T17:45:00Z",
    "broadcasts": {
     "TR": [
-     "S Sport Plus"
+     "S Sport Plus",
+     "S Sport"
     ]
    },
    "sources": [
@@ -3329,6 +3608,45 @@
     "US": [
      "ESPN Select",
      "ESPN Unlimited"
+    ],
+    "SA": [
+     "MBC Shahid"
+    ],
+    "QA": [
+     "MBC Shahid"
+    ],
+    "AE": [
+     "MBC Shahid"
+    ],
+    "EG": [
+     "MBC Shahid"
+    ],
+    "MA": [
+     "MBC Shahid"
+    ],
+    "DZ": [
+     "MBC Shahid"
+    ],
+    "TN": [
+     "MBC Shahid"
+    ],
+    "IQ": [
+     "MBC Shahid"
+    ],
+    "JO": [
+     "MBC Shahid"
+    ],
+    "OM": [
+     "MBC Shahid"
+    ],
+    "LY": [
+     "MBC Shahid"
+    ],
+    "KW": [
+     "MBC Shahid"
+    ],
+    "BH": [
+     "MBC Shahid"
     ]
    },
    "sources": [
@@ -3393,6 +3711,45 @@
     "US": [
      "ESPN Select",
      "ESPN Unlimited"
+    ],
+    "SA": [
+     "MBC Shahid"
+    ],
+    "QA": [
+     "MBC Shahid"
+    ],
+    "AE": [
+     "MBC Shahid"
+    ],
+    "EG": [
+     "MBC Shahid"
+    ],
+    "MA": [
+     "MBC Shahid"
+    ],
+    "DZ": [
+     "MBC Shahid"
+    ],
+    "TN": [
+     "MBC Shahid"
+    ],
+    "IQ": [
+     "MBC Shahid"
+    ],
+    "JO": [
+     "MBC Shahid"
+    ],
+    "OM": [
+     "MBC Shahid"
+    ],
+    "LY": [
+     "MBC Shahid"
+    ],
+    "KW": [
+     "MBC Shahid"
+    ],
+    "BH": [
+     "MBC Shahid"
     ]
    },
    "sources": [
@@ -3674,7 +4031,8 @@
    "kickoffUtc": "2026-12-03T19:45:00Z",
    "broadcasts": {
     "TR": [
-     "S Sport Plus"
+     "S Sport Plus",
+     "S Sport 2"
     ]
    },
    "sources": [
@@ -3908,6 +4266,14 @@
     "GT": [
      "FOX Sports",
      "TNT Sports"
+    ],
+    "KW": [
+     "beIN Sports MENA 1",
+     "TOD TV"
+    ],
+    "BH": [
+     "beIN Sports MENA 1",
+     "TOD TV"
     ]
    },
    "sources": [
@@ -4061,6 +4427,45 @@
      "DSports",
      "DGO",
      "Paramount+"
+    ],
+    "SA": [
+     "MBC Shahid"
+    ],
+    "QA": [
+     "MBC Shahid"
+    ],
+    "AE": [
+     "MBC Shahid"
+    ],
+    "EG": [
+     "MBC Shahid"
+    ],
+    "MA": [
+     "MBC Shahid"
+    ],
+    "DZ": [
+     "MBC Shahid"
+    ],
+    "TN": [
+     "MBC Shahid"
+    ],
+    "IQ": [
+     "MBC Shahid"
+    ],
+    "JO": [
+     "MBC Shahid"
+    ],
+    "OM": [
+     "MBC Shahid"
+    ],
+    "LY": [
+     "MBC Shahid"
+    ],
+    "KW": [
+     "MBC Shahid"
+    ],
+    "BH": [
+     "MBC Shahid"
     ]
    },
    "sources": [
@@ -4118,6 +4523,45 @@
     "US": [
      "ESPN Unlimited",
      "ESPN Select"
+    ],
+    "SA": [
+     "MBC Shahid"
+    ],
+    "QA": [
+     "MBC Shahid"
+    ],
+    "AE": [
+     "MBC Shahid"
+    ],
+    "EG": [
+     "MBC Shahid"
+    ],
+    "MA": [
+     "MBC Shahid"
+    ],
+    "DZ": [
+     "MBC Shahid"
+    ],
+    "TN": [
+     "MBC Shahid"
+    ],
+    "IQ": [
+     "MBC Shahid"
+    ],
+    "JO": [
+     "MBC Shahid"
+    ],
+    "OM": [
+     "MBC Shahid"
+    ],
+    "LY": [
+     "MBC Shahid"
+    ],
+    "KW": [
+     "MBC Shahid"
+    ],
+    "BH": [
+     "MBC Shahid"
     ]
    },
    "sources": [
@@ -4173,6 +4617,45 @@
     "US": [
      "ESPN Unlimited",
      "ESPN Select"
+    ],
+    "SA": [
+     "MBC Shahid"
+    ],
+    "QA": [
+     "MBC Shahid"
+    ],
+    "AE": [
+     "MBC Shahid"
+    ],
+    "EG": [
+     "MBC Shahid"
+    ],
+    "MA": [
+     "MBC Shahid"
+    ],
+    "DZ": [
+     "MBC Shahid"
+    ],
+    "TN": [
+     "MBC Shahid"
+    ],
+    "IQ": [
+     "MBC Shahid"
+    ],
+    "JO": [
+     "MBC Shahid"
+    ],
+    "OM": [
+     "MBC Shahid"
+    ],
+    "LY": [
+     "MBC Shahid"
+    ],
+    "KW": [
+     "MBC Shahid"
+    ],
+    "BH": [
+     "MBC Shahid"
     ]
    },
    "sources": [
@@ -4239,6 +4722,45 @@
     ],
     "MX": [
      "SKY Sports"
+    ],
+    "SA": [
+     "MBC Shahid"
+    ],
+    "QA": [
+     "MBC Shahid"
+    ],
+    "AE": [
+     "MBC Shahid"
+    ],
+    "EG": [
+     "MBC Shahid"
+    ],
+    "MA": [
+     "MBC Shahid"
+    ],
+    "DZ": [
+     "MBC Shahid"
+    ],
+    "TN": [
+     "MBC Shahid"
+    ],
+    "IQ": [
+     "MBC Shahid"
+    ],
+    "JO": [
+     "MBC Shahid"
+    ],
+    "OM": [
+     "MBC Shahid"
+    ],
+    "LY": [
+     "MBC Shahid"
+    ],
+    "KW": [
+     "MBC Shahid"
+    ],
+    "BH": [
+     "MBC Shahid"
     ]
    },
    "sources": [
@@ -4294,6 +4816,45 @@
     "US": [
      "ESPN Select",
      "ESPN Unlimited"
+    ],
+    "SA": [
+     "MBC Shahid"
+    ],
+    "QA": [
+     "MBC Shahid"
+    ],
+    "AE": [
+     "MBC Shahid"
+    ],
+    "EG": [
+     "MBC Shahid"
+    ],
+    "MA": [
+     "MBC Shahid"
+    ],
+    "DZ": [
+     "MBC Shahid"
+    ],
+    "TN": [
+     "MBC Shahid"
+    ],
+    "IQ": [
+     "MBC Shahid"
+    ],
+    "JO": [
+     "MBC Shahid"
+    ],
+    "OM": [
+     "MBC Shahid"
+    ],
+    "LY": [
+     "MBC Shahid"
+    ],
+    "KW": [
+     "MBC Shahid"
+    ],
+    "BH": [
+     "MBC Shahid"
     ]
    },
    "sources": [
@@ -4340,7 +4901,8 @@
    "kickoffUtc": "2026-12-03T20:00:00Z",
    "broadcasts": {
     "TR": [
-     "S Sport Plus"
+     "S Sport Plus",
+     "S Sport"
     ]
    },
    "sources": [
