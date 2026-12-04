@@ -1,14 +1,15 @@
 {
- "generated_at": "2026-12-03T21:00:36.000Z",
+ "generated_at": "2026-12-04T04:55:02.000Z",
  "date": "2026-12-04",
  "model": "user-provided",
  "stats": {
-  "total": 45,
-  "withChannel": 45,
+  "total": 46,
+  "withChannel": 46,
   "bySport": {
    "football": 35,
    "basketball": 8,
-   "motorsport": 2
+   "motorsport": 2,
+   "volleyball": 1
   },
   "warnings": 0,
   "searches": 0
@@ -1197,6 +1198,53 @@
    ]
   },
   {
+   "id": "volleyball-20261204-gaziantep-genclik-spor-toto",
+   "sport": "volleyball",
+   "competitionId": "efeler",
+   "tier": "regional",
+   "competition": {
+    "tr": "Efeler Ligi",
+    "en": "Turkish Men's Volleyball League",
+    "de": "Türkische Volleyball-Liga (Männer)",
+    "es": "Liga turca de voleibol masculino",
+    "fr": "Championnat de Turquie de volley masculin",
+    "it": "Campionato turco di pallavolo maschile",
+    "pt": "Liga Turca de Voleibol Masculino",
+    "ar": "الدوري التركي للكرة الطائرة للرجال"
+   },
+   "home": "Gaziantep Genclik",
+   "away": "Spor Toto",
+   "homeNames": {
+    "tr": "Gaziantep Gençlik",
+    "en": "Gaziantep Gençlik",
+    "de": "Gaziantep Gençlik",
+    "es": "Gaziantep Gençlik",
+    "fr": "Gaziantep Gençlik",
+    "it": "Gaziantep Gençlik",
+    "pt": "Gaziantep Gençlik",
+    "ar": "Gaziantep Gençlik"
+   },
+   "awayNames": {
+    "tr": "Spor Toto SK",
+    "en": "Spor Toto SK",
+    "de": "Spor Toto SK",
+    "es": "Spor Toto SK",
+    "fr": "Spor Toto SK",
+    "it": "Spor Toto SK",
+    "pt": "Spor Toto SK",
+    "ar": "Spor Toto SK"
+   },
+   "kickoffUtc": "2026-12-04T13:30:00Z",
+   "broadcasts": {
+    "TR": [
+     "TRT Spor Yıldız"
+    ]
+   },
+   "sources": [
+    "sporekrani.com"
+   ]
+  },
+  {
    "id": "football-20261204-al-ahli-al-faisaly",
    "sport": "football",
    "competitionId": "saudi_pl",
@@ -1527,9 +1575,7 @@
      "beIN Sports MAX 9 (FR)"
     ],
     "TR": [
-     "beIN Sports 1",
-     "Digiturk Play",
-     "beIN CONNECT"
+     "beIN Sports 1"
     ],
     "BR": [
      "ESPN 4",
@@ -1630,7 +1676,9 @@
    "kickoffUtc": "2026-12-04T17:00:00Z",
    "broadcasts": {
     "TR": [
-     "S Sport Plus"
+     "S Sport Plus",
+     "S Sport",
+     "Idman TV"
     ]
    },
    "sources": [
