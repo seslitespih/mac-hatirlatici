@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-04T04:55:02.000Z",
+ "generated_at": "2026-12-04T10:41:19.000Z",
  "date": "2026-12-04",
  "model": "user-provided",
  "stats": {
-  "total": 46,
-  "withChannel": 46,
+  "total": 52,
+  "withChannel": 52,
   "bySport": {
-   "football": 35,
+   "football": 41,
    "basketball": 8,
    "motorsport": 2,
    "volleyball": 1
@@ -1056,6 +1056,109 @@
    ]
   },
   {
+   "id": "football-20261204-neom-al-kholood",
+   "sport": "football",
+   "competitionId": "saudi_pl",
+   "tier": "global",
+   "competition": {
+    "tr": "Suudi Pro Lig",
+    "en": "Saudi Pro League",
+    "de": "Saudi Pro League",
+    "es": "Liga Profesional Saudí",
+    "fr": "Saudi Pro League",
+    "it": "Saudi Pro League",
+    "pt": "Liga Saudita",
+    "ar": "دوري روشن السعودي"
+   },
+   "home": "Neom",
+   "away": "Al Kholood",
+   "homeNames": {
+    "tr": "Neom",
+    "en": "Neom SC",
+    "de": "Neom SC",
+    "es": "Neom SC",
+    "fr": "Neom SC",
+    "it": "Neom SC",
+    "pt": "Neom SC",
+    "ar": "نيوم"
+   },
+   "awayNames": {
+    "tr": "Al Kholood",
+    "en": "Al Kholood",
+    "de": "Al Kholood",
+    "es": "Al Kholood",
+    "fr": "Al Kholood",
+    "it": "Al Kholood",
+    "pt": "Al Kholood",
+    "ar": "الخلود"
+   },
+   "kickoffUtc": "2026-12-04T12:40:00Z",
+   "broadcasts": {
+    "SA": [
+     "Thmanyah"
+    ],
+    "QA": [
+     "Thmanyah"
+    ],
+    "AE": [
+     "Thmanyah"
+    ],
+    "EG": [
+     "Thmanyah"
+    ],
+    "MA": [
+     "Thmanyah"
+    ],
+    "DZ": [
+     "Thmanyah"
+    ],
+    "TN": [
+     "Thmanyah"
+    ],
+    "IQ": [
+     "Thmanyah"
+    ],
+    "JO": [
+     "Thmanyah"
+    ],
+    "OM": [
+     "Thmanyah"
+    ],
+    "LY": [
+     "Thmanyah"
+    ],
+    "KW": [
+     "Thmanyah"
+    ],
+    "BH": [
+     "Thmanyah"
+    ],
+    "TR": [
+     "HT Spor",
+     "S Sport Plus"
+    ],
+    "DE": [
+     "DAZN"
+    ],
+    "AT": [
+     "DAZN"
+    ],
+    "CH": [
+     "DAZN"
+    ],
+    "FR": [
+     "DAZN"
+    ],
+    "US": [
+     "Fox Sports"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
+   ]
+  },
+  {
    "id": "football-20261204-al-khaleej-al-ittihad",
    "sport": "football",
    "competitionId": "saudi_pl",
@@ -1123,6 +1226,45 @@
     ],
     "US": [
      "Fox Sports"
+    ],
+    "HR": [
+     "Sportklub 1 Croatia"
+    ],
+    "QA": [
+     "Thmanyah"
+    ],
+    "AE": [
+     "Thmanyah"
+    ],
+    "EG": [
+     "Thmanyah"
+    ],
+    "MA": [
+     "Thmanyah"
+    ],
+    "DZ": [
+     "Thmanyah"
+    ],
+    "TN": [
+     "Thmanyah"
+    ],
+    "IQ": [
+     "Thmanyah"
+    ],
+    "JO": [
+     "Thmanyah"
+    ],
+    "OM": [
+     "Thmanyah"
+    ],
+    "LY": [
+     "Thmanyah"
+    ],
+    "KW": [
+     "Thmanyah"
+    ],
+    "BH": [
+     "Thmanyah"
     ]
    },
    "sources": [
@@ -1242,6 +1384,106 @@
    },
    "sources": [
     "sporekrani.com"
+   ]
+  },
+  {
+   "id": "football-20261204-us-biskra-usm-khenchela",
+   "sport": "football",
+   "competitionId": "alg_l1",
+   "tier": "regional",
+   "competition": {
+    "tr": "Cezayir Ligue 1",
+    "en": "Algerian Ligue 1",
+    "de": "Algerische Ligue 1",
+    "es": "Liga de Argelia",
+    "fr": "Ligue 1 Mobilis",
+    "it": "Ligue 1 algerina",
+    "pt": "Liga Argelina",
+    "ar": "الرابطة الجزائرية المحترفة الأولى"
+   },
+   "home": "US Biskra",
+   "away": "USM Khenchela",
+   "homeNames": {
+    "tr": "US Biskra",
+    "en": "US Biskra",
+    "de": "US Biskra",
+    "es": "US Biskra",
+    "fr": "US Biskra",
+    "it": "US Biskra",
+    "pt": "US Biskra",
+    "ar": "اتحاد بسكرة"
+   },
+   "awayNames": {
+    "tr": "USM Khenchela",
+    "en": "USM Khenchela",
+    "de": "USM Khenchela",
+    "es": "USM Khenchela",
+    "fr": "USM Khenchela",
+    "it": "USM Khenchela",
+    "pt": "USM Khenchela",
+    "ar": "اتحاد خنشلة"
+   },
+   "kickoffUtc": "2026-12-04T14:30:00Z",
+   "broadcasts": {
+    "DZ": [
+     "ENTV"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
+   ]
+  },
+  {
+   "id": "football-20261204-zira-sabah",
+   "sport": "football",
+   "competitionId": "aze_pl",
+   "tier": "regional",
+   "competition": {
+    "tr": "Azerbaycan Premyer Liqası",
+    "en": "Azerbaijan Premier League",
+    "de": "Aserbaidschanische Premier League",
+    "es": "Liga Premier de Azerbaiyán",
+    "fr": "Premier League azerbaïdjanaise",
+    "it": "Premier League azera",
+    "pt": "Primeira Liga do Azerbaijão",
+    "ar": "الدوري الأذربيجاني الممتاز"
+   },
+   "home": "Zira",
+   "away": "Sabah",
+   "homeNames": {
+    "tr": "Zira",
+    "en": "Zira",
+    "de": "Zira",
+    "es": "Zira",
+    "fr": "Zira",
+    "it": "Zira",
+    "pt": "Zira",
+    "ar": "زيره"
+   },
+   "awayNames": {
+    "tr": "Sabah",
+    "en": "Sabah FK",
+    "de": "Sabah FK",
+    "es": "Sabah FK",
+    "fr": "Sabah FK",
+    "it": "Sabah FK",
+    "pt": "Sabah FK",
+    "ar": "صباح"
+   },
+   "kickoffUtc": "2026-12-04T15:00:00Z",
+   "broadcasts": {
+    "TR": [
+     "Idman TV"
+    ],
+    "AZ": [
+     "CBC Sport",
+     "Idman TV"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
    ]
   },
   {
@@ -1378,6 +1620,42 @@
     "SA": [
      "Thmanyah",
      "STC TV"
+    ],
+    "QA": [
+     "Thmanyah"
+    ],
+    "AE": [
+     "Thmanyah"
+    ],
+    "EG": [
+     "Thmanyah"
+    ],
+    "MA": [
+     "Thmanyah"
+    ],
+    "DZ": [
+     "Thmanyah"
+    ],
+    "TN": [
+     "Thmanyah"
+    ],
+    "IQ": [
+     "Thmanyah"
+    ],
+    "JO": [
+     "Thmanyah"
+    ],
+    "OM": [
+     "Thmanyah"
+    ],
+    "LY": [
+     "Thmanyah"
+    ],
+    "KW": [
+     "Thmanyah"
+    ],
+    "BH": [
+     "Thmanyah"
     ]
    },
    "sources": [
@@ -1478,6 +1756,102 @@
    },
    "sources": [
     "fotmob"
+   ]
+  },
+  {
+   "id": "football-20261204-es-setif-js-el-biar",
+   "sport": "football",
+   "competitionId": "alg_l1",
+   "tier": "regional",
+   "competition": {
+    "tr": "Cezayir Ligue 1",
+    "en": "Algerian Ligue 1",
+    "de": "Algerische Ligue 1",
+    "es": "Liga de Argelia",
+    "fr": "Ligue 1 Mobilis",
+    "it": "Ligue 1 algerina",
+    "pt": "Liga Argelina",
+    "ar": "الرابطة الجزائرية المحترفة الأولى"
+   },
+   "home": "ES Setif",
+   "away": "JS El Biar",
+   "homeNames": {
+    "tr": "ES Setif",
+    "en": "ES Setif",
+    "de": "ES Setif",
+    "es": "ES Setif",
+    "fr": "ES Setif",
+    "it": "ES Setif",
+    "pt": "ES Setif",
+    "ar": "وفاق سطيف"
+   },
+   "awayNames": {
+    "tr": "JS El Biar",
+    "en": "JS El Biar",
+    "de": "JS El Biar",
+    "es": "JS El Biar",
+    "fr": "JS El Biar",
+    "it": "JS El Biar",
+    "pt": "JS El Biar",
+    "ar": "JS El Biar"
+   },
+   "kickoffUtc": "2026-12-04T16:45:00Z",
+   "broadcasts": {
+    "DZ": [
+     "ENTV"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
+   ]
+  },
+  {
+   "id": "football-20261204-mb-rouissat-cs-constantine",
+   "sport": "football",
+   "competitionId": "alg_l1",
+   "tier": "regional",
+   "competition": {
+    "tr": "Cezayir Ligue 1",
+    "en": "Algerian Ligue 1",
+    "de": "Algerische Ligue 1",
+    "es": "Liga de Argelia",
+    "fr": "Ligue 1 Mobilis",
+    "it": "Ligue 1 algerina",
+    "pt": "Liga Argelina",
+    "ar": "الرابطة الجزائرية المحترفة الأولى"
+   },
+   "home": "MB Rouissat",
+   "away": "CS Constantine",
+   "homeNames": {
+    "tr": "MB Rouissat",
+    "en": "MB Rouissat",
+    "de": "MB Rouissat",
+    "es": "MB Rouissat",
+    "fr": "MB Rouissat",
+    "it": "MB Rouissat",
+    "pt": "MB Rouissat",
+    "ar": "مستقبل بلدية الرويسات"
+   },
+   "awayNames": {
+    "tr": "CS Constantine",
+    "en": "CS Constantine",
+    "de": "CS Constantine",
+    "es": "CS Constantine",
+    "fr": "CS Constantine",
+    "it": "CS Constantine",
+    "pt": "CS Constantine",
+    "ar": "شباب قسنطينة"
+   },
+   "kickoffUtc": "2026-12-04T16:45:00Z",
+   "broadcasts": {
+    "DZ": [
+     "ENTV"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
    ]
   },
   {
@@ -1630,6 +2004,61 @@
     ],
     "DE": [
      "Digiturk Euro"
+    ],
+    "EC": [
+     "Disney+ Premium"
+    ],
+    "SA": [
+     "beIN Sports MENA 1",
+     "beIN Sports MAX 9"
+    ],
+    "QA": [
+     "beIN Sports MENA 1",
+     "beIN Sports MAX 9"
+    ],
+    "AE": [
+     "beIN Sports MENA 1",
+     "beIN Sports MAX 9"
+    ],
+    "EG": [
+     "beIN Sports MENA 1",
+     "beIN Sports MAX 9"
+    ],
+    "MA": [
+     "beIN Sports MENA 1",
+     "beIN Sports MAX 9"
+    ],
+    "DZ": [
+     "beIN Sports MENA 1",
+     "beIN Sports MAX 9"
+    ],
+    "TN": [
+     "beIN Sports MENA 1",
+     "beIN Sports MAX 9"
+    ],
+    "IQ": [
+     "beIN Sports MENA 1",
+     "beIN Sports MAX 9"
+    ],
+    "JO": [
+     "beIN Sports MENA 1",
+     "beIN Sports MAX 9"
+    ],
+    "OM": [
+     "beIN Sports MENA 1",
+     "beIN Sports MAX 9"
+    ],
+    "LY": [
+     "beIN Sports MENA 1",
+     "beIN Sports MAX 9"
+    ],
+    "KW": [
+     "beIN Sports MENA 1",
+     "beIN Sports MAX 9"
+    ],
+    "BH": [
+     "beIN Sports MENA 1",
+     "beIN Sports MAX 9"
     ]
    },
    "sources": [
@@ -1789,6 +2218,45 @@
     ],
     "PY": [
      "Disney+ Premium"
+    ],
+    "SA": [
+     "MBC Shahid"
+    ],
+    "QA": [
+     "MBC Shahid"
+    ],
+    "AE": [
+     "MBC Shahid"
+    ],
+    "EG": [
+     "MBC Shahid"
+    ],
+    "MA": [
+     "MBC Shahid"
+    ],
+    "DZ": [
+     "MBC Shahid"
+    ],
+    "TN": [
+     "MBC Shahid"
+    ],
+    "IQ": [
+     "MBC Shahid"
+    ],
+    "JO": [
+     "MBC Shahid"
+    ],
+    "OM": [
+     "MBC Shahid"
+    ],
+    "LY": [
+     "MBC Shahid"
+    ],
+    "KW": [
+     "MBC Shahid"
+    ],
+    "BH": [
+     "MBC Shahid"
     ]
    },
    "sources": [
@@ -2019,6 +2487,45 @@
     "SA": [
      "Thmanyah",
      "STC TV"
+    ],
+    "EC": [
+     "Somos FOX YouTube"
+    ],
+    "QA": [
+     "Thmanyah"
+    ],
+    "AE": [
+     "Thmanyah"
+    ],
+    "EG": [
+     "Thmanyah"
+    ],
+    "MA": [
+     "Thmanyah"
+    ],
+    "DZ": [
+     "Thmanyah"
+    ],
+    "TN": [
+     "Thmanyah"
+    ],
+    "IQ": [
+     "Thmanyah"
+    ],
+    "JO": [
+     "Thmanyah"
+    ],
+    "OM": [
+     "Thmanyah"
+    ],
+    "LY": [
+     "Thmanyah"
+    ],
+    "KW": [
+     "Thmanyah"
+    ],
+    "BH": [
+     "Thmanyah"
     ]
    },
    "sources": [
@@ -2169,6 +2676,56 @@
    ]
   },
   {
+   "id": "football-20261204-fcv-farul-constanta-fc-fcsb",
+   "sport": "football",
+   "competitionId": "ro_liga1",
+   "tier": "regional",
+   "competition": {
+    "tr": "Romanya SuperLiga",
+    "en": "Romanian SuperLiga",
+    "de": "Rumänische SuperLiga",
+    "es": "SuperLiga de Rumanía",
+    "fr": "SuperLiga roumaine",
+    "it": "SuperLiga rumena",
+    "pt": "SuperLiga Romena",
+    "ar": "الدوري الروماني",
+    "ro": "SuperLiga"
+   },
+   "home": "FCV Farul Constanta",
+   "away": "FC FCSB",
+   "homeNames": {
+    "tr": "FCV Farul Constanta",
+    "en": "FCV Farul Constanta",
+    "de": "FCV Farul Constanta",
+    "es": "FCV Farul Constanta",
+    "fr": "FCV Farul Constanta",
+    "it": "FCV Farul Constanta",
+    "pt": "FCV Farul Constanta",
+    "ar": "إف سي فيتورول كونستانتا"
+   },
+   "awayNames": {
+    "tr": "FC FCSB",
+    "en": "FC FCSB",
+    "de": "FC FCSB",
+    "es": "FC FCSB",
+    "fr": "FC FCSB",
+    "it": "FC FCSB",
+    "pt": "FC FCSB",
+    "ar": "ستياوا بوخارست"
+   },
+   "kickoffUtc": "2026-12-04T18:00:00Z",
+   "broadcasts": {
+    "RO": [
+     "Digi Sport",
+     "Prima Sport"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
+   ]
+  },
+  {
    "id": "football-20261204-altach-salzburg",
    "sport": "football",
    "competitionId": "aut_bundesliga",
@@ -2309,6 +2866,45 @@
    "broadcasts": {
     "FR": [
      "beIN Sports MAX 7 (FR)"
+    ],
+    "SA": [
+     "beIN Sports MAX 7"
+    ],
+    "QA": [
+     "beIN Sports MAX 7"
+    ],
+    "AE": [
+     "beIN Sports MAX 7"
+    ],
+    "EG": [
+     "beIN Sports MAX 7"
+    ],
+    "MA": [
+     "beIN Sports MAX 7"
+    ],
+    "DZ": [
+     "beIN Sports MAX 7"
+    ],
+    "TN": [
+     "beIN Sports MAX 7"
+    ],
+    "IQ": [
+     "beIN Sports MAX 7"
+    ],
+    "JO": [
+     "beIN Sports MAX 7"
+    ],
+    "OM": [
+     "beIN Sports MAX 7"
+    ],
+    "LY": [
+     "beIN Sports MAX 7"
+    ],
+    "KW": [
+     "beIN Sports MAX 7"
+    ],
+    "BH": [
+     "beIN Sports MAX 7"
     ]
    },
    "sources": [
@@ -2403,6 +2999,45 @@
    "broadcasts": {
     "FR": [
      "beIN Sports MAX 6 (FR)"
+    ],
+    "SA": [
+     "beIN Sports MAX 6"
+    ],
+    "QA": [
+     "beIN Sports MAX 6"
+    ],
+    "AE": [
+     "beIN Sports MAX 6"
+    ],
+    "EG": [
+     "beIN Sports MAX 6"
+    ],
+    "MA": [
+     "beIN Sports MAX 6"
+    ],
+    "DZ": [
+     "beIN Sports MAX 6"
+    ],
+    "TN": [
+     "beIN Sports MAX 6"
+    ],
+    "IQ": [
+     "beIN Sports MAX 6"
+    ],
+    "JO": [
+     "beIN Sports MAX 6"
+    ],
+    "OM": [
+     "beIN Sports MAX 6"
+    ],
+    "LY": [
+     "beIN Sports MAX 6"
+    ],
+    "KW": [
+     "beIN Sports MAX 6"
+    ],
+    "BH": [
+     "beIN Sports MAX 6"
     ]
    },
    "sources": [
@@ -2450,6 +3085,45 @@
    "broadcasts": {
     "FR": [
      "beIN Sports MAX 4 (FR)"
+    ],
+    "SA": [
+     "beIN Sports MAX 4"
+    ],
+    "QA": [
+     "beIN Sports MAX 4"
+    ],
+    "AE": [
+     "beIN Sports MAX 4"
+    ],
+    "EG": [
+     "beIN Sports MAX 4"
+    ],
+    "MA": [
+     "beIN Sports MAX 4"
+    ],
+    "DZ": [
+     "beIN Sports MAX 4"
+    ],
+    "TN": [
+     "beIN Sports MAX 4"
+    ],
+    "IQ": [
+     "beIN Sports MAX 4"
+    ],
+    "JO": [
+     "beIN Sports MAX 4"
+    ],
+    "OM": [
+     "beIN Sports MAX 4"
+    ],
+    "LY": [
+     "beIN Sports MAX 4"
+    ],
+    "KW": [
+     "beIN Sports MAX 4"
+    ],
+    "BH": [
+     "beIN Sports MAX 4"
     ]
    },
    "sources": [
@@ -2497,6 +3171,45 @@
    "broadcasts": {
     "FR": [
      "beIN Sports MAX 5 (FR)"
+    ],
+    "SA": [
+     "beIN Sports MAX 5"
+    ],
+    "QA": [
+     "beIN Sports MAX 5"
+    ],
+    "AE": [
+     "beIN Sports MAX 5"
+    ],
+    "EG": [
+     "beIN Sports MAX 5"
+    ],
+    "MA": [
+     "beIN Sports MAX 5"
+    ],
+    "DZ": [
+     "beIN Sports MAX 5"
+    ],
+    "TN": [
+     "beIN Sports MAX 5"
+    ],
+    "IQ": [
+     "beIN Sports MAX 5"
+    ],
+    "JO": [
+     "beIN Sports MAX 5"
+    ],
+    "OM": [
+     "beIN Sports MAX 5"
+    ],
+    "LY": [
+     "beIN Sports MAX 5"
+    ],
+    "KW": [
+     "beIN Sports MAX 5"
+    ],
+    "BH": [
+     "beIN Sports MAX 5"
     ]
    },
    "sources": [
@@ -2586,6 +3299,42 @@
     ],
     "EC": [
      "Nova Sport 1"
+    ],
+    "SA": [
+     "beIN Sports MENA 5"
+    ],
+    "QA": [
+     "beIN Sports MENA 5"
+    ],
+    "AE": [
+     "beIN Sports MENA 5"
+    ],
+    "EG": [
+     "beIN Sports MENA 5"
+    ],
+    "DZ": [
+     "beIN Sports MENA 5"
+    ],
+    "TN": [
+     "beIN Sports MENA 5"
+    ],
+    "IQ": [
+     "beIN Sports MENA 5"
+    ],
+    "JO": [
+     "beIN Sports MENA 5"
+    ],
+    "OM": [
+     "beIN Sports MENA 5"
+    ],
+    "LY": [
+     "beIN Sports MENA 5"
+    ],
+    "KW": [
+     "beIN Sports MENA 5"
+    ],
+    "BH": [
+     "beIN Sports MENA 5"
     ]
    },
    "sources": [
@@ -2646,6 +3395,54 @@
     ],
     "MA": [
      "beIN Sports 2"
+    ],
+    "SA": [
+     "beIN Sports MENA 2",
+     "TOD TV"
+    ],
+    "QA": [
+     "beIN Sports MENA 2",
+     "TOD TV"
+    ],
+    "AE": [
+     "beIN Sports MENA 2",
+     "TOD TV"
+    ],
+    "EG": [
+     "beIN Sports MENA 2",
+     "TOD TV"
+    ],
+    "DZ": [
+     "beIN Sports MENA 2",
+     "TOD TV"
+    ],
+    "TN": [
+     "beIN Sports MENA 2",
+     "TOD TV"
+    ],
+    "IQ": [
+     "beIN Sports MENA 2",
+     "TOD TV"
+    ],
+    "JO": [
+     "beIN Sports MENA 2",
+     "TOD TV"
+    ],
+    "OM": [
+     "beIN Sports MENA 2",
+     "TOD TV"
+    ],
+    "LY": [
+     "beIN Sports MENA 2",
+     "TOD TV"
+    ],
+    "KW": [
+     "beIN Sports MENA 2",
+     "TOD TV"
+    ],
+    "BH": [
+     "beIN Sports MENA 2",
+     "TOD TV"
     ]
    },
    "sources": [
@@ -2898,6 +3695,42 @@
     "PY": [
      "ESPN",
      "Disney+ Premium"
+    ],
+    "SA": [
+     "MBC Shahid"
+    ],
+    "QA": [
+     "MBC Shahid"
+    ],
+    "AE": [
+     "MBC Shahid"
+    ],
+    "EG": [
+     "MBC Shahid"
+    ],
+    "DZ": [
+     "MBC Shahid"
+    ],
+    "TN": [
+     "MBC Shahid"
+    ],
+    "IQ": [
+     "MBC Shahid"
+    ],
+    "JO": [
+     "MBC Shahid"
+    ],
+    "OM": [
+     "MBC Shahid"
+    ],
+    "LY": [
+     "MBC Shahid"
+    ],
+    "KW": [
+     "MBC Shahid"
+    ],
+    "BH": [
+     "MBC Shahid"
     ]
    },
    "sources": [
@@ -3473,6 +4306,14 @@
     ],
     "ML": [
      "Canal+"
+    ],
+    "KW": [
+     "beIN Sports MENA 1",
+     "TOD TV"
+    ],
+    "BH": [
+     "beIN Sports MENA 1",
+     "TOD TV"
     ]
    },
    "sources": [
@@ -3582,6 +4423,72 @@
     ],
     "EC": [
      "Nova Sport 6"
+    ],
+    "CO": [
+     "Disney+ Premium"
+    ],
+    "MX": [
+     "Disney+ Premium"
+    ],
+    "CL": [
+     "Disney+ Premium"
+    ],
+    "UY": [
+     "Disney+ Premium"
+    ],
+    "PE": [
+     "Disney+ Premium"
+    ],
+    "PY": [
+     "Disney+ Premium"
+    ],
+    "SA": [
+     "beIN Sports MENA 4",
+     "TOD TV"
+    ],
+    "QA": [
+     "beIN Sports MENA 4",
+     "TOD TV"
+    ],
+    "AE": [
+     "beIN Sports MENA 4",
+     "TOD TV"
+    ],
+    "EG": [
+     "beIN Sports MENA 4",
+     "TOD TV"
+    ],
+    "DZ": [
+     "beIN Sports MENA 4",
+     "TOD TV"
+    ],
+    "TN": [
+     "beIN Sports MENA 4",
+     "TOD TV"
+    ],
+    "IQ": [
+     "beIN Sports MENA 4",
+     "TOD TV"
+    ],
+    "JO": [
+     "beIN Sports MENA 4",
+     "TOD TV"
+    ],
+    "OM": [
+     "beIN Sports MENA 4",
+     "TOD TV"
+    ],
+    "LY": [
+     "beIN Sports MENA 4",
+     "TOD TV"
+    ],
+    "KW": [
+     "beIN Sports MENA 4",
+     "TOD TV"
+    ],
+    "BH": [
+     "beIN Sports MENA 4",
+     "TOD TV"
     ]
    },
    "sources": [
@@ -3786,6 +4693,12 @@
     ],
     "ML": [
      "Canal+"
+    ],
+    "KW": [
+     "beIN Sports MENA 3"
+    ],
+    "BH": [
+     "beIN Sports MENA 3"
     ]
    },
    "sources": [
