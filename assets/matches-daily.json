@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-04T22:17:59.000Z",
+ "generated_at": "2026-12-05T02:56:56.000Z",
  "date": "2026-12-05",
  "model": "user-provided",
  "stats": {
-  "total": 121,
-  "withChannel": 121,
+  "total": 123,
+  "withChannel": 123,
   "bySport": {
    "football": 103,
-   "basketball": 10,
+   "basketball": 12,
    "motorsport": 2,
    "volleyball": 6
   },
@@ -1158,6 +1158,7 @@
    "kickoffUtc": "2026-12-05T11:00:00Z",
    "broadcasts": {
     "TR": [
+     "FB TV",
      "TBF TV Youtube"
     ]
    },
@@ -2473,6 +2474,9 @@
     ],
     "GH": [
      "Sporty TV"
+    ],
+    "MX": [
+     "SKY Sports"
     ]
    },
    "sources": [
@@ -5844,6 +5848,9 @@
      "DAZN",
      "LaLiga TV M2",
      "LALIGA TV Hypermotion"
+    ],
+    "MX": [
+     "SKY Sports"
     ]
    },
    "sources": [
@@ -7093,6 +7100,54 @@
    ]
   },
   {
+   "id": "basketball-20261205-lleida-iberostar-tenerife",
+   "sport": "basketball",
+   "competitionId": "acb",
+   "tier": "regional",
+   "competition": {
+    "tr": "İspanya Basketbol Ligi",
+    "en": "Spanish ACB League",
+    "de": "Spanische ACB-Liga",
+    "es": "Liga Endesa",
+    "fr": "Championnat d'Espagne de basket",
+    "it": "Lega spagnola di basket",
+    "pt": "Liga espanhola de basquetebol",
+    "ar": "الدوري الإسباني لكرة السلة"
+   },
+   "home": "Lleida",
+   "away": "Iberostar Tenerife",
+   "homeNames": {
+    "tr": "Lleida",
+    "en": "Lleida",
+    "de": "Lleida",
+    "es": "Lleida",
+    "fr": "Lleida",
+    "it": "Lleida",
+    "pt": "Lleida",
+    "ar": "Lleida"
+   },
+   "awayNames": {
+    "tr": "Iberostar Tenerife",
+    "en": "Iberostar Tenerife",
+    "de": "Iberostar Tenerife",
+    "es": "Iberostar Tenerife",
+    "fr": "Iberostar Tenerife",
+    "it": "Iberostar Tenerife",
+    "pt": "Iberostar Tenerife",
+    "ar": "Iberostar Tenerife"
+   },
+   "kickoffUtc": "2026-12-05T17:00:00Z",
+   "broadcasts": {
+    "TR": [
+     "Spor Smart",
+     "Smart Spor HD"
+    ]
+   },
+   "sources": [
+    "sporekrani.com"
+   ]
+  },
+  {
    "id": "football-20261205-dover-leicester-city",
    "sport": "football",
    "competitionId": "fa_cup",
@@ -7739,6 +7794,9 @@
      "DAZN",
      "LaLiga TV M2",
      "LALIGA TV Hypermotion"
+    ],
+    "MX": [
+     "SKY Sports"
     ]
    },
    "sources": [
@@ -10022,6 +10080,9 @@
     "US": [
      "ESPN Unlimited",
      "ESPN Select"
+    ],
+    "MX": [
+     "SKY Sports"
     ]
    },
    "sources": [
@@ -10108,6 +10169,54 @@
    },
    "sources": [
     "fotmob"
+   ]
+  },
+  {
+   "id": "basketball-20261205-zaragoza-breogan",
+   "sport": "basketball",
+   "competitionId": "acb",
+   "tier": "regional",
+   "competition": {
+    "tr": "İspanya Basketbol Ligi",
+    "en": "Spanish ACB League",
+    "de": "Spanische ACB-Liga",
+    "es": "Liga Endesa",
+    "fr": "Championnat d'Espagne de basket",
+    "it": "Lega spagnola di basket",
+    "pt": "Liga espanhola de basquetebol",
+    "ar": "الدوري الإسباني لكرة السلة"
+   },
+   "home": "Zaragoza",
+   "away": "Breogan",
+   "homeNames": {
+    "tr": "Zaragoza",
+    "en": "Zaragoza",
+    "de": "Zaragoza",
+    "es": "Zaragoza",
+    "fr": "Zaragoza",
+    "it": "Zaragoza",
+    "pt": "Zaragoza",
+    "ar": "Zaragoza"
+   },
+   "awayNames": {
+    "tr": "Breogan",
+    "en": "Breogan",
+    "de": "Breogan",
+    "es": "Breogan",
+    "fr": "Breogan",
+    "it": "Breogan",
+    "pt": "Breogan",
+    "ar": "Breogan"
+   },
+   "kickoffUtc": "2026-12-05T20:00:00Z",
+   "broadcasts": {
+    "TR": [
+     "Spor Smart",
+     "Smart Spor HD"
+    ]
+   },
+   "sources": [
+    "sporekrani.com"
    ]
   },
   {
