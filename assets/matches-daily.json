@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-07T02:38:32.000Z",
+ "generated_at": "2026-12-07T14:29:03.000Z",
  "date": "2026-12-07",
  "model": "user-provided",
  "stats": {
-  "total": 50,
-  "withChannel": 50,
+  "total": 57,
+  "withChannel": 57,
   "bySport": {
-   "football": 38,
+   "football": 45,
    "basketball": 11,
    "volleyball": 1
   },
@@ -2499,6 +2499,58 @@
    ]
   },
   {
+   "id": "football-20261207-araz-pfk-qarabag-fk",
+   "sport": "football",
+   "competitionId": "aze_pl",
+   "tier": "regional",
+   "competition": {
+    "tr": "Azerbaycan Premyer Liqası",
+    "en": "Azerbaijan Premier League",
+    "de": "Aserbaidschanische Premier League",
+    "es": "Liga Premier de Azerbaiyán",
+    "fr": "Premier League azerbaïdjanaise",
+    "it": "Premier League azera",
+    "pt": "Primeira Liga do Azerbaijão",
+    "ar": "الدوري الأذربيجاني الممتاز"
+   },
+   "home": "Araz PFK",
+   "away": "Qarabag FK",
+   "homeNames": {
+    "tr": "Araz PFK",
+    "en": "Araz PFK",
+    "de": "Araz PFK",
+    "es": "Araz PFK",
+    "fr": "Araz PFK",
+    "it": "Araz PFK",
+    "pt": "Araz PFK",
+    "ar": "اراز"
+   },
+   "awayNames": {
+    "tr": "Qarabag FK",
+    "en": "Qarabag FK",
+    "de": "Qarabag FK",
+    "es": "Qarabag FK",
+    "fr": "Qarabag FK",
+    "it": "Qarabag FK",
+    "pt": "Qarabag FK",
+    "ar": "كاراباج"
+   },
+   "kickoffUtc": "2026-12-07T10:30:00Z",
+   "broadcasts": {
+    "TR": [
+     "Idman TV"
+    ],
+    "AZ": [
+     "CBC Sport",
+     "Idman TV"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
+   ]
+  },
+  {
    "id": "football-20261207-zorya-kudrivka",
    "sport": "football",
    "competitionId": "ukr_pl",
@@ -2592,6 +2644,55 @@
    },
    "sources": [
     "fotmob"
+   ]
+  },
+  {
+   "id": "football-20261207-radnicki-nis-fk-imt-beograd",
+   "sport": "football",
+   "competitionId": "rs_superliga",
+   "tier": "regional",
+   "competition": {
+    "tr": "Sırbistan SuperLiga",
+    "en": "Serbian SuperLiga",
+    "de": "Serbische SuperLiga",
+    "es": "SuperLiga de Serbia",
+    "fr": "SuperLiga serbe",
+    "it": "SuperLiga serba",
+    "pt": "SuperLiga Sérvia",
+    "ar": "الدوري الصربي",
+    "sr": "Superliga Srbije"
+   },
+   "home": "Radnicki Nis",
+   "away": "FK IMT Beograd",
+   "homeNames": {
+    "tr": "Radnicki Nis",
+    "en": "Radnicki Nis",
+    "de": "Radnicki Nis",
+    "es": "Radnicki Nis",
+    "fr": "Radnicki Nis",
+    "it": "Radnicki Nis",
+    "pt": "Radnicki Nis",
+    "ar": "رادنيكي إن."
+   },
+   "awayNames": {
+    "tr": "FK IMT Beograd",
+    "en": "FK IMT Beograd",
+    "de": "FK IMT Beograd",
+    "es": "FK IMT Beograd",
+    "fr": "FK IMT Beograd",
+    "it": "FK IMT Beograd",
+    "pt": "FK IMT Beograd",
+    "ar": "اي ايم تي نوفي بيوغراد"
+   },
+   "kickoffUtc": "2026-12-07T12:00:00Z",
+   "broadcasts": {
+    "RS": [
+     "Arena Sport"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
    ]
   },
   {
@@ -2705,6 +2806,42 @@
     ],
     "US": [
      "Fox Sports"
+    ],
+    "QA": [
+     "Thmanyah"
+    ],
+    "AE": [
+     "Thmanyah"
+    ],
+    "EG": [
+     "Thmanyah"
+    ],
+    "MA": [
+     "Thmanyah"
+    ],
+    "DZ": [
+     "Thmanyah"
+    ],
+    "TN": [
+     "Thmanyah"
+    ],
+    "IQ": [
+     "Thmanyah"
+    ],
+    "JO": [
+     "Thmanyah"
+    ],
+    "OM": [
+     "Thmanyah"
+    ],
+    "LY": [
+     "Thmanyah"
+    ],
+    "KW": [
+     "Thmanyah"
+    ],
+    "BH": [
+     "Thmanyah"
     ]
    },
    "sources": [
@@ -2765,6 +2902,43 @@
     "MA": [
      "beIN Sports 2",
      "beIN Sports English 2"
+    ],
+    "SA": [
+     "beIN Sports MENA 2"
+    ],
+    "QA": [
+     "beIN Sports MENA 2",
+     "ALKASS Six"
+    ],
+    "AE": [
+     "beIN Sports MENA 2"
+    ],
+    "EG": [
+     "beIN Sports MENA 2"
+    ],
+    "DZ": [
+     "beIN Sports MENA 2"
+    ],
+    "TN": [
+     "beIN Sports MENA 2"
+    ],
+    "IQ": [
+     "beIN Sports MENA 2"
+    ],
+    "JO": [
+     "beIN Sports MENA 2"
+    ],
+    "OM": [
+     "beIN Sports MENA 2"
+    ],
+    "LY": [
+     "beIN Sports MENA 2"
+    ],
+    "KW": [
+     "beIN Sports MENA 2"
+    ],
+    "BH": [
+     "beIN Sports MENA 2"
     ]
    },
    "sources": [
@@ -2865,6 +3039,108 @@
    },
    "sources": [
     "fotmob"
+   ]
+  },
+  {
+   "id": "football-20261207-shafa-fk-neftchi",
+   "sport": "football",
+   "competitionId": "aze_pl",
+   "tier": "regional",
+   "competition": {
+    "tr": "Azerbaycan Premyer Liqası",
+    "en": "Azerbaijan Premier League",
+    "de": "Aserbaidschanische Premier League",
+    "es": "Liga Premier de Azerbaiyán",
+    "fr": "Premier League azerbaïdjanaise",
+    "it": "Premier League azera",
+    "pt": "Primeira Liga do Azerbaijão",
+    "ar": "الدوري الأذربيجاني الممتاز"
+   },
+   "home": "Shafa",
+   "away": "FK Neftchi",
+   "homeNames": {
+    "tr": "Shafa",
+    "en": "Shafa",
+    "de": "Shafa",
+    "es": "Shafa",
+    "fr": "Shafa",
+    "it": "Shafa",
+    "pt": "Shafa",
+    "ar": "شافا"
+   },
+   "awayNames": {
+    "tr": "FK Neftchi",
+    "en": "FK Neftchi",
+    "de": "FK Neftchi",
+    "es": "FK Neftchi",
+    "fr": "FK Neftchi",
+    "it": "FK Neftchi",
+    "pt": "FK Neftchi",
+    "ar": "إف ك نيفتكي"
+   },
+   "kickoffUtc": "2026-12-07T15:00:00Z",
+   "broadcasts": {
+    "TR": [
+     "Idman TV"
+    ],
+    "AZ": [
+     "CBC Sport",
+     "Idman TV"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
+   ]
+  },
+  {
+   "id": "football-20261207-sepsi-osk-corvinul-hunedoara",
+   "sport": "football",
+   "competitionId": "ro_liga1",
+   "tier": "regional",
+   "competition": {
+    "tr": "Romanya SuperLiga",
+    "en": "Romanian SuperLiga",
+    "de": "Rumänische SuperLiga",
+    "es": "SuperLiga de Rumanía",
+    "fr": "SuperLiga roumaine",
+    "it": "SuperLiga rumena",
+    "pt": "SuperLiga Romena",
+    "ar": "الدوري الروماني",
+    "ro": "SuperLiga"
+   },
+   "home": "Sepsi OSK",
+   "away": "Corvinul Hunedoara",
+   "homeNames": {
+    "tr": "Sepsi OSK",
+    "en": "Sepsi OSK",
+    "de": "Sepsi OSK",
+    "es": "Sepsi OSK",
+    "fr": "Sepsi OSK",
+    "it": "Sepsi OSK",
+    "pt": "Sepsi OSK",
+    "ar": "سيبسي"
+   },
+   "awayNames": {
+    "tr": "Corvinul Hunedoara",
+    "en": "Corvinul Hunedoara",
+    "de": "Corvinul Hunedoara",
+    "es": "Corvinul Hunedoara",
+    "fr": "Corvinul Hunedoara",
+    "it": "Corvinul Hunedoara",
+    "pt": "Corvinul Hunedoara",
+    "ar": "كورفينول 1921 هونيدوارا"
+   },
+   "kickoffUtc": "2026-12-07T15:00:00Z",
+   "broadcasts": {
+    "RO": [
+     "Digi Sport",
+     "Prima Sport"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
    ]
   },
   {
@@ -3013,6 +3289,43 @@
     "PY": [
      "ESPN 4",
      "Disney+ Premium"
+    ],
+    "SA": [
+     "beIN Sports MENA 1"
+    ],
+    "QA": [
+     "beIN Sports MENA 1",
+     "ALKASS Five"
+    ],
+    "AE": [
+     "beIN Sports MENA 1"
+    ],
+    "EG": [
+     "beIN Sports MENA 1"
+    ],
+    "DZ": [
+     "beIN Sports MENA 1"
+    ],
+    "TN": [
+     "beIN Sports MENA 1"
+    ],
+    "IQ": [
+     "beIN Sports MENA 1"
+    ],
+    "JO": [
+     "beIN Sports MENA 1"
+    ],
+    "OM": [
+     "beIN Sports MENA 1"
+    ],
+    "LY": [
+     "beIN Sports MENA 1"
+    ],
+    "KW": [
+     "beIN Sports MENA 1"
+    ],
+    "BH": [
+     "beIN Sports MENA 1"
     ]
    },
    "sources": [
@@ -3080,6 +3393,46 @@
     "MA": [
      "beIN Sports 2",
      "beIN Sports English"
+    ],
+    "HR": [
+     "Sportklub 4 Croatia"
+    ],
+    "SA": [
+     "beIN Sports MENA 2"
+    ],
+    "QA": [
+     "beIN Sports MENA 2",
+     "ALKASS Six"
+    ],
+    "AE": [
+     "beIN Sports MENA 2"
+    ],
+    "EG": [
+     "beIN Sports MENA 2"
+    ],
+    "DZ": [
+     "beIN Sports MENA 2"
+    ],
+    "TN": [
+     "beIN Sports MENA 2"
+    ],
+    "IQ": [
+     "beIN Sports MENA 2"
+    ],
+    "JO": [
+     "beIN Sports MENA 2"
+    ],
+    "OM": [
+     "beIN Sports MENA 2"
+    ],
+    "LY": [
+     "beIN Sports MENA 2"
+    ],
+    "KW": [
+     "beIN Sports MENA 2"
+    ],
+    "BH": [
+     "beIN Sports MENA 2"
     ]
    },
    "sources": [
@@ -3132,6 +3485,55 @@
    },
    "sources": [
     "sporekrani.com"
+   ]
+  },
+  {
+   "id": "football-20261207-ofk-beograd-cukaricki",
+   "sport": "football",
+   "competitionId": "rs_superliga",
+   "tier": "regional",
+   "competition": {
+    "tr": "Sırbistan SuperLiga",
+    "en": "Serbian SuperLiga",
+    "de": "Serbische SuperLiga",
+    "es": "SuperLiga de Serbia",
+    "fr": "SuperLiga serbe",
+    "it": "SuperLiga serba",
+    "pt": "SuperLiga Sérvia",
+    "ar": "الدوري الصربي",
+    "sr": "Superliga Srbije"
+   },
+   "home": "OFK Beograd",
+   "away": "Cukaricki",
+   "homeNames": {
+    "tr": "OFK Beograd",
+    "en": "OFK Beograd",
+    "de": "OFK Beograd",
+    "es": "OFK Beograd",
+    "fr": "OFK Beograd",
+    "it": "OFK Beograd",
+    "pt": "OFK Beograd",
+    "ar": "أو إف ك بلغراد"
+   },
+   "awayNames": {
+    "tr": "Cukaricki",
+    "en": "Cukaricki",
+    "de": "Cukaricki",
+    "es": "Cukaricki",
+    "fr": "Cukaricki",
+    "it": "Cukaricki",
+    "pt": "Cukaricki",
+    "ar": "كوكاريكي"
+   },
+   "kickoffUtc": "2026-12-07T16:00:00Z",
+   "broadcasts": {
+    "RS": [
+     "Arena Sport"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
    ]
   },
   {
@@ -3334,6 +3736,56 @@
    ]
   },
   {
+   "id": "football-20261207-panetolikos-atromitos",
+   "sport": "football",
+   "competitionId": "greek_sl",
+   "tier": "regional",
+   "competition": {
+    "tr": "Yunanistan Süper Ligi",
+    "en": "Greek Super League",
+    "de": "Griechische Super League",
+    "es": "Superliga de Grecia",
+    "fr": "Super League grecque",
+    "it": "Super League greca",
+    "pt": "Superliga Grega",
+    "ar": "الدوري اليوناني",
+    "el": "Super League Ελλάδας"
+   },
+   "home": "Panetolikos",
+   "away": "Atromitos",
+   "homeNames": {
+    "tr": "Panetolikos",
+    "en": "Panetolikos",
+    "de": "Panetolikos",
+    "es": "Panetolikos",
+    "fr": "Panetolikos",
+    "it": "Panetolikos",
+    "pt": "Panetolikos",
+    "ar": "باناثينايكوس"
+   },
+   "awayNames": {
+    "tr": "Atromitos",
+    "en": "Atromitos",
+    "de": "Atromitos",
+    "es": "Atromitos",
+    "fr": "Atromitos",
+    "it": "Atromitos",
+    "pt": "Atromitos",
+    "ar": "أتروميتوس"
+   },
+   "kickoffUtc": "2026-12-07T17:00:00Z",
+   "broadcasts": {
+    "GR": [
+     "Cosmote Sport",
+     "Nova Sports"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
+   ]
+  },
+  {
    "id": "football-20261207-venezia-sassuolo",
    "sport": "football",
    "competitionId": "seriea",
@@ -3527,6 +3979,9 @@
     ],
     "ML": [
      "Canal+"
+    ],
+    "NZ": [
+     "beIN Sports Connect New Zealand"
     ]
    },
    "sources": [
@@ -3608,6 +4063,9 @@
     ],
     "JP": [
      "DAZN"
+    ],
+    "NZ": [
+     "beIN Sports Connect New Zealand"
     ]
    },
    "sources": [
@@ -3711,6 +4169,56 @@
    ]
   },
   {
+   "id": "football-20261207-dinamo-bucuresti-otelul-galati",
+   "sport": "football",
+   "competitionId": "ro_liga1",
+   "tier": "regional",
+   "competition": {
+    "tr": "Romanya SuperLiga",
+    "en": "Romanian SuperLiga",
+    "de": "Rumänische SuperLiga",
+    "es": "SuperLiga de Rumanía",
+    "fr": "SuperLiga roumaine",
+    "it": "SuperLiga rumena",
+    "pt": "SuperLiga Romena",
+    "ar": "الدوري الروماني",
+    "ro": "SuperLiga"
+   },
+   "home": "Dinamo Bucuresti",
+   "away": "Otelul Galati",
+   "homeNames": {
+    "tr": "Dinamo Bucuresti",
+    "en": "Dinamo Bucuresti",
+    "de": "Dinamo Bucuresti",
+    "es": "Dinamo Bucuresti",
+    "fr": "Dinamo Bucuresti",
+    "it": "Dinamo Bucuresti",
+    "pt": "Dinamo Bucuresti",
+    "ar": "دينامو بوخارست"
+   },
+   "awayNames": {
+    "tr": "Otelul Galati",
+    "en": "Otelul Galati",
+    "de": "Otelul Galati",
+    "es": "Otelul Galati",
+    "fr": "Otelul Galati",
+    "it": "Otelul Galati",
+    "pt": "Otelul Galati",
+    "ar": "أوتيلول جالاتي"
+   },
+   "kickoffUtc": "2026-12-07T18:00:00Z",
+   "broadcasts": {
+    "RO": [
+     "Digi Sport",
+     "Prima Sport"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
+   ]
+  },
+  {
    "id": "football-20261207-esteghlal-neftchi-fargona",
    "sport": "football",
    "competitionId": "afc_cl",
@@ -3763,6 +4271,46 @@
     ],
     "MA": [
      "beIN Sports 3"
+    ],
+    "HR": [
+     "Sportklub 4 Croatia"
+    ],
+    "SA": [
+     "beIN Sports MENA 3"
+    ],
+    "QA": [
+     "beIN Sports MENA 3",
+     "ALKASS Seven"
+    ],
+    "AE": [
+     "beIN Sports MENA 3"
+    ],
+    "EG": [
+     "beIN Sports MENA 3"
+    ],
+    "DZ": [
+     "beIN Sports MENA 3"
+    ],
+    "TN": [
+     "beIN Sports MENA 3"
+    ],
+    "IQ": [
+     "beIN Sports MENA 3"
+    ],
+    "JO": [
+     "beIN Sports MENA 3"
+    ],
+    "OM": [
+     "beIN Sports MENA 3"
+    ],
+    "LY": [
+     "beIN Sports MENA 3"
+    ],
+    "KW": [
+     "beIN Sports MENA 3"
+    ],
+    "BH": [
+     "beIN Sports MENA 3"
     ]
    },
    "sources": [
@@ -3850,6 +4398,43 @@
     "MA": [
      "beIN Sports 1",
      "beIN Sports English 2"
+    ],
+    "SA": [
+     "beIN Sports MENA 1"
+    ],
+    "QA": [
+     "beIN Sports MENA 1",
+     "ALKASS Six"
+    ],
+    "AE": [
+     "beIN Sports MENA 1"
+    ],
+    "EG": [
+     "beIN Sports MENA 1"
+    ],
+    "DZ": [
+     "beIN Sports MENA 1"
+    ],
+    "TN": [
+     "beIN Sports MENA 1"
+    ],
+    "IQ": [
+     "beIN Sports MENA 1"
+    ],
+    "JO": [
+     "beIN Sports MENA 1"
+    ],
+    "OM": [
+     "beIN Sports MENA 1"
+    ],
+    "LY": [
+     "beIN Sports MENA 1"
+    ],
+    "KW": [
+     "beIN Sports MENA 1"
+    ],
+    "BH": [
+     "beIN Sports MENA 1"
     ]
    },
    "sources": [
@@ -3910,6 +4495,46 @@
     "MA": [
      "beIN Sports 2",
      "beIN Sports English"
+    ],
+    "HR": [
+     "SportKlub 5"
+    ],
+    "SA": [
+     "beIN Sports MENA 2"
+    ],
+    "QA": [
+     "beIN Sports MENA 2",
+     "ALKASS Five"
+    ],
+    "AE": [
+     "beIN Sports MENA 2"
+    ],
+    "EG": [
+     "beIN Sports MENA 2"
+    ],
+    "DZ": [
+     "beIN Sports MENA 2"
+    ],
+    "TN": [
+     "beIN Sports MENA 2"
+    ],
+    "IQ": [
+     "beIN Sports MENA 2"
+    ],
+    "JO": [
+     "beIN Sports MENA 2"
+    ],
+    "OM": [
+     "beIN Sports MENA 2"
+    ],
+    "LY": [
+     "beIN Sports MENA 2"
+    ],
+    "KW": [
+     "beIN Sports MENA 2"
+    ],
+    "BH": [
+     "beIN Sports MENA 2"
     ]
    },
    "sources": [
@@ -3997,6 +4622,33 @@
     "US": [
      "ESPN Select",
      "ESPN Unlimited"
+    ],
+    "BR": [
+     "Disney+ Premium"
+    ],
+    "AR": [
+     "Disney+ Premium"
+    ],
+    "CO": [
+     "Disney+ Premium"
+    ],
+    "NZ": [
+     "beIN Sports Connect New Zealand"
+    ],
+    "UY": [
+     "Disney+ Premium"
+    ],
+    "PE": [
+     "Disney+ Premium"
+    ],
+    "CL": [
+     "Disney+ Premium"
+    ],
+    "EC": [
+     "Disney+ Premium"
+    ],
+    "PY": [
+     "Disney+ Premium"
     ]
    },
    "sources": [
@@ -4199,6 +4851,9 @@
     ],
     "ML": [
      "Canal+"
+    ],
+    "NZ": [
+     "beIN Sports Connect New Zealand"
     ]
    },
    "sources": [
@@ -4340,6 +4995,9 @@
     ],
     "NG": [
      "ESPN Africa"
+    ],
+    "CZ": [
+     "Premier Sport 2"
     ]
    },
    "sources": [
@@ -4549,6 +5207,17 @@
     ],
     "ML": [
      "Canal+"
+    ],
+    "NZ": [
+     "beIN Sports Connect New Zealand"
+    ],
+    "KW": [
+     "beIN Sports MENA 4",
+     "TOD TV"
+    ],
+    "BH": [
+     "beIN Sports MENA 4",
+     "TOD TV"
     ]
    },
    "sources": [
