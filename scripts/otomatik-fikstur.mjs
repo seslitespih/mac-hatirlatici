@@ -95,6 +95,12 @@ const ligAdla = (cc, lig) => LIG_AD[`${cc}|${lig}`] || LIG_RE.find(([re]) => re.
 // 'friendly' = FotMob "INT|Friendlies" = yalnız milli hazırlık maçları (kulüp hazırlık maçları ayrı lig).
 const MILLI_TR = new Set(['uefa_nations', 'wc_qual_uefa', 'friendly']);
 const TR_MILLI_TABAN = ['ATV'];   // Türkiye'nin kendi maçı, sporekrani okunamazsa (Türkiye-Belçika 12 Kas: ATV)
+// UEFA kulüp kupaları (21 Kas 2026 kontrolü): FotMob TR rehberi Türk takımının Şampiyonlar Ligi maçında TRT 1'i atlıyor
+// (Galatasaray-Aston Villa, Şahtar-Fenerbahçe: yalnız "tabii, Digiturk Play"; haberler: TRT 1 şifresiz). Maç günü TR'yi
+// sporekrani yazar (SE_LIG); bu taban yalnız kuyrukta / sporekrani okunamazsa. Avrupa/Konferans Ligi'nde Türk takımı
+// TRT 1'de de olabilir tabii Spor'da da (Beşiktaş-Hapoel 26 Kas: haberler TRT 1, sporekrani tabii Spor) → taban yok.
+const UEFA_KULUP = new Set(['champions', 'europa', 'conference']);
+const TR_KULUP = /^(galatasaray|fenerbahce|besiktas|trabzonspor|istanbulbasaksehir|basaksehir|samsunspor|goztepe)$/;
 // Cezayir milli maçı: beIN (kooora maç günü verir) + Cezayir devlet TV'si (Cezayir-Togo 14 Kas: beIN Sports 1 + Algerian TV, dzsport-live)
 const DZ_MILLI = ['ENTV'];
 const cezayirMi = t => n(t) === 'algeria';
@@ -314,6 +320,8 @@ for (const m of Object.values(fm)) {
     delete broadcasts.TR;
     if ([m.home, m.away].some(t => /^(turkey|turkiye)$/.test(n(t)))) broadcasts.TR = TR_MILLI_TABAN;
   }
+  if (cid === 'champions' && [m.home, m.away].some(t => TR_KULUP.test(n(t))) && !(broadcasts.TR || []).includes('TRT 1'))
+    broadcasts.TR = ['TRT 1', ...(broadcasts.TR || [])].slice(0, 4);
   const mk = menaKanal(koo?.tv);
   if (mk.length) for (const cc of MENA_ULKE) { const k = mk.filter(x => !/alkass/i.test(x) || cc === 'QA'); if (k.length) broadcasts[cc] = k; }
   // Cezayir milli maçı Cezayir'de devlet TV'sinde de (EPTV/ENTV) — menaKanal yalnız beIN/TOD/AD alıyor, Cezayir kanalı düşüyordu
@@ -428,6 +436,10 @@ const SE_LIG = [
   [/^UEFA Uluslar Ligi/i, 'uefa_nations', 'football'],
   // sitede "Hazirlik Maçi" (16 Kas 2026); kulüp hazırlık maçı FotMob'daki milli kayıtla eşleşmez, MILLI_TR kuralıyla atlanır
   [/^Haz[ıi]rl[ıi]k Ma[çc]/i, 'friendly', 'football'],
+  // UEFA kulüp kupaları (21 Kas 2026): FotMob TR'si TRT 1'i atlıyordu. Sitedeki adlar "UEFA Şampiyonlar Ligi", "UEFA Avrupa Ligi",
+  // "UEFA Avrupa Konferans Ligi". Yalnız dosyadaki maçın TR'sini yazar, yeni kayıt AÇMAZ (Türkçe adla ikinci kayıt riski).
+  [/^UEFA Şampiyonlar Ligi/i, 'champions', 'football'], [/^UEFA Avrupa Ligi/i, 'europa', 'football'],
+  [/^UEFA (Avrupa )?Konferans Ligi/i, 'conference', 'football'],
 ];
 // Türkçe ülke adı -> FotMob'daki İngilizce ad ("Sırbistan" -> "Serbia"); yoksa milli maç Türkçe adla İKİNCİ kayıt olurdu
 const TR_ULKE = {};
@@ -496,7 +508,7 @@ if (GUN === BUGUN_TR) {
     // TR kanalında yerli kaynak otorite (talimat §2.6) — birleştirmede dosyadaki eski TR'nin de ÜSTÜNE yazılır (aşağıda)
     trOtorite.push({ m: var_ || m, kanal });
     if (var_) { if (kanal.length) var_.broadcasts.TR = kanal; else delete var_.broadcasts.TR; seTR++; continue; }
-    if (!kanal.length || MILLI_TR.has(cid)) continue;                 // milli maç: Türkçe adla ikinci kayıt açılmaz
+    if (!kanal.length || MILLI_TR.has(cid) || UEFA_KULUP.has(cid)) continue;   // milli maç / UEFA: Türkçe adla ikinci kayıt açılmaz
     kayit({ sport: spor, cid, utc, ev, dep, broadcasts: { TR: kanal }, sources: ['sporekrani.com'] });
     seEk++;
   }
