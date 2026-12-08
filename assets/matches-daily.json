@@ -1,5140 +1,18 @@
 {
- "generated_at": "2026-12-08T15:02:21.000Z",
- "date": "2026-12-08",
+ "generated_at": "2026-12-08T21:45:32.000Z",
+ "date": "2026-12-09",
  "model": "user-provided",
  "stats": {
-  "total": 51,
-  "withChannel": 51,
+  "total": 47,
+  "withChannel": 47,
   "bySport": {
-   "basketball": 18,
-   "volleyball": 1,
-   "football": 32
+   "football": 34,
+   "basketball": 13
   },
   "warnings": 0,
   "searches": 0
  },
  "matches": [
-  {
-   "id": "basketball-20261208-pacers-heat",
-   "sport": "basketball",
-   "competitionId": "nba",
-   "tier": "global",
-   "competition": {
-    "tr": "NBA",
-    "en": "NBA",
-    "de": "NBA",
-    "es": "NBA",
-    "fr": "NBA",
-    "it": "NBA",
-    "pt": "NBA",
-    "ar": "دوري NBA"
-   },
-   "home": "Pacers",
-   "away": "Heat",
-   "homeNames": {
-    "tr": "Indiana Pacers",
-    "en": "Indiana Pacers",
-    "de": "Indiana Pacers",
-    "es": "Indiana Pacers",
-    "fr": "Indiana Pacers",
-    "it": "Indiana Pacers",
-    "pt": "Indiana Pacers",
-    "ar": "إنديانا بيسرز"
-   },
-   "awayNames": {
-    "tr": "Miami Heat",
-    "en": "Miami Heat",
-    "de": "Miami Heat",
-    "es": "Miami Heat",
-    "fr": "Miami Heat",
-    "it": "Miami Heat",
-    "pt": "Miami Heat",
-    "ar": "ميامي هيت"
-   },
-   "kickoffUtc": "2026-12-08T00:00:00Z",
-   "broadcasts": {
-    "US": [
-     "NBCSN",
-     "Peacock",
-     "DAZN IND"
-    ],
-    "TR": [
-     "S Sport",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "GB": [
-     "Sky Sports",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "ES": [
-     "DAZN",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "PT": [
-     "Sport TV",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "FR": [
-     "beIN Sports",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "DE": [
-     "Sky Sport",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "AT": [
-     "Sky Sport",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "CH": [
-     "Sky Sport",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "IT": [
-     "Sky Sport",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "BE": [
-     "DAZN",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "NL": [
-     "ESPN",
-     "NBA League Pass"
-    ],
-    "HR": [
-     "Sport Klub",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "NO": [
-     "HBO Max",
-     "NBA League Pass"
-    ],
-    "CZ": [
-     "Nova Sport",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "BR": [
-     "ESPN",
-     "Disney+",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "MX": [
-     "ESPN",
-     "Disney+",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "AR": [
-     "ESPN",
-     "Prime Video",
-     "HBO Max",
-     "NBA League Pass"
-    ],
-    "CO": [
-     "ESPN",
-     "Prime Video",
-     "HBO Max",
-     "NBA League Pass"
-    ],
-    "CL": [
-     "ESPN",
-     "Prime Video",
-     "HBO Max",
-     "NBA League Pass"
-    ],
-    "PE": [
-     "ESPN",
-     "Prime Video",
-     "HBO Max",
-     "NBA League Pass"
-    ],
-    "UY": [
-     "ESPN",
-     "Prime Video",
-     "HBO Max",
-     "NBA League Pass"
-    ],
-    "EC": [
-     "ESPN",
-     "Prime Video",
-     "HBO Max",
-     "NBA League Pass"
-    ],
-    "PY": [
-     "ESPN",
-     "Prime Video",
-     "HBO Max",
-     "NBA League Pass"
-    ],
-    "CA": [
-     "TSN",
-     "Sportsnet",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "SA": [
-     "beIN Sports",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "QA": [
-     "beIN Sports",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "AE": [
-     "beIN Sports",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "EG": [
-     "beIN Sports",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "MA": [
-     "beIN Sports",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "DZ": [
-     "beIN Sports",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "TN": [
-     "beIN Sports",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "JP": [
-     "Lemino",
-     "Prime Video",
-     "WOWOW"
-    ],
-    "KR": [
-     "Coupang Play",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "AU": [
-     "ESPN",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "NZ": [
-     "ESPN",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "ZA": [
-     "SuperSport",
-     "ESPN",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "NG": [
-     "ESPN",
-     "Sporty TV",
-     "NBA League Pass"
-    ],
-    "GH": [
-     "ESPN",
-     "Sporty TV",
-     "NBA League Pass"
-    ],
-    "SN": [
-     "Canal+ Sport",
-     "NBA League Pass"
-    ]
-   },
-   "sources": [
-    "espn"
-   ]
-  },
-  {
-   "id": "basketball-20261208-raptors-hornets",
-   "sport": "basketball",
-   "competitionId": "nba",
-   "tier": "global",
-   "competition": {
-    "tr": "NBA",
-    "en": "NBA",
-    "de": "NBA",
-    "es": "NBA",
-    "fr": "NBA",
-    "it": "NBA",
-    "pt": "NBA",
-    "ar": "دوري NBA"
-   },
-   "home": "Raptors",
-   "away": "Hornets",
-   "homeNames": {
-    "tr": "Toronto Raptors",
-    "en": "Toronto Raptors",
-    "de": "Toronto Raptors",
-    "es": "Toronto Raptors",
-    "fr": "Toronto Raptors",
-    "it": "Toronto Raptors",
-    "pt": "Toronto Raptors",
-    "ar": "تورونتو رابتورز"
-   },
-   "awayNames": {
-    "tr": "Charlotte Hornets",
-    "en": "Charlotte Hornets",
-    "de": "Charlotte Hornets",
-    "es": "Charlotte Hornets",
-    "fr": "Charlotte Hornets",
-    "it": "Charlotte Hornets",
-    "pt": "Charlotte Hornets",
-    "ar": "شارلوت هورنتس"
-   },
-   "kickoffUtc": "2026-12-08T00:30:00Z",
-   "broadcasts": {
-    "US": [
-     "NBA League Pass"
-    ],
-    "TR": [
-     "S Sport",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "GB": [
-     "Sky Sports",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "ES": [
-     "DAZN",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "PT": [
-     "Sport TV",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "FR": [
-     "beIN Sports",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "DE": [
-     "Sky Sport",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "AT": [
-     "Sky Sport",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "CH": [
-     "Sky Sport",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "IT": [
-     "Sky Sport",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "BE": [
-     "DAZN",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "NL": [
-     "ESPN",
-     "NBA League Pass"
-    ],
-    "HR": [
-     "Sport Klub",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "NO": [
-     "HBO Max",
-     "NBA League Pass"
-    ],
-    "CZ": [
-     "Nova Sport",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "BR": [
-     "ESPN",
-     "Disney+",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "MX": [
-     "ESPN",
-     "Disney+",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "AR": [
-     "ESPN",
-     "Prime Video",
-     "HBO Max",
-     "NBA League Pass"
-    ],
-    "CO": [
-     "ESPN",
-     "Prime Video",
-     "HBO Max",
-     "NBA League Pass"
-    ],
-    "CL": [
-     "ESPN",
-     "Prime Video",
-     "HBO Max",
-     "NBA League Pass"
-    ],
-    "PE": [
-     "ESPN",
-     "Prime Video",
-     "HBO Max",
-     "NBA League Pass"
-    ],
-    "UY": [
-     "ESPN",
-     "Prime Video",
-     "HBO Max",
-     "NBA League Pass"
-    ],
-    "EC": [
-     "ESPN",
-     "Prime Video",
-     "HBO Max",
-     "NBA League Pass"
-    ],
-    "PY": [
-     "ESPN",
-     "Prime Video",
-     "HBO Max",
-     "NBA League Pass"
-    ],
-    "CA": [
-     "TSN",
-     "Sportsnet",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "SA": [
-     "beIN Sports",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "QA": [
-     "beIN Sports",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "AE": [
-     "beIN Sports",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "EG": [
-     "beIN Sports",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "MA": [
-     "beIN Sports",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "DZ": [
-     "beIN Sports",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "TN": [
-     "beIN Sports",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "JP": [
-     "Lemino",
-     "Prime Video",
-     "WOWOW"
-    ],
-    "KR": [
-     "Coupang Play",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "AU": [
-     "ESPN",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "NZ": [
-     "ESPN",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "ZA": [
-     "SuperSport",
-     "ESPN",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "NG": [
-     "ESPN",
-     "Sporty TV",
-     "NBA League Pass"
-    ],
-    "GH": [
-     "ESPN",
-     "Sporty TV",
-     "NBA League Pass"
-    ],
-    "SN": [
-     "Canal+ Sport",
-     "NBA League Pass"
-    ]
-   },
-   "sources": [
-    "espn"
-   ]
-  },
-  {
-   "id": "basketball-20261208-bulls-nets",
-   "sport": "basketball",
-   "competitionId": "nba",
-   "tier": "global",
-   "competition": {
-    "tr": "NBA",
-    "en": "NBA",
-    "de": "NBA",
-    "es": "NBA",
-    "fr": "NBA",
-    "it": "NBA",
-    "pt": "NBA",
-    "ar": "دوري NBA"
-   },
-   "home": "Bulls",
-   "away": "Nets",
-   "homeNames": {
-    "tr": "Chicago Bulls",
-    "en": "Chicago Bulls",
-    "de": "Chicago Bulls",
-    "es": "Chicago Bulls",
-    "fr": "Chicago Bulls",
-    "it": "Chicago Bulls",
-    "pt": "Chicago Bulls",
-    "ar": "شيكاغو بولز"
-   },
-   "awayNames": {
-    "tr": "Brooklyn Nets",
-    "en": "Brooklyn Nets",
-    "de": "Brooklyn Nets",
-    "es": "Brooklyn Nets",
-    "fr": "Brooklyn Nets",
-    "it": "Brooklyn Nets",
-    "pt": "Brooklyn Nets",
-    "ar": "بروكلين نتس"
-   },
-   "kickoffUtc": "2026-12-08T01:00:00Z",
-   "broadcasts": {
-    "US": [
-     "DAZN (YES)",
-     "NBA League Pass"
-    ],
-    "TR": [
-     "S Sport",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "GB": [
-     "Sky Sports",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "ES": [
-     "DAZN",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "PT": [
-     "Sport TV",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "FR": [
-     "beIN Sports",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "DE": [
-     "Sky Sport",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "AT": [
-     "Sky Sport",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "CH": [
-     "Sky Sport",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "IT": [
-     "Sky Sport",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "BE": [
-     "DAZN",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "NL": [
-     "ESPN",
-     "NBA League Pass"
-    ],
-    "HR": [
-     "Sport Klub",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "NO": [
-     "HBO Max",
-     "NBA League Pass"
-    ],
-    "CZ": [
-     "Nova Sport",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "BR": [
-     "ESPN",
-     "Disney+",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "MX": [
-     "ESPN",
-     "Disney+",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "AR": [
-     "ESPN",
-     "Prime Video",
-     "HBO Max",
-     "NBA League Pass"
-    ],
-    "CO": [
-     "ESPN",
-     "Prime Video",
-     "HBO Max",
-     "NBA League Pass"
-    ],
-    "CL": [
-     "ESPN",
-     "Prime Video",
-     "HBO Max",
-     "NBA League Pass"
-    ],
-    "PE": [
-     "ESPN",
-     "Prime Video",
-     "HBO Max",
-     "NBA League Pass"
-    ],
-    "UY": [
-     "ESPN",
-     "Prime Video",
-     "HBO Max",
-     "NBA League Pass"
-    ],
-    "EC": [
-     "ESPN",
-     "Prime Video",
-     "HBO Max",
-     "NBA League Pass"
-    ],
-    "PY": [
-     "ESPN",
-     "Prime Video",
-     "HBO Max",
-     "NBA League Pass"
-    ],
-    "CA": [
-     "TSN",
-     "Sportsnet",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "SA": [
-     "beIN Sports",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "QA": [
-     "beIN Sports",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "AE": [
-     "beIN Sports",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "EG": [
-     "beIN Sports",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "MA": [
-     "beIN Sports",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "DZ": [
-     "beIN Sports",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "TN": [
-     "beIN Sports",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "JP": [
-     "Lemino",
-     "Prime Video",
-     "WOWOW"
-    ],
-    "KR": [
-     "Coupang Play",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "AU": [
-     "ESPN",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "NZ": [
-     "ESPN",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "ZA": [
-     "SuperSport",
-     "ESPN",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "NG": [
-     "ESPN",
-     "Sporty TV",
-     "NBA League Pass"
-    ],
-    "GH": [
-     "ESPN",
-     "Sporty TV",
-     "NBA League Pass"
-    ],
-    "SN": [
-     "Canal+ Sport",
-     "NBA League Pass"
-    ]
-   },
-   "sources": [
-    "espn"
-   ]
-  },
-  {
-   "id": "basketball-20261208-pelicans-warriors",
-   "sport": "basketball",
-   "competitionId": "nba",
-   "tier": "global",
-   "competition": {
-    "tr": "NBA",
-    "en": "NBA",
-    "de": "NBA",
-    "es": "NBA",
-    "fr": "NBA",
-    "it": "NBA",
-    "pt": "NBA",
-    "ar": "دوري NBA"
-   },
-   "home": "Pelicans",
-   "away": "Warriors",
-   "homeNames": {
-    "tr": "New Orleans Pelicans",
-    "en": "New Orleans Pelicans",
-    "de": "New Orleans Pelicans",
-    "es": "New Orleans Pelicans",
-    "fr": "New Orleans Pelicans",
-    "it": "New Orleans Pelicans",
-    "pt": "New Orleans Pelicans",
-    "ar": "نيو أورلينز بيليكانز"
-   },
-   "awayNames": {
-    "tr": "Golden State Warriors",
-    "en": "Golden State Warriors",
-    "de": "Golden State Warriors",
-    "es": "Golden State Warriors",
-    "fr": "Golden State Warriors",
-    "it": "Golden State Warriors",
-    "pt": "Golden State Warriors",
-    "ar": "غولدن ستايت ووريورز"
-   },
-   "kickoffUtc": "2026-12-08T01:00:00Z",
-   "broadcasts": {
-    "US": [
-     "GCSEN",
-     "Pelicans.com",
-     "NBA League Pass"
-    ],
-    "TR": [
-     "S Sport",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "GB": [
-     "Sky Sports",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "ES": [
-     "DAZN",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "PT": [
-     "Sport TV",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "FR": [
-     "beIN Sports",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "DE": [
-     "Sky Sport",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "AT": [
-     "Sky Sport",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "CH": [
-     "Sky Sport",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "IT": [
-     "Sky Sport",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "BE": [
-     "DAZN",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "NL": [
-     "ESPN",
-     "NBA League Pass"
-    ],
-    "HR": [
-     "Sport Klub",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "NO": [
-     "HBO Max",
-     "NBA League Pass"
-    ],
-    "CZ": [
-     "Nova Sport",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "BR": [
-     "ESPN",
-     "Disney+",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "MX": [
-     "ESPN",
-     "Disney+",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "AR": [
-     "ESPN",
-     "Prime Video",
-     "HBO Max",
-     "NBA League Pass"
-    ],
-    "CO": [
-     "ESPN",
-     "Prime Video",
-     "HBO Max",
-     "NBA League Pass"
-    ],
-    "CL": [
-     "ESPN",
-     "Prime Video",
-     "HBO Max",
-     "NBA League Pass"
-    ],
-    "PE": [
-     "ESPN",
-     "Prime Video",
-     "HBO Max",
-     "NBA League Pass"
-    ],
-    "UY": [
-     "ESPN",
-     "Prime Video",
-     "HBO Max",
-     "NBA League Pass"
-    ],
-    "EC": [
-     "ESPN",
-     "Prime Video",
-     "HBO Max",
-     "NBA League Pass"
-    ],
-    "PY": [
-     "ESPN",
-     "Prime Video",
-     "HBO Max",
-     "NBA League Pass"
-    ],
-    "CA": [
-     "TSN",
-     "Sportsnet",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "SA": [
-     "beIN Sports",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "QA": [
-     "beIN Sports",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "AE": [
-     "beIN Sports",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "EG": [
-     "beIN Sports",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "MA": [
-     "beIN Sports",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "DZ": [
-     "beIN Sports",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "TN": [
-     "beIN Sports",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "JP": [
-     "Lemino",
-     "Prime Video",
-     "WOWOW"
-    ],
-    "KR": [
-     "Coupang Play",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "AU": [
-     "ESPN",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "NZ": [
-     "ESPN",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "ZA": [
-     "SuperSport",
-     "ESPN",
-     "Prime Video",
-     "NBA League Pass"
-    ],
-    "NG": [
-     "ESPN",
-     "Sporty TV",
-     "NBA League Pass"
-    ],
-    "GH": [
-     "ESPN",
-     "Sporty TV",
-     "NBA League Pass"
-    ],
-    "SN": [
-     "Canal+ Sport",
-     "NBA League Pass"
-    ]
-   },
-   "sources": [
-    "espn"
-   ]
-  },
-  {
-   "id": "volleyball-20261208-fenerbahce-medicana-goztepe-voleybol-kadin",
-   "sport": "volleyball",
-   "competitionId": "sultansliga",
-   "tier": "regional",
-   "competition": {
-    "tr": "Sultanlar Ligi",
-    "en": "Turkish Women's Volleyball League (Sultanlar Ligi)",
-    "de": "Türkische Volleyball-Liga (Frauen)",
-    "es": "Liga Turca de Voleibol Femenino",
-    "fr": "Championnat de Turquie de volley-ball féminin",
-    "it": "Campionato turco di pallavolo femminile",
-    "pt": "Liga Turca de Voleibol Feminino",
-    "ar": "دوري السلطانات التركي للكرة الطائرة"
-   },
-   "home": "Fenerbahce Medicana",
-   "away": "Goztepe Voleybol Kadin",
-   "homeNames": {
-    "tr": "Fenerbahçe Medicana",
-    "en": "Fenerbahçe Medicana",
-    "de": "Fenerbahçe Medicana",
-    "es": "Fenerbahçe Medicana",
-    "fr": "Fenerbahçe Medicana",
-    "it": "Fenerbahçe Medicana",
-    "pt": "Fenerbahçe Medicana",
-    "ar": "Fenerbahçe Medicana"
-   },
-   "awayNames": {
-    "tr": "Göztepe",
-    "en": "Göztepe Voleybol Kadın",
-    "de": "Göztepe Voleybol Kadın",
-    "es": "Göztepe Voleybol Kadın",
-    "fr": "Göztepe Voleybol Kadın",
-    "it": "Göztepe Voleybol Kadın",
-    "pt": "Göztepe Voleybol Kadın",
-    "ar": "Göztepe Voleybol Kadın"
-   },
-   "kickoffUtc": "2026-12-08T11:00:00Z",
-   "broadcasts": {
-    "TR": [
-     "TRT Spor Yıldız"
-    ]
-   },
-   "sources": [
-    "sporekrani.com"
-   ]
-  },
-  {
-   "id": "basketball-20261208-barca-basket-lleida",
-   "sport": "basketball",
-   "competitionId": "acb",
-   "tier": "regional",
-   "competition": {
-    "tr": "İspanya Basketbol Ligi",
-    "en": "Spanish ACB League",
-    "de": "Spanische ACB-Liga",
-    "es": "Liga Endesa",
-    "fr": "Championnat d'Espagne de basket",
-    "it": "Lega spagnola di basket",
-    "pt": "Liga espanhola de basquetebol",
-    "ar": "الدوري الإسباني لكرة السلة"
-   },
-   "home": "Barca Basket",
-   "away": "Lleida",
-   "homeNames": {
-    "tr": "Barcelona",
-    "en": "Barça Basket",
-    "de": "Barça Basket",
-    "es": "Barça Basket",
-    "fr": "Barça Basket",
-    "it": "Barça Basket",
-    "pt": "Barça Basket",
-    "ar": "برشلونة لكرة السلة"
-   },
-   "awayNames": {
-    "tr": "Lleida",
-    "en": "Lleida",
-    "de": "Lleida",
-    "es": "Lleida",
-    "fr": "Lleida",
-    "it": "Lleida",
-    "pt": "Lleida",
-    "ar": "Lleida"
-   },
-   "kickoffUtc": "2026-12-08T11:00:00Z",
-   "broadcasts": {
-    "TR": [
-     "Spor Smart",
-     "Smart Spor HD"
-    ]
-   },
-   "sources": [
-    "sporekrani.com"
-   ]
-  },
-  {
-   "id": "football-20261208-benevento-padova",
-   "sport": "football",
-   "competitionId": "seriebit",
-   "tier": "regional",
-   "competition": {
-    "tr": "İtalya Serie B",
-    "en": "Serie B",
-    "de": "Serie B (Italien)",
-    "es": "Serie B (Italia)",
-    "fr": "Serie B (Italie)",
-    "it": "Serie B",
-    "pt": "Serie B (Itália)",
-    "ar": "الدوري الإيطالي الدرجة الثانية"
-   },
-   "home": "Benevento",
-   "away": "Padova",
-   "homeNames": {
-    "tr": "Benevento",
-    "en": "Benevento",
-    "de": "Benevento",
-    "es": "Benevento",
-    "fr": "Benevento",
-    "it": "Benevento",
-    "pt": "Benevento",
-    "ar": "بينفينتو"
-   },
-   "awayNames": {
-    "tr": "Padova",
-    "en": "Padova",
-    "de": "Padova",
-    "es": "Padova",
-    "fr": "Padoue",
-    "it": "Padova",
-    "pt": "Padova",
-    "ar": "بادوفا"
-   },
-   "kickoffUtc": "2026-12-08T11:30:00Z",
-   "broadcasts": {
-    "PT": [
-     "OneFootball PPV"
-    ],
-    "ES": [
-     "OneFootball PPV"
-    ],
-    "DE": [
-     "OneFootball Deutschland"
-    ],
-    "CH": [
-     "Blue Sport 1 Live",
-     "OneFootball PPV",
-     "Blue Sport 2 Direct"
-    ],
-    "AR": [
-     "OneFootball PPV"
-    ],
-    "BR": [
-     "OneFootball PPV"
-    ],
-    "AT": [
-     "OneFootball PPV"
-    ],
-    "JP": [
-     "OneFootball PPV"
-    ],
-    "MX": [
-     "OneFootball PPV"
-    ],
-    "CO": [
-     "OneFootball PPV"
-    ],
-    "US": [
-     "FOX Soccer Plus",
-     "Fox Sports online"
-    ],
-    "AU": [
-     "OneFootball PPV"
-    ],
-    "CL": [
-     "OneFootball PPV"
-    ],
-    "PE": [
-     "OneFootball PPV"
-    ],
-    "UY": [
-     "OneFootball PPV"
-    ],
-    "EC": [
-     "OneFootball PPV"
-    ],
-    "PY": [
-     "OneFootball PPV"
-    ]
-   },
-   "sources": [
-    "fotmob"
-   ]
-  },
-  {
-   "id": "football-20261208-amarante-fc-avs-futebol-sad",
-   "sport": "football",
-   "competitionId": "primeira2",
-   "tier": "regional",
-   "competition": {
-    "tr": "Liga Portugal 2",
-    "en": "Liga Portugal 2",
-    "de": "Liga Portugal 2",
-    "es": "Liga Portugal 2",
-    "fr": "Liga Portugal 2",
-    "it": "Liga Portugal 2",
-    "pt": "Liga Portugal 2",
-    "ar": "الدوري البرتغالي الدرجة الثانية"
-   },
-   "home": "Amarante FC",
-   "away": "AVS Futebol SAD",
-   "homeNames": {
-    "tr": "Amarante FC",
-    "en": "Amarante FC",
-    "de": "Amarante FC",
-    "es": "Amarante FC",
-    "fr": "Amarante FC",
-    "it": "Amarante FC",
-    "pt": "Amarante FC",
-    "ar": "Amarante FC"
-   },
-   "awayNames": {
-    "tr": "AVS Futebol SAD",
-    "en": "AVS Futebol SAD",
-    "de": "AVS Futebol SAD",
-    "es": "AVS Futebol SAD",
-    "fr": "AVS Futebol SAD",
-    "it": "AVS Futebol SAD",
-    "pt": "AVS Futebol SAD",
-    "ar": "AVS Futebol SAD"
-   },
-   "kickoffUtc": "2026-12-08T14:00:00Z",
-   "broadcasts": {
-    "PT": [
-     "Sport TV + Plus",
-     "Sport TV 1"
-    ]
-   },
-   "sources": [
-    "fotmob"
-   ]
-  },
-  {
-   "id": "football-20261208-carrarese-pisa",
-   "sport": "football",
-   "competitionId": "seriebit",
-   "tier": "regional",
-   "competition": {
-    "tr": "İtalya Serie B",
-    "en": "Serie B",
-    "de": "Serie B (Italien)",
-    "es": "Serie B (Italia)",
-    "fr": "Serie B (Italie)",
-    "it": "Serie B",
-    "pt": "Serie B (Itália)",
-    "ar": "الدوري الإيطالي الدرجة الثانية"
-   },
-   "home": "Carrarese",
-   "away": "Pisa",
-   "homeNames": {
-    "tr": "Carrarese",
-    "en": "Carrarese",
-    "de": "Carrarese",
-    "es": "Carrarese",
-    "fr": "Carrarese",
-    "it": "Carrarese",
-    "pt": "Carrarese",
-    "ar": "كاراريزي"
-   },
-   "awayNames": {
-    "tr": "Pisa",
-    "en": "Pisa",
-    "de": "Pisa",
-    "es": "Pisa",
-    "fr": "Pisa",
-    "it": "Pisa",
-    "pt": "Pisa",
-    "ar": "Pisa"
-   },
-   "kickoffUtc": "2026-12-08T14:00:00Z",
-   "broadcasts": {
-    "PT": [
-     "OneFootball PPV"
-    ],
-    "ES": [
-     "OneFootball PPV"
-    ],
-    "DE": [
-     "OneFootball Deutschland"
-    ],
-    "CH": [
-     "OneFootball PPV"
-    ],
-    "AR": [
-     "OneFootball PPV"
-    ],
-    "BR": [
-     "OneFootball PPV"
-    ],
-    "AT": [
-     "OneFootball PPV"
-    ],
-    "JP": [
-     "OneFootball PPV"
-    ],
-    "MX": [
-     "OneFootball PPV"
-    ],
-    "CO": [
-     "OneFootball PPV"
-    ],
-    "AU": [
-     "OneFootball PPV"
-    ],
-    "CL": [
-     "OneFootball PPV"
-    ],
-    "PE": [
-     "OneFootball PPV"
-    ],
-    "UY": [
-     "OneFootball PPV"
-    ],
-    "EC": [
-     "OneFootball PPV"
-    ],
-    "PY": [
-     "OneFootball PPV"
-    ]
-   },
-   "sources": [
-    "fotmob"
-   ]
-  },
-  {
-   "id": "football-20261208-vicenza-mantova",
-   "sport": "football",
-   "competitionId": "seriebit",
-   "tier": "regional",
-   "competition": {
-    "tr": "İtalya Serie B",
-    "en": "Serie B",
-    "de": "Serie B (Italien)",
-    "es": "Serie B (Italia)",
-    "fr": "Serie B (Italie)",
-    "it": "Serie B",
-    "pt": "Serie B (Itália)",
-    "ar": "الدوري الإيطالي الدرجة الثانية"
-   },
-   "home": "Vicenza",
-   "away": "Mantova",
-   "homeNames": {
-    "tr": "Vicenza",
-    "en": "Vicenza",
-    "de": "Vicenza",
-    "es": "Vicenza",
-    "fr": "Vicenza",
-    "it": "Vicenza",
-    "pt": "Vicenza",
-    "ar": "Vicenza"
-   },
-   "awayNames": {
-    "tr": "Mantova",
-    "en": "Mantova",
-    "de": "Mantova",
-    "es": "Mantova",
-    "fr": "Mantoue",
-    "it": "Mantova",
-    "pt": "Mantova",
-    "ar": "مانتوفا"
-   },
-   "kickoffUtc": "2026-12-08T14:00:00Z",
-   "broadcasts": {
-    "PT": [
-     "OneFootball PPV"
-    ],
-    "ES": [
-     "OneFootball PPV"
-    ],
-    "DE": [
-     "OneFootball Deutschland"
-    ],
-    "CH": [
-     "Blue Sport 2 Live",
-     "OneFootball PPV",
-     "Blue Sport 3 Direct"
-    ],
-    "AR": [
-     "OneFootball PPV"
-    ],
-    "BR": [
-     "OneFootball PPV"
-    ],
-    "AT": [
-     "OneFootball PPV"
-    ],
-    "JP": [
-     "OneFootball PPV"
-    ],
-    "MX": [
-     "OneFootball PPV"
-    ],
-    "CO": [
-     "OneFootball PPV"
-    ],
-    "US": [
-     "FOX Soccer Plus",
-     "Fox Sports online"
-    ],
-    "AU": [
-     "OneFootball PPV"
-    ],
-    "CL": [
-     "OneFootball PPV"
-    ],
-    "PE": [
-     "OneFootball PPV"
-    ],
-    "UY": [
-     "OneFootball PPV"
-    ],
-    "EC": [
-     "OneFootball PPV"
-    ],
-    "PY": [
-     "OneFootball PPV"
-    ]
-   },
-   "sources": [
-    "fotmob"
-   ]
-  },
-  {
-   "id": "football-20261208-national-bank-el-gouna-fc",
-   "sport": "football",
-   "competitionId": "egypt_pl",
-   "tier": "regional",
-   "competition": {
-    "tr": "Mısır Premier Ligi",
-    "en": "Egyptian Premier League",
-    "de": "Ägyptische Premier League",
-    "es": "Liga Premier de Egipto",
-    "fr": "Championnat d'Égypte",
-    "it": "Premier League egiziana",
-    "pt": "Liga Premier do Egito",
-    "ar": "الدوري المصري الممتاز"
-   },
-   "home": "National Bank",
-   "away": "El Gouna FC",
-   "homeNames": {
-    "tr": "National Bank",
-    "en": "National Bank",
-    "de": "National Bank",
-    "es": "National Bank",
-    "fr": "National Bank",
-    "it": "National Bank",
-    "pt": "National Bank",
-    "ar": "البنك الأهلي"
-   },
-   "awayNames": {
-    "tr": "El Gouna FC",
-    "en": "El Gouna FC",
-    "de": "El Gouna FC",
-    "es": "El Gouna FC",
-    "fr": "El Gouna FC",
-    "it": "El Gouna FC",
-    "pt": "El Gouna FC",
-    "ar": "الجونة"
-   },
-   "kickoffUtc": "2026-12-08T15:00:00Z",
-   "broadcasts": {
-    "EG": [
-     "On Sport Plus"
-    ]
-   },
-   "sources": [
-    "kooora",
-    "goal.com"
-   ]
-  },
-  {
-   "id": "football-20261208-tala-ea-el-gaish-wadi-degla-fc",
-   "sport": "football",
-   "competitionId": "egypt_pl",
-   "tier": "regional",
-   "competition": {
-    "tr": "Mısır Premier Ligi",
-    "en": "Egyptian Premier League",
-    "de": "Ägyptische Premier League",
-    "es": "Liga Premier de Egipto",
-    "fr": "Championnat d'Égypte",
-    "it": "Premier League egiziana",
-    "pt": "Liga Premier do Egito",
-    "ar": "الدوري المصري الممتاز"
-   },
-   "home": "Tala'ea El Gaish",
-   "away": "Wadi Degla FC",
-   "homeNames": {
-    "tr": "Tala'ea El Gaish",
-    "en": "Tala'ea El Gaish",
-    "de": "Tala'ea El Gaish",
-    "es": "Tala'ea El Gaish",
-    "fr": "Tala'ea El Gaish",
-    "it": "Tala'ea El Gaish",
-    "pt": "Tala'ea El Gaish",
-    "ar": "الجيش"
-   },
-   "awayNames": {
-    "tr": "Wadi Degla FC",
-    "en": "Wadi Degla FC",
-    "de": "Wadi Degla FC",
-    "es": "Wadi Degla FC",
-    "fr": "Wadi Degla FC",
-    "it": "Wadi Degla FC",
-    "pt": "Wadi Degla FC",
-    "ar": "وادي دجلة"
-   },
-   "kickoffUtc": "2026-12-08T15:00:00Z",
-   "broadcasts": {
-    "EG": [
-     "On Sport Max"
-    ]
-   },
-   "sources": [
-    "kooora",
-    "goal.com"
-   ]
-  },
-  {
-   "id": "football-20261208-al-gharafa-al-nassr-fc",
-   "sport": "football",
-   "competitionId": "afc_cl",
-   "tier": "global",
-   "competition": {
-    "tr": "AFC Şampiyonlar Ligi Elit",
-    "en": "AFC Champions League Elite",
-    "de": "AFC Champions League Elite",
-    "es": "Liga de Campeones de la AFC Elite",
-    "fr": "Ligue des champions de l'AFC Elite",
-    "it": "AFC Champions League Elite",
-    "pt": "Liga dos Campeões da AFC Elite",
-    "ar": "دوري أبطال آسيا للنخبة"
-   },
-   "home": "Al Gharafa",
-   "away": "Al Nassr FC",
-   "homeNames": {
-    "tr": "Al-Gharafa",
-    "en": "Al-Gharafa",
-    "de": "Al-Gharafa",
-    "es": "Al-Gharafa",
-    "fr": "Al-Gharafa",
-    "it": "Al-Gharafa",
-    "pt": "Al-Gharafa",
-    "ar": "Al-Gharafa"
-   },
-   "awayNames": {
-    "tr": "Al Nassr FC",
-    "en": "Al Nassr FC",
-    "de": "Al Nassr FC",
-    "es": "Al Nassr FC",
-    "fr": "Al Nassr FC",
-    "it": "Al Nassr FC",
-    "pt": "Al Nassr FC",
-    "ar": "Al Nassr FC"
-   },
-   "kickoffUtc": "2026-12-08T16:00:00Z",
-   "broadcasts": {
-    "PT": [
-     "Canal 11",
-     "CMTV"
-    ],
-    "ES": [
-     "The AFC Hub YouTube"
-    ],
-    "DE": [
-     "Sportdigital+",
-     "Sportdigital1+"
-    ],
-    "HR": [
-     "Arena Sport 5 Croatia",
-     "Arena Sport 3 Croatia",
-     "Arena Sport 1"
-    ],
-    "CH": [
-     "Blue Sport 1 Live",
-     "OneFootball PPV",
-     "Sportdigital1+",
-     "Blue Sport 1 Direct"
-    ],
-    "NL": [
-     "ESPN 2 NL",
-     "ESPN Watch NL"
-    ],
-    "BR": [
-     "ESPN 4",
-     "Disney+ Premium"
-    ],
-    "AT": [
-     "OneFootball PPV",
-     "Sportdigital+ App",
-     "Sportdigital1+",
-     "Sportdigital.de"
-    ],
-    "JP": [
-     "DAZN"
-    ],
-    "MX": [
-     "ESPN",
-     "Disney+ Premium"
-    ],
-    "AU": [
-     "Paramount+"
-    ],
-    "MA": [
-     "beIN Sports 3"
-    ],
-    "SA": [
-     "beIN Sports MENA 3"
-    ],
-    "QA": [
-     "beIN Sports MENA 3",
-     "ALKASS Five"
-    ],
-    "AE": [
-     "beIN Sports MENA 3"
-    ],
-    "EG": [
-     "beIN Sports MENA 3"
-    ],
-    "DZ": [
-     "beIN Sports MENA 3"
-    ],
-    "TN": [
-     "beIN Sports MENA 3"
-    ],
-    "IQ": [
-     "beIN Sports MENA 3"
-    ],
-    "JO": [
-     "beIN Sports MENA 3"
-    ],
-    "OM": [
-     "beIN Sports MENA 3"
-    ],
-    "LY": [
-     "beIN Sports MENA 3"
-    ],
-    "KW": [
-     "beIN Sports MENA 3"
-    ],
-    "BH": [
-     "beIN Sports MENA 3"
-    ]
-   },
-   "sources": [
-    "fotmob"
-   ]
-  },
-  {
-   "id": "basketball-20261208-bahcesehir-college-istanbul-balkan-botevgrad",
-   "sport": "basketball",
-   "competitionId": "eurocup",
-   "tier": "regional",
-   "competition": {
-    "tr": "EuroCup",
-    "en": "EuroCup",
-    "de": "EuroCup",
-    "es": "EuroCup",
-    "fr": "EuroCup",
-    "it": "EuroCup",
-    "pt": "EuroCup",
-    "ar": "كأس أوروبا لكرة السلة"
-   },
-   "home": "Bahcesehir College Istanbul",
-   "away": "Balkan Botevgrad",
-   "homeNames": {
-    "tr": "Bahcesehir College Istanbul",
-    "en": "Bahcesehir College Istanbul",
-    "de": "Bahcesehir College Istanbul",
-    "es": "Bahcesehir College Istanbul",
-    "fr": "Bahcesehir College Istanbul",
-    "it": "Bahcesehir College Istanbul",
-    "pt": "Bahcesehir College Istanbul",
-    "ar": "Bahcesehir College Istanbul"
-   },
-   "awayNames": {
-    "tr": "Balkan Botevgrad",
-    "en": "Balkan Botevgrad",
-    "de": "Balkan Botevgrad",
-    "es": "Balkan Botevgrad",
-    "fr": "Balkan Botevgrad",
-    "it": "Balkan Botevgrad",
-    "pt": "Balkan Botevgrad",
-    "ar": "بالكان بوتيفغراد"
-   },
-   "kickoffUtc": "2026-12-08T16:00:00Z",
-   "broadcasts": {
-    "TR": [
-     "TRT Spor"
-    ]
-   },
-   "sources": [
-    "euroleague.net"
-   ]
-  },
-  {
-   "id": "basketball-20261208-leyma-coruna-real-madrid-baloncesto",
-   "sport": "basketball",
-   "competitionId": "acb",
-   "tier": "regional",
-   "competition": {
-    "tr": "İspanya Basketbol Ligi",
-    "en": "Spanish ACB League",
-    "de": "Spanische ACB-Liga",
-    "es": "Liga Endesa",
-    "fr": "Championnat d'Espagne de basket",
-    "it": "Lega spagnola di basket",
-    "pt": "Liga espanhola de basquetebol",
-    "ar": "الدوري الإسباني لكرة السلة"
-   },
-   "home": "Leyma Coruna",
-   "away": "Real Madrid Baloncesto",
-   "homeNames": {
-    "tr": "Leyma Coruna",
-    "en": "Leyma Coruña",
-    "de": "Leyma Coruña",
-    "es": "Leyma Coruña",
-    "fr": "Leyma Coruña",
-    "it": "Leyma Coruña",
-    "pt": "Leyma Coruña",
-    "ar": "Leyma Coruña"
-   },
-   "awayNames": {
-    "tr": "Real Madrid",
-    "en": "Real Madrid Baloncesto",
-    "de": "Real Madrid Baloncesto",
-    "es": "Real Madrid Baloncesto",
-    "fr": "Real Madrid Baloncesto",
-    "it": "Real Madrid Baloncesto",
-    "pt": "Real Madrid Baloncesto",
-    "ar": "Real Madrid Baloncesto"
-   },
-   "kickoffUtc": "2026-12-08T16:00:00Z",
-   "broadcasts": {
-    "TR": [
-     "Spor Smart",
-     "Smart Spor HD"
-    ]
-   },
-   "sources": [
-    "sporekrani.com"
-   ]
-  },
-  {
-   "id": "football-20261208-ascoli-juve-stabia",
-   "sport": "football",
-   "competitionId": "seriebit",
-   "tier": "regional",
-   "competition": {
-    "tr": "İtalya Serie B",
-    "en": "Serie B",
-    "de": "Serie B (Italien)",
-    "es": "Serie B (Italia)",
-    "fr": "Serie B (Italie)",
-    "it": "Serie B",
-    "pt": "Serie B (Itália)",
-    "ar": "الدوري الإيطالي الدرجة الثانية"
-   },
-   "home": "Ascoli",
-   "away": "Juve Stabia",
-   "homeNames": {
-    "tr": "Ascoli",
-    "en": "Ascoli",
-    "de": "Ascoli",
-    "es": "Ascoli",
-    "fr": "Ascoli",
-    "it": "Ascoli",
-    "pt": "Ascoli",
-    "ar": "أسكولي"
-   },
-   "awayNames": {
-    "tr": "Juve Stabia",
-    "en": "Juve Stabia",
-    "de": "Juve Stabia",
-    "es": "Juve Stabia",
-    "fr": "Juve Stabia",
-    "it": "Juve Stabia",
-    "pt": "Juve Stabia",
-    "ar": "يوفي ستابيا"
-   },
-   "kickoffUtc": "2026-12-08T16:15:00Z",
-   "broadcasts": {
-    "PT": [
-     "OneFootball PPV"
-    ],
-    "ES": [
-     "OneFootball PPV"
-    ],
-    "DE": [
-     "OneFootball Deutschland"
-    ],
-    "CH": [
-     "OneFootball PPV"
-    ],
-    "AR": [
-     "OneFootball PPV"
-    ],
-    "BR": [
-     "OneFootball PPV"
-    ],
-    "AT": [
-     "OneFootball PPV"
-    ],
-    "JP": [
-     "OneFootball PPV"
-    ],
-    "MX": [
-     "OneFootball PPV"
-    ],
-    "CO": [
-     "OneFootball PPV"
-    ],
-    "AU": [
-     "OneFootball PPV"
-    ],
-    "CL": [
-     "OneFootball PPV"
-    ],
-    "PE": [
-     "OneFootball PPV"
-    ],
-    "UY": [
-     "OneFootball PPV"
-    ],
-    "EC": [
-     "OneFootball PPV"
-    ],
-    "PY": [
-     "OneFootball PPV"
-    ]
-   },
-   "sources": [
-    "fotmob"
-   ]
-  },
-  {
-   "id": "basketball-20261208-siauliai-skyliners-frankfurt",
-   "sport": "basketball",
-   "competitionId": "eurocup",
-   "tier": "regional",
-   "competition": {
-    "tr": "EuroCup",
-    "en": "EuroCup",
-    "de": "EuroCup",
-    "es": "EuroCup",
-    "fr": "EuroCup",
-    "it": "EuroCup",
-    "pt": "EuroCup",
-    "ar": "كأس أوروبا لكرة السلة"
-   },
-   "home": "Siauliai",
-   "away": "Skyliners Frankfurt",
-   "homeNames": {
-    "tr": "Šiauliai",
-    "en": "Šiauliai",
-    "de": "Šiauliai",
-    "es": "Šiauliai",
-    "fr": "Šiauliai",
-    "it": "Šiauliai",
-    "pt": "Šiauliai",
-    "ar": "شياولياي"
-   },
-   "awayNames": {
-    "tr": "Skyliners Frankfurt",
-    "en": "Skyliners Frankfurt",
-    "de": "Skyliners Frankfurt",
-    "es": "Skyliners Frankfurt",
-    "fr": "Skyliners Frankfurt",
-    "it": "Skyliners Frankfurt",
-    "pt": "Skyliners Frankfurt",
-    "ar": "سكايلاينرز فرانكفورت"
-   },
-   "kickoffUtc": "2026-12-08T16:30:00Z",
-   "broadcasts": {
-    "TR": [
-     "Euroleague TV"
-    ]
-   },
-   "sources": [
-    "euroleague.net"
-   ]
-  },
-  {
-   "id": "basketball-20261208-neptunas-klaipeda-niners-chemnitz",
-   "sport": "basketball",
-   "competitionId": "eurocup",
-   "tier": "regional",
-   "competition": {
-    "tr": "EuroCup",
-    "en": "EuroCup",
-    "de": "EuroCup",
-    "es": "EuroCup",
-    "fr": "EuroCup",
-    "it": "EuroCup",
-    "pt": "EuroCup",
-    "ar": "كأس أوروبا لكرة السلة"
-   },
-   "home": "Neptunas Klaipeda",
-   "away": "Niners Chemnitz",
-   "homeNames": {
-    "tr": "Neptūnas Klaipėda",
-    "en": "Neptūnas Klaipėda",
-    "de": "Neptūnas Klaipėda",
-    "es": "Neptūnas Klaipėda",
-    "fr": "Neptūnas Klaipėda",
-    "it": "Neptūnas Klaipėda",
-    "pt": "Neptūnas Klaipėda",
-    "ar": "نبتوناس كلايبيدا"
-   },
-   "awayNames": {
-    "tr": "Niners Chemnitz",
-    "en": "Niners Chemnitz",
-    "de": "Niners Chemnitz",
-    "es": "Niners Chemnitz",
-    "fr": "Niners Chemnitz",
-    "it": "Niners Chemnitz",
-    "pt": "Niners Chemnitz",
-    "ar": "نينرز كيمنتس"
-   },
-   "kickoffUtc": "2026-12-08T17:00:00Z",
-   "broadcasts": {
-    "TR": [
-     "Euroleague TV"
-    ]
-   },
-   "sources": [
-    "euroleague.net"
-   ]
-  },
-  {
-   "id": "basketball-20261208-slavia-prag-bilbao-basket",
-   "sport": "basketball",
-   "competitionId": "fiba_cl",
-   "tier": "regional",
-   "competition": {
-    "tr": "FIBA Şampiyonlar Ligi",
-    "en": "FIBA Basketball Champions League",
-    "de": "FIBA Champions League",
-    "es": "Liga de Campeones FIBA",
-    "fr": "Ligue des champions FIBA",
-    "it": "Basketball Champions League",
-    "pt": "Liga dos Campeões FIBA",
-    "ar": "دوري أبطال FIBA"
-   },
-   "home": "Slavia Prag",
-   "away": "Bilbao Basket",
-   "homeNames": {
-    "tr": "Slavia Prag",
-    "en": "Slavia Prag",
-    "de": "Slavia Prag",
-    "es": "Slavia Prag",
-    "fr": "Slavia Prag",
-    "it": "Slavia Prag",
-    "pt": "Slavia Prag",
-    "ar": "Slavia Prag"
-   },
-   "awayNames": {
-    "tr": "Bilbao Basket",
-    "en": "Bilbao Basket",
-    "de": "Bilbao Basket",
-    "es": "Bilbao Basket",
-    "fr": "Bilbao Basket",
-    "it": "Bilbao Basket",
-    "pt": "Bilbao Basket",
-    "ar": "Bilbao Basket"
-   },
-   "kickoffUtc": "2026-12-08T17:00:00Z",
-   "broadcasts": {
-    "TR": [
-     "FIBA Şampiyonlar Ligi Youtube"
-    ]
-   },
-   "sources": [
-    "sporekrani.com"
-   ]
-  },
-  {
-   "id": "basketball-20261208-peristeri-murcia",
-   "sport": "basketball",
-   "competitionId": "fiba_cl",
-   "tier": "regional",
-   "competition": {
-    "tr": "FIBA Şampiyonlar Ligi",
-    "en": "FIBA Basketball Champions League",
-    "de": "FIBA Champions League",
-    "es": "Liga de Campeones FIBA",
-    "fr": "Ligue des champions FIBA",
-    "it": "Basketball Champions League",
-    "pt": "Liga dos Campeões FIBA",
-    "ar": "دوري أبطال FIBA"
-   },
-   "home": "Peristeri",
-   "away": "Murcia",
-   "homeNames": {
-    "tr": "Peristeri",
-    "en": "Peristeri",
-    "de": "Peristeri",
-    "es": "Peristeri",
-    "fr": "Peristeri",
-    "it": "Peristeri",
-    "pt": "Peristeri",
-    "ar": "Peristeri"
-   },
-   "awayNames": {
-    "tr": "Murcia",
-    "en": "Murcia",
-    "de": "Murcia",
-    "es": "Murcia",
-    "fr": "Murcia",
-    "it": "Murcia",
-    "pt": "Murcia",
-    "ar": "Murcia"
-   },
-   "kickoffUtc": "2026-12-08T17:30:00Z",
-   "broadcasts": {
-    "TR": [
-     "FIBA Şampiyonlar Ligi Youtube"
-    ]
-   },
-   "sources": [
-    "sporekrani.com"
-   ]
-  },
-  {
-   "id": "football-20261208-villarreal-sabah",
-   "sport": "football",
-   "competitionId": "champions",
-   "tier": "global",
-   "competition": {
-    "tr": "UEFA Şampiyonlar Ligi",
-    "en": "UEFA Champions League",
-    "de": "UEFA Champions League",
-    "es": "Liga de Campeones",
-    "fr": "Ligue des Champions",
-    "it": "UEFA Champions League",
-    "pt": "Liga dos Campeões",
-    "ar": "دوري أبطال أوروبا"
-   },
-   "home": "Villarreal",
-   "away": "Sabah",
-   "homeNames": {
-    "tr": "Villarreal",
-    "en": "Villarreal CF",
-    "de": "FC Villarreal",
-    "es": "Villarreal CF",
-    "fr": "Villarreal CF",
-    "it": "Villarreal",
-    "pt": "Villarreal CF",
-    "ar": "فياريال"
-   },
-   "awayNames": {
-    "tr": "Sabah",
-    "en": "Sabah FK",
-    "de": "Sabah FK",
-    "es": "Sabah FK",
-    "fr": "Sabah FK",
-    "it": "Sabah FK",
-    "pt": "Sabah FK",
-    "ar": "صباح"
-   },
-   "kickoffUtc": "2026-12-08T17:45:00Z",
-   "broadcasts": {
-    "IT": [
-     "Sky Sport 254",
-     "Sky Sport Calcio",
-     "NOW TV (IT)"
-    ],
-    "FR": [
-     "Canal+ Live 2",
-     "Canal+ Live 3",
-     "myCANAL"
-    ],
-    "PT": [
-     "DAZN 1"
-    ],
-    "TR": [
-     "tabii Spor"
-    ],
-    "BE": [
-     "Pickx+ Sports 3",
-     "Play Sports 4",
-     "Play Sports 3",
-     "Play Sports"
-    ],
-    "ES": [
-     "M+ Liga de Campeones 2"
-    ],
-    "DE": [
-     "DAZN Deutschland"
-    ],
-    "GB": [
-     "TNT Sports 4",
-     "HBO Max (UK)"
-    ],
-    "CZ": [
-     "Nova Sport 6"
-    ],
-    "HR": [
-     "MAX To Go",
-     "Arena Sport 4"
-    ],
-    "NO": [
-     "TV 2 Play (NO)"
-    ],
-    "CH": [
-     "Blue Sport 10 Live",
-     "Blue Sport 11 Direct"
-    ],
-    "NL": [
-     "Ziggo Sport 2"
-    ],
-    "AR": [
-     "FOX Sports",
-     "Disney+ Premium"
-    ],
-    "BR": [
-     "TNT",
-     "HBO Max"
-    ],
-    "AT": [
-     "Sky Sport Austria 1",
-     "Sky Sport Austria 4",
-     "Sky Go",
-     "WOW"
-    ],
-    "KR": [
-     "SPOTV NOW"
-    ],
-    "CA": [
-     "DAZN Canada",
-     "OneSoccer"
-    ],
-    "JP": [
-     "WOWOWオンデマンド",
-     "Lemino"
-    ],
-    "MX": [
-     "TNT Sports",
-     "TNT",
-     "HBO MAX"
-    ],
-    "NZ": [
-     "DAZN New Zealand"
-    ],
-    "CO": [
-     "ESPN",
-     "Disney+ Premium"
-    ],
-    "US": [
-     "Paramount+ (US)",
-     "TUDN (US)",
-     "ViX"
-    ],
-    "AU": [
-     "Stan Sport"
-    ],
-    "GH": [
-     "Supersport Grandstand ROA",
-     "SuperSport Football Plus ROA"
-    ],
-    "ZA": [
-     "Supersport Grandstand",
-     "SuperSport Football Plus"
-    ],
-    "NG": [
-     "Supersport Grandstand ROA",
-     "SuperSport Football Plus Nigeria"
-    ],
-    "CL": [
-     "ESPN",
-     "Disney+ Premium"
-    ],
-    "PE": [
-     "ESPN",
-     "Disney+ Premium"
-    ],
-    "UY": [
-     "ESPN",
-     "Disney+ Premium"
-    ],
-    "EC": [
-     "ESPN",
-     "Disney+ Premium"
-    ],
-    "MA": [
-     "beIN Sports 4",
-     "beIN CONNECT",
-     "beIN Sports English 2"
-    ],
-    "PY": [
-     "ESPN",
-     "Disney+ Premium"
-    ],
-    "GT": [
-     "Disney+"
-    ],
-    "SA": [
-     "beIN Sports"
-    ],
-    "DZ": [
-     "beIN Sports"
-    ],
-    "IQ": [
-     "beIN Sports"
-    ],
-    "JO": [
-     "beIN Sports"
-    ],
-    "EG": [
-     "beIN Sports"
-    ],
-    "OM": [
-     "beIN Sports"
-    ],
-    "QA": [
-     "beIN Sports"
-    ],
-    "AE": [
-     "beIN Sports"
-    ],
-    "TN": [
-     "beIN Sports"
-    ],
-    "LY": [
-     "beIN Sports"
-    ],
-    "SN": [
-     "Canal+"
-    ],
-    "CI": [
-     "Canal+"
-    ],
-    "ML": [
-     "Canal+"
-    ],
-    "KW": [
-     "beIN Sports MENA 4",
-     "TOD TV"
-    ],
-    "BH": [
-     "beIN Sports MENA 4",
-     "TOD TV"
-    ]
-   },
-   "sources": [
-    "fotmob"
-   ]
-  },
-  {
-   "id": "football-20261208-viking-feyenoord",
-   "sport": "football",
-   "competitionId": "champions",
-   "tier": "global",
-   "competition": {
-    "tr": "UEFA Şampiyonlar Ligi",
-    "en": "UEFA Champions League",
-    "de": "UEFA Champions League",
-    "es": "Liga de Campeones",
-    "fr": "Ligue des Champions",
-    "it": "UEFA Champions League",
-    "pt": "Liga dos Campeões",
-    "ar": "دوري أبطال أوروبا"
-   },
-   "home": "Viking",
-   "away": "Feyenoord",
-   "homeNames": {
-    "tr": "Viking",
-    "en": "Viking",
-    "de": "Viking",
-    "es": "Viking",
-    "fr": "Viking",
-    "it": "Viking",
-    "pt": "Viking",
-    "ar": "فايكينغ"
-   },
-   "awayNames": {
-    "tr": "Feyenoord",
-    "en": "Feyenoord",
-    "de": "Feyenoord",
-    "es": "Feyenoord",
-    "fr": "Feyenoord",
-    "it": "Feyenoord",
-    "pt": "Feyenoord",
-    "ar": "Feyenoord"
-   },
-   "kickoffUtc": "2026-12-08T17:45:00Z",
-   "broadcasts": {
-    "IT": [
-     "Sky Sport 255",
-     "Sky Sport Arena (IT)",
-     "NOW TV (IT)"
-    ],
-    "FR": [
-     "Canal+ Sport",
-     "myCANAL"
-    ],
-    "PT": [
-     "DAZN 2"
-    ],
-    "TR": [
-     "tabii Spor 1"
-    ],
-    "BE": [
-     "Pickx+ Sports 2"
-    ],
-    "ES": [
-     "M+ Liga de Campeones 3"
-    ],
-    "DE": [
-     "DAZN Deutschland"
-    ],
-    "GB": [
-     "TNT Sports 8",
-     "HBO Max (UK)"
-    ],
-    "CZ": [
-     "Nova Sport 4"
-    ],
-    "HR": [
-     "Arena Sport 1",
-     "Arena Sport 3 Croatia",
-     "MAX To Go",
-     "Arena Sport 3"
-    ],
-    "NO": [
-     "TV 2 Play (NO)"
-    ],
-    "CH": [
-     "Blue Sport 9 Live",
-     "Blue Sport 10 Direct"
-    ],
-    "NL": [
-     "Ziggo Sport",
-     "Ziggo Sport Kanaal 14"
-    ],
-    "AR": [
-     "ESPN 2",
-     "Disney+ Premium"
-    ],
-    "BR": [
-     "Space",
-     "HBO Max"
-    ],
-    "AT": [
-     "Sky Sport Austria 1",
-     "Sky Sport Austria 3",
-     "Sky Go",
-     "WOW"
-    ],
-    "KR": [
-     "SPOTV NOW"
-    ],
-    "CA": [
-     "DAZN Canada"
-    ],
-    "JP": [
-     "WOWOWライブ",
-     "WOWOWオンデマンド",
-     "Lemino"
-    ],
-    "MX": [
-     "FOX One",
-     "FOX+"
-    ],
-    "NZ": [
-     "DAZN New Zealand"
-    ],
-    "CO": [
-     "ESPN 2",
-     "Disney+ Premium"
-    ],
-    "US": [
-     "ViX",
-     "Paramount+ (US)",
-     "CBS Sports Golazo",
-     "Pluto (US)"
-    ],
-    "AU": [
-     "Stan Sport"
-    ],
-    "GH": [
-     "SuperSport Premier League ROA"
-    ],
-    "ZA": [
-     "SuperSport Premier League"
-    ],
-    "NG": [
-     "SuperSport Premier League Nigeria"
-    ],
-    "CL": [
-     "ESPN Premium",
-     "Disney+ Premium"
-    ],
-    "PE": [
-     "ESPN 2",
-     "Disney+ Premium"
-    ],
-    "UY": [
-     "ESPN 2",
-     "Disney+ Premium"
-    ],
-    "EC": [
-     "ESPN 2",
-     "Disney+ Premium"
-    ],
-    "MA": [
-     "beIN Sports 5",
-     "beIN CONNECT",
-     "beIN Sports English"
-    ],
-    "PY": [
-     "ESPN 2",
-     "Disney+ Premium"
-    ],
-    "GT": [
-     "Disney+"
-    ],
-    "SA": [
-     "beIN Sports"
-    ],
-    "DZ": [
-     "beIN Sports"
-    ],
-    "IQ": [
-     "beIN Sports"
-    ],
-    "JO": [
-     "beIN Sports"
-    ],
-    "EG": [
-     "beIN Sports"
-    ],
-    "OM": [
-     "beIN Sports"
-    ],
-    "QA": [
-     "beIN Sports"
-    ],
-    "AE": [
-     "beIN Sports"
-    ],
-    "TN": [
-     "beIN Sports"
-    ],
-    "LY": [
-     "beIN Sports"
-    ],
-    "SN": [
-     "Canal+"
-    ],
-    "CI": [
-     "Canal+"
-    ],
-    "ML": [
-     "Canal+"
-    ],
-    "KW": [
-     "beIN Sports MENA 5",
-     "TOD TV"
-    ],
-    "BH": [
-     "beIN Sports MENA 5",
-     "TOD TV"
-    ]
-   },
-   "sources": [
-    "fotmob"
-   ]
-  },
-  {
-   "id": "basketball-20261208-paok-thessaloniki-bosna",
-   "sport": "basketball",
-   "competitionId": "eurocup",
-   "tier": "regional",
-   "competition": {
-    "tr": "EuroCup",
-    "en": "EuroCup",
-    "de": "EuroCup",
-    "es": "EuroCup",
-    "fr": "EuroCup",
-    "it": "EuroCup",
-    "pt": "EuroCup",
-    "ar": "كأس أوروبا لكرة السلة"
-   },
-   "home": "PAOK Thessaloniki",
-   "away": "Bosna",
-   "homeNames": {
-    "tr": "PAOK Thessaloniki",
-    "en": "PAOK Thessaloniki",
-    "de": "PAOK Thessaloniki",
-    "es": "PAOK Thessaloniki",
-    "fr": "PAOK Thessaloniki",
-    "it": "PAOK Thessaloniki",
-    "pt": "PAOK Thessaloniki",
-    "ar": "PAOK Thessaloniki"
-   },
-   "awayNames": {
-    "tr": "KK Bosna",
-    "en": "KK Bosna",
-    "de": "KK Bosna",
-    "es": "KK Bosna",
-    "fr": "KK Bosna",
-    "it": "KK Bosna",
-    "pt": "KK Bosna",
-    "ar": "بوسنا"
-   },
-   "kickoffUtc": "2026-12-08T18:00:00Z",
-   "broadcasts": {
-    "TR": [
-     "Euroleague TV"
-    ]
-   },
-   "sources": [
-    "euroleague.net"
-   ]
-  },
-  {
-   "id": "basketball-20261208-rasta-vechta-cholet-basket",
-   "sport": "basketball",
-   "competitionId": "fiba_cl",
-   "tier": "regional",
-   "competition": {
-    "tr": "FIBA Şampiyonlar Ligi",
-    "en": "FIBA Basketball Champions League",
-    "de": "FIBA Champions League",
-    "es": "Liga de Campeones FIBA",
-    "fr": "Ligue des champions FIBA",
-    "it": "Basketball Champions League",
-    "pt": "Liga dos Campeões FIBA",
-    "ar": "دوري أبطال FIBA"
-   },
-   "home": "Rasta Vechta",
-   "away": "Cholet Basket",
-   "homeNames": {
-    "tr": "Rasta Vechta",
-    "en": "Rasta Vechta",
-    "de": "Rasta Vechta",
-    "es": "Rasta Vechta",
-    "fr": "Rasta Vechta",
-    "it": "Rasta Vechta",
-    "pt": "Rasta Vechta",
-    "ar": "Rasta Vechta"
-   },
-   "awayNames": {
-    "tr": "Cholet Basket",
-    "en": "Cholet Basket",
-    "de": "Cholet Basket",
-    "es": "Cholet Basket",
-    "fr": "Cholet Basket",
-    "it": "Cholet Basket",
-    "pt": "Cholet Basket",
-    "ar": "Cholet Basket"
-   },
-   "kickoffUtc": "2026-12-08T18:00:00Z",
-   "broadcasts": {
-    "TR": [
-     "FIBA Şampiyonlar Ligi Youtube"
-    ]
-   },
-   "sources": [
-    "sporekrani.com"
-   ]
-  },
-  {
-   "id": "football-20261208-al-ittihad-alexandria-al-sharkeyah-enppi",
-   "sport": "football",
-   "competitionId": "egypt_pl",
-   "tier": "regional",
-   "competition": {
-    "tr": "Mısır Premier Ligi",
-    "en": "Egyptian Premier League",
-    "de": "Ägyptische Premier League",
-    "es": "Liga Premier de Egipto",
-    "fr": "Championnat d'Égypte",
-    "it": "Premier League egiziana",
-    "pt": "Liga Premier do Egito",
-    "ar": "الدوري المصري الممتاز"
-   },
-   "home": "Al Ittihad Alexandria",
-   "away": "Al Sharkeyah-ENPPI",
-   "homeNames": {
-    "tr": "Al Ittihad Alexandria",
-    "en": "Al Ittihad Alexandria",
-    "de": "Al Ittihad Alexandria",
-    "es": "Al Ittihad Alexandria",
-    "fr": "Al Ittihad Alexandria",
-    "it": "Al Ittihad Alexandria",
-    "pt": "Al Ittihad Alexandria",
-    "ar": "الاتحاد"
-   },
-   "awayNames": {
-    "tr": "Al Sharkeyah-ENPPI",
-    "en": "Al Sharkeyah-ENPPI",
-    "de": "Al Sharkeyah-ENPPI",
-    "es": "Al Sharkeyah-ENPPI",
-    "fr": "Al Sharkeyah-ENPPI",
-    "it": "Al Sharkeyah-ENPPI",
-    "pt": "Al Sharkeyah-ENPPI",
-    "ar": "الشرقية إنبي"
-   },
-   "kickoffUtc": "2026-12-08T18:00:00Z",
-   "broadcasts": {
-    "EG": [
-     "On Sport"
-    ]
-   },
-   "sources": [
-    "kooora",
-    "goal.com"
-   ]
-  },
-  {
-   "id": "football-20261208-ceramica-cleopatra-al-mokawloon-al-arab",
-   "sport": "football",
-   "competitionId": "egypt_pl",
-   "tier": "regional",
-   "competition": {
-    "tr": "Mısır Premier Ligi",
-    "en": "Egyptian Premier League",
-    "de": "Ägyptische Premier League",
-    "es": "Liga Premier de Egipto",
-    "fr": "Championnat d'Égypte",
-    "it": "Premier League egiziana",
-    "pt": "Liga Premier do Egito",
-    "ar": "الدوري المصري الممتاز"
-   },
-   "home": "Ceramica Cleopatra",
-   "away": "Al Mokawloon Al Arab",
-   "homeNames": {
-    "tr": "Ceramica Cleopatra",
-    "en": "Ceramica Cleopatra",
-    "de": "Ceramica Cleopatra",
-    "es": "Ceramica Cleopatra",
-    "fr": "Ceramica Cleopatra",
-    "it": "Ceramica Cleopatra",
-    "pt": "Ceramica Cleopatra",
-    "ar": "سيراميكا كليوباترا"
-   },
-   "awayNames": {
-    "tr": "Al Mokawloon Al Arab",
-    "en": "Al Mokawloon Al Arab",
-    "de": "Al Mokawloon Al Arab",
-    "es": "Al Mokawloon Al Arab",
-    "fr": "Al Mokawloon Al Arab",
-    "it": "Al Mokawloon Al Arab",
-    "pt": "Al Mokawloon Al Arab",
-    "ar": "المقاولون العرب"
-   },
-   "kickoffUtc": "2026-12-08T18:00:00Z",
-   "broadcasts": {
-    "EG": [
-     "On Sport Max"
-    ]
-   },
-   "sources": [
-    "kooora",
-    "goal.com"
-   ]
-  },
-  {
-   "id": "football-20261208-al-ahli-shabab-al-ahli-dubai-fc",
-   "sport": "football",
-   "competitionId": "afc_cl",
-   "tier": "global",
-   "competition": {
-    "tr": "AFC Şampiyonlar Ligi Elit",
-    "en": "AFC Champions League Elite",
-    "de": "AFC Champions League Elite",
-    "es": "Liga de Campeones de la AFC Elite",
-    "fr": "Ligue des champions de l'AFC Elite",
-    "it": "AFC Champions League Elite",
-    "pt": "Liga dos Campeões da AFC Elite",
-    "ar": "دوري أبطال آسيا للنخبة"
-   },
-   "home": "Al-Ahli",
-   "away": "Shabab Al-Ahli Dubai FC",
-   "homeNames": {
-    "tr": "Al-Ahli",
-    "en": "Al-Ahli",
-    "de": "Al-Ahli",
-    "es": "Al-Ahli",
-    "fr": "Al-Ahli",
-    "it": "Al-Ahli",
-    "pt": "Al-Ahli",
-    "ar": "Al-Ahli"
-   },
-   "awayNames": {
-    "tr": "Shabab Al-Ahli Dubai FC",
-    "en": "Shabab Al-Ahli Dubai FC",
-    "de": "Shabab Al-Ahli Dubai FC",
-    "es": "Shabab Al-Ahli Dubai FC",
-    "fr": "Shabab Al-Ahli Dubai FC",
-    "it": "Shabab Al-Ahli Dubai FC",
-    "pt": "Shabab Al-Ahli Dubai FC",
-    "ar": "Shabab Al-Ahli Dubai FC"
-   },
-   "kickoffUtc": "2026-12-08T18:15:00Z",
-   "broadcasts": {
-    "PT": [
-     "Canal 11"
-    ],
-    "ES": [
-     "The AFC Hub YouTube"
-    ],
-    "DE": [
-     "Sportdigital+",
-     "Sportdigital1+"
-    ],
-    "HR": [
-     "Arena Sport 1",
-     "Arena Sport 3 Croatia",
-     "Arena Sport 5 Croatia"
-    ],
-    "CH": [
-     "Blue Sport 1 Live",
-     "Sportdigital1+",
-     "Blue Sport 1 Direct",
-     "Blue Sport 2 Direct"
-    ],
-    "BR": [
-     "Disney+ Premium"
-    ],
-    "AT": [
-     "Sportdigital+ App",
-     "Sportdigital1+",
-     "Sportdigital.de"
-    ],
-    "JP": [
-     "DAZN"
-    ],
-    "AU": [
-     "Paramount+"
-    ],
-    "MA": [
-     "beIN Sports 3"
-    ],
-    "SA": [
-     "beIN Sports MENA 3"
-    ],
-    "QA": [
-     "beIN Sports MENA 3",
-     "ALKASS Five"
-    ],
-    "AE": [
-     "beIN Sports MENA 3"
-    ],
-    "EG": [
-     "beIN Sports MENA 3"
-    ],
-    "DZ": [
-     "beIN Sports MENA 3"
-    ],
-    "TN": [
-     "beIN Sports MENA 3"
-    ],
-    "IQ": [
-     "beIN Sports MENA 3"
-    ],
-    "JO": [
-     "beIN Sports MENA 3"
-    ],
-    "OM": [
-     "beIN Sports MENA 3"
-    ],
-    "LY": [
-     "beIN Sports MENA 3"
-    ],
-    "KW": [
-     "beIN Sports MENA 3"
-    ],
-    "BH": [
-     "beIN Sports MENA 3"
-    ],
-    "TR": [
-     "Spor Smart 2"
-    ]
-   },
-   "sources": [
-    "fotmob"
-   ]
-  },
-  {
-   "id": "football-20261208-sampdoria-modena",
-   "sport": "football",
-   "competitionId": "seriebit",
-   "tier": "regional",
-   "competition": {
-    "tr": "İtalya Serie B",
-    "en": "Serie B",
-    "de": "Serie B (Italien)",
-    "es": "Serie B (Italia)",
-    "fr": "Serie B (Italie)",
-    "it": "Serie B",
-    "pt": "Serie B (Itália)",
-    "ar": "الدوري الإيطالي الدرجة الثانية"
-   },
-   "home": "Sampdoria",
-   "away": "Modena",
-   "homeNames": {
-    "tr": "Sampdoria",
-    "en": "Sampdoria",
-    "de": "Sampdoria",
-    "es": "Sampdoria",
-    "fr": "Sampdoria",
-    "it": "Sampdoria",
-    "pt": "Sampdoria",
-    "ar": "سامبدوريا"
-   },
-   "awayNames": {
-    "tr": "Modena",
-    "en": "Modena",
-    "de": "Modena",
-    "es": "Modena",
-    "fr": "Modène",
-    "it": "Modena",
-    "pt": "Modena",
-    "ar": "مودينا"
-   },
-   "kickoffUtc": "2026-12-08T18:30:00Z",
-   "broadcasts": {
-    "PT": [
-     "OneFootball PPV"
-    ],
-    "ES": [
-     "OneFootball PPV"
-    ],
-    "DE": [
-     "OneFootball Deutschland"
-    ],
-    "CH": [
-     "OneFootball PPV"
-    ],
-    "AR": [
-     "OneFootball PPV"
-    ],
-    "BR": [
-     "OneFootball PPV"
-    ],
-    "AT": [
-     "OneFootball PPV"
-    ],
-    "JP": [
-     "OneFootball PPV"
-    ],
-    "MX": [
-     "OneFootball PPV"
-    ],
-    "CO": [
-     "OneFootball PPV"
-    ],
-    "AU": [
-     "OneFootball PPV"
-    ],
-    "CL": [
-     "OneFootball PPV"
-    ],
-    "PE": [
-     "OneFootball PPV"
-    ],
-    "UY": [
-     "OneFootball PPV"
-    ],
-    "EC": [
-     "OneFootball PPV"
-    ],
-    "PY": [
-     "OneFootball PPV"
-    ]
-   },
-   "sources": [
-    "fotmob"
-   ]
-  },
-  {
-   "id": "basketball-20261208-le-mans-basket-derthona-tortona",
-   "sport": "basketball",
-   "competitionId": "eurocup",
-   "tier": "regional",
-   "competition": {
-    "tr": "EuroCup",
-    "en": "EuroCup",
-    "de": "EuroCup",
-    "es": "EuroCup",
-    "fr": "EuroCup",
-    "it": "EuroCup",
-    "pt": "EuroCup",
-    "ar": "كأس أوروبا لكرة السلة"
-   },
-   "home": "Le Mans Basket",
-   "away": "Derthona Tortona",
-   "homeNames": {
-    "tr": "Le Mans Sarthe Basket",
-    "en": "Le Mans Sarthe Basket",
-    "de": "Le Mans Sarthe Basket",
-    "es": "Le Mans Sarthe Basket",
-    "fr": "Le Mans Sarthe Basket",
-    "it": "Le Mans Sarthe Basket",
-    "pt": "Le Mans Sarthe Basket",
-    "ar": "لومان"
-   },
-   "awayNames": {
-    "tr": "Derthona Tortona",
-    "en": "Derthona Tortona",
-    "de": "Derthona Tortona",
-    "es": "Derthona Tortona",
-    "fr": "Derthona Tortona",
-    "it": "Derthona Tortona",
-    "pt": "Derthona Tortona",
-    "ar": "ديرتونا تورتونا"
-   },
-   "kickoffUtc": "2026-12-08T19:00:00Z",
-   "broadcasts": {
-    "TR": [
-     "Euroleague TV"
-    ]
-   },
-   "sources": [
-    "euroleague.net"
-   ]
-  },
-  {
-   "id": "basketball-20261208-bc-igokea-alba-berlin",
-   "sport": "basketball",
-   "competitionId": "fiba_cl",
-   "tier": "regional",
-   "competition": {
-    "tr": "FIBA Şampiyonlar Ligi",
-    "en": "FIBA Basketball Champions League",
-    "de": "FIBA Champions League",
-    "es": "Liga de Campeones FIBA",
-    "fr": "Ligue des champions FIBA",
-    "it": "Basketball Champions League",
-    "pt": "Liga dos Campeões FIBA",
-    "ar": "دوري أبطال FIBA"
-   },
-   "home": "BC Igokea",
-   "away": "Alba Berlin",
-   "homeNames": {
-    "tr": "BC Igokea",
-    "en": "BC Igokea",
-    "de": "BC Igokea",
-    "es": "BC Igokea",
-    "fr": "BC Igokea",
-    "it": "BC Igokea",
-    "pt": "BC Igokea",
-    "ar": "BC Igokea"
-   },
-   "awayNames": {
-    "tr": "Alba Berlin",
-    "en": "Alba Berlin",
-    "de": "Alba Berlin",
-    "es": "Alba Berlin",
-    "fr": "Alba Berlin",
-    "it": "Alba Berlin",
-    "pt": "Alba Berlin",
-    "ar": "Alba Berlin"
-   },
-   "kickoffUtc": "2026-12-08T19:00:00Z",
-   "broadcasts": {
-    "TR": [
-     "FIBA Şampiyonlar Ligi Youtube"
-    ]
-   },
-   "sources": [
-    "sporekrani.com"
-   ]
-  },
-  {
-   "id": "football-20261208-blackburn-rovers-norwich-city",
-   "sport": "football",
-   "competitionId": "championship",
-   "tier": "regional",
-   "competition": {
-    "tr": "İngiltere Championship",
-    "en": "EFL Championship",
-    "de": "Championship",
-    "es": "Championship",
-    "fr": "Championship",
-    "it": "Championship",
-    "pt": "Championship",
-    "ar": "دوري البطولة الإنجليزي"
-   },
-   "home": "Blackburn Rovers",
-   "away": "Norwich City",
-   "homeNames": {
-    "tr": "Blackburn Rovers",
-    "en": "Blackburn Rovers",
-    "de": "Blackburn Rovers",
-    "es": "Blackburn Rovers",
-    "fr": "Blackburn Rovers",
-    "it": "Blackburn Rovers",
-    "pt": "Blackburn Rovers",
-    "ar": "Blackburn Rovers"
-   },
-   "awayNames": {
-    "tr": "Norwich City",
-    "en": "Norwich City",
-    "de": "Norwich City",
-    "es": "Norwich City",
-    "fr": "Norwich City",
-    "it": "Norwich City",
-    "pt": "Norwich City",
-    "ar": "نوريتش سيتي"
-   },
-   "kickoffUtc": "2026-12-08T19:45:00Z",
-   "broadcasts": {
-    "GB": [
-     "Sky Sports+ app",
-     "NOW"
-    ],
-    "NO": [
-     "Viaplay NO",
-     "TV 2 Play (NO)"
-    ]
-   },
-   "sources": [
-    "fotmob"
-   ]
-  },
-  {
-   "id": "football-20261208-millwall-sheffield-united",
-   "sport": "football",
-   "competitionId": "championship",
-   "tier": "regional",
-   "competition": {
-    "tr": "İngiltere Championship",
-    "en": "EFL Championship",
-    "de": "Championship",
-    "es": "Championship",
-    "fr": "Championship",
-    "it": "Championship",
-    "pt": "Championship",
-    "ar": "دوري البطولة الإنجليزي"
-   },
-   "home": "Millwall",
-   "away": "Sheffield United",
-   "homeNames": {
-    "tr": "Millwall",
-    "en": "Millwall",
-    "de": "Millwall",
-    "es": "Millwall",
-    "fr": "Millwall",
-    "it": "Millwall",
-    "pt": "Millwall",
-    "ar": "Millwall"
-   },
-   "awayNames": {
-    "tr": "Sheffield United",
-    "en": "Sheffield United",
-    "de": "Sheffield United",
-    "es": "Sheffield United",
-    "fr": "Sheffield United",
-    "it": "Sheffield United",
-    "pt": "Sheffield United",
-    "ar": "Sheffield United"
-   },
-   "kickoffUtc": "2026-12-08T19:45:00Z",
-   "broadcasts": {
-    "GB": [
-     "Sky Sports+ app",
-     "NOW"
-    ],
-    "NO": [
-     "TV 2 Play (NO)",
-     "Viaplay NO"
-    ]
-   },
-   "sources": [
-    "fotmob"
-   ]
-  },
-  {
-   "id": "football-20261208-qpr-wolverhampton-wanderers",
-   "sport": "football",
-   "competitionId": "championship",
-   "tier": "regional",
-   "competition": {
-    "tr": "İngiltere Championship",
-    "en": "EFL Championship",
-    "de": "Championship",
-    "es": "Championship",
-    "fr": "Championship",
-    "it": "Championship",
-    "pt": "Championship",
-    "ar": "دوري البطولة الإنجليزي"
-   },
-   "home": "QPR",
-   "away": "Wolverhampton Wanderers",
-   "homeNames": {
-    "tr": "QPR",
-    "en": "Queens Park Rangers",
-    "de": "Queens Park Rangers",
-    "es": "Queens Park Rangers",
-    "fr": "Queens Park Rangers",
-    "it": "Queens Park Rangers",
-    "pt": "Queens Park Rangers",
-    "ar": "كوينز بارك رينجرز"
-   },
-   "awayNames": {
-    "tr": "Wolverhampton Wanderers",
-    "en": "Wolverhampton Wanderers",
-    "de": "Wolverhampton Wanderers",
-    "es": "Wolverhampton Wanderers",
-    "fr": "Wolverhampton Wanderers",
-    "it": "Wolverhampton Wanderers",
-    "pt": "Wolverhampton Wanderers",
-    "ar": "Wolverhampton Wanderers"
-   },
-   "kickoffUtc": "2026-12-08T19:45:00Z",
-   "broadcasts": {
-    "GB": [
-     "Sky Sports+ app",
-     "NOW"
-    ],
-    "NO": [
-     "Viaplay NO",
-     "TV 2 Play (NO)"
-    ],
-    "US": [
-     "Paramount+ (US)"
-    ]
-   },
-   "sources": [
-    "fotmob"
-   ]
-  },
-  {
-   "id": "football-20261208-swansea-city-bolton-wanderers",
-   "sport": "football",
-   "competitionId": "championship",
-   "tier": "regional",
-   "competition": {
-    "tr": "İngiltere Championship",
-    "en": "EFL Championship",
-    "de": "Championship",
-    "es": "Championship",
-    "fr": "Championship",
-    "it": "Championship",
-    "pt": "Championship",
-    "ar": "دوري البطولة الإنجليزي"
-   },
-   "home": "Swansea City",
-   "away": "Bolton Wanderers",
-   "homeNames": {
-    "tr": "Swansea City",
-    "en": "Swansea City",
-    "de": "Swansea City",
-    "es": "Swansea City",
-    "fr": "Swansea City",
-    "it": "Swansea City",
-    "pt": "Swansea City",
-    "ar": "سوانزي سيتي"
-   },
-   "awayNames": {
-    "tr": "Bolton Wanderers",
-    "en": "Bolton Wanderers",
-    "de": "Bolton Wanderers",
-    "es": "Bolton Wanderers",
-    "fr": "Bolton Wanderers",
-    "it": "Bolton Wanderers",
-    "pt": "Bolton Wanderers",
-    "ar": "Bolton Wanderers"
-   },
-   "kickoffUtc": "2026-12-08T19:45:00Z",
-   "broadcasts": {
-    "GB": [
-     "Sky Sports+ app",
-     "NOW"
-    ],
-    "NO": [
-     "Viaplay NO",
-     "TV 2 Play (NO)"
-    ]
-   },
-   "sources": [
-    "fotmob"
-   ]
-  },
-  {
-   "id": "football-20261208-west-brom-cardiff-city",
-   "sport": "football",
-   "competitionId": "championship",
-   "tier": "regional",
-   "competition": {
-    "tr": "İngiltere Championship",
-    "en": "EFL Championship",
-    "de": "Championship",
-    "es": "Championship",
-    "fr": "Championship",
-    "it": "Championship",
-    "pt": "Championship",
-    "ar": "دوري البطولة الإنجليزي"
-   },
-   "home": "West Brom",
-   "away": "Cardiff City",
-   "homeNames": {
-    "tr": "West Bromwich Albion",
-    "en": "West Bromwich Albion",
-    "de": "West Bromwich Albion",
-    "es": "West Bromwich Albion",
-    "fr": "West Bromwich Albion",
-    "it": "West Bromwich Albion",
-    "pt": "West Bromwich Albion",
-    "ar": "West Bromwich Albion"
-   },
-   "awayNames": {
-    "tr": "Cardiff City",
-    "en": "Cardiff City",
-    "de": "Cardiff City",
-    "es": "Cardiff City",
-    "fr": "Cardiff City",
-    "it": "Cardiff City",
-    "pt": "Cardiff City",
-    "ar": "Cardiff City"
-   },
-   "kickoffUtc": "2026-12-08T19:45:00Z",
-   "broadcasts": {
-    "GB": [
-     "Sky Sports+ app",
-     "Sky Sports+ HD",
-     "NOW"
-    ],
-    "NO": [
-     "Viaplay NO",
-     "TV 2 Play (NO)"
-    ]
-   },
-   "sources": [
-    "fotmob"
-   ]
-  },
-  {
-   "id": "football-20261208-wrexham-charlton-athletic",
-   "sport": "football",
-   "competitionId": "championship",
-   "tier": "regional",
-   "competition": {
-    "tr": "İngiltere Championship",
-    "en": "EFL Championship",
-    "de": "Championship",
-    "es": "Championship",
-    "fr": "Championship",
-    "it": "Championship",
-    "pt": "Championship",
-    "ar": "دوري البطولة الإنجليزي"
-   },
-   "home": "Wrexham",
-   "away": "Charlton Athletic",
-   "homeNames": {
-    "tr": "Wrexham",
-    "en": "Wrexham",
-    "de": "Wrexham",
-    "es": "Wrexham",
-    "fr": "Wrexham",
-    "it": "Wrexham",
-    "pt": "Wrexham",
-    "ar": "Wrexham"
-   },
-   "awayNames": {
-    "tr": "Charlton Athletic",
-    "en": "Charlton Athletic",
-    "de": "Charlton Athletic",
-    "es": "Charlton Athletic",
-    "fr": "Charlton Athletic",
-    "it": "Charlton Athletic",
-    "pt": "Charlton Athletic",
-    "ar": "تشارلتون أثلتيك"
-   },
-   "kickoffUtc": "2026-12-08T19:45:00Z",
-   "broadcasts": {
-    "GB": [
-     "Sky Sports+ app",
-     "NOW"
-    ],
-    "NO": [
-     "Viaplay NO",
-     "TV 2 Play (NO)"
-    ],
-    "US": [
-     "Paramount+ (US)"
-    ]
-   },
-   "sources": [
-    "fotmob"
-   ]
-  },
-  {
-   "id": "football-20261208-birmingham-city-watford",
-   "sport": "football",
-   "competitionId": "championship",
-   "tier": "regional",
-   "competition": {
-    "tr": "İngiltere Championship",
-    "en": "EFL Championship",
-    "de": "Championship",
-    "es": "Championship",
-    "fr": "Championship",
-    "it": "Championship",
-    "pt": "Championship",
-    "ar": "دوري البطولة الإنجليزي"
-   },
-   "home": "Birmingham City",
-   "away": "Watford",
-   "homeNames": {
-    "tr": "Birmingham City",
-    "en": "Birmingham City",
-    "de": "Birmingham City",
-    "es": "Birmingham City",
-    "fr": "Birmingham City",
-    "it": "Birmingham City",
-    "pt": "Birmingham City",
-    "ar": "برمنغهام سيتي"
-   },
-   "awayNames": {
-    "tr": "Watford",
-    "en": "Watford",
-    "de": "FC Watford",
-    "es": "Watford",
-    "fr": "Watford",
-    "it": "Watford",
-    "pt": "Watford",
-    "ar": "واتفورد"
-   },
-   "kickoffUtc": "2026-12-08T20:00:00Z",
-   "broadcasts": {
-    "GB": [
-     "Sky Sports+ app",
-     "NOW"
-    ],
-    "NO": [
-     "TV 2 Play (NO)",
-     "Viaplay NO"
-    ]
-   },
-   "sources": [
-    "fotmob"
-   ]
-  },
-  {
-   "id": "football-20261208-west-ham-middlesbrough",
-   "sport": "football",
-   "competitionId": "championship",
-   "tier": "regional",
-   "competition": {
-    "tr": "İngiltere Championship",
-    "en": "EFL Championship",
-    "de": "Championship",
-    "es": "Championship",
-    "fr": "Championship",
-    "it": "Championship",
-    "pt": "Championship",
-    "ar": "دوري البطولة الإنجليزي"
-   },
-   "home": "West Ham",
-   "away": "Middlesbrough",
-   "homeNames": {
-    "tr": "West Ham",
-    "en": "West Ham United",
-    "de": "West Ham",
-    "es": "West Ham",
-    "fr": "West Ham",
-    "it": "West Ham",
-    "pt": "West Ham",
-    "ar": "وست هام"
-   },
-   "awayNames": {
-    "tr": "Middlesbrough",
-    "en": "Middlesbrough",
-    "de": "FC Middlesbrough",
-    "es": "Middlesbrough",
-    "fr": "Middlesbrough",
-    "it": "Middlesbrough",
-    "pt": "Middlesbrough",
-    "ar": "ميدلزبره"
-   },
-   "kickoffUtc": "2026-12-08T20:00:00Z",
-   "broadcasts": {
-    "FR": [
-     "beIN Sports MAX 6 (FR)"
-    ],
-    "PT": [
-     "Sport TV 1"
-    ],
-    "TR": [
-     "S Sport Plus"
-    ],
-    "DE": [
-     "Sky Sport Premier League",
-     "Sky Top Event",
-     "WOW"
-    ],
-    "GB": [
-     "Sky Sports Football",
-     "Sky Sports Main Event",
-     "Sky Sports+ app",
-     "Sky Sports UHD 1"
-    ],
-    "HR": [
-     "Arena Sport 9 Croatia"
-    ],
-    "NO": [
-     "TV 2 Play (NO)",
-     "V sport 2 NO",
-     "Viaplay NO"
-    ],
-    "NL": [
-     "Viaplay NL"
-    ],
-    "AR": [
-     "Disney+ Premium"
-    ],
-    "BR": [
-     "ESPN",
-     "Disney+ Premium"
-    ],
-    "AT": [
-     "Sky Sports Premier League",
-     "Sky Sport Top Event",
-     "Sky Stream"
-    ],
-    "CA": [
-     "DAZN Canada"
-    ],
-    "JP": [
-     "DAZN"
-    ],
-    "MX": [
-     "ESPN 2",
-     "Disney+ Premium"
-    ],
-    "NZ": [
-     "beIN Sports Connect New Zealand"
-    ],
-    "CO": [
-     "Disney+ Premium"
-    ],
-    "US": [
-     "Paramount+ (US)"
-    ],
-    "AU": [
-     "beIN Sports 3"
-    ],
-    "GH": [
-     "ESPN Africa"
-    ],
-    "ZA": [
-     "ESPN Africa"
-    ],
-    "NG": [
-     "ESPN Africa"
-    ],
-    "CL": [
-     "Disney+ Premium"
-    ],
-    "PE": [
-     "Disney+ Premium"
-    ],
-    "UY": [
-     "Disney+ Premium"
-    ],
-    "EC": [
-     "Disney+ Premium"
-    ],
-    "MA": [
-     "beIN Sports 9",
-     "beIN Sports English 2"
-    ],
-    "PY": [
-     "Disney+ Premium"
-    ],
-    "SA": [
-     "beIN Sports MENA 9",
-     "TOD TV",
-     "beIN Sports MAX 6"
-    ],
-    "QA": [
-     "beIN Sports MENA 9",
-     "TOD TV",
-     "beIN Sports MAX 6"
-    ],
-    "AE": [
-     "beIN Sports MENA 9",
-     "TOD TV",
-     "beIN Sports MAX 6"
-    ],
-    "EG": [
-     "beIN Sports MENA 9",
-     "TOD TV",
-     "beIN Sports MAX 6"
-    ],
-    "DZ": [
-     "beIN Sports MENA 9",
-     "TOD TV",
-     "beIN Sports MAX 6"
-    ],
-    "TN": [
-     "beIN Sports MENA 9",
-     "TOD TV",
-     "beIN Sports MAX 6"
-    ],
-    "IQ": [
-     "beIN Sports MENA 9",
-     "TOD TV",
-     "beIN Sports MAX 6"
-    ],
-    "JO": [
-     "beIN Sports MENA 9",
-     "TOD TV",
-     "beIN Sports MAX 6"
-    ],
-    "OM": [
-     "beIN Sports MENA 9",
-     "TOD TV",
-     "beIN Sports MAX 6"
-    ],
-    "LY": [
-     "beIN Sports MENA 9",
-     "TOD TV",
-     "beIN Sports MAX 6"
-    ],
-    "KW": [
-     "beIN Sports MENA 9",
-     "TOD TV",
-     "beIN Sports MAX 6"
-    ],
-    "BH": [
-     "beIN Sports MENA 9",
-     "TOD TV",
-     "beIN Sports MAX 6"
-    ]
-   },
-   "sources": [
-    "fotmob"
-   ]
-  },
-  {
-   "id": "football-20261208-bayern-munich-slavia-prague",
-   "sport": "football",
-   "competitionId": "champions",
-   "tier": "global",
-   "competition": {
-    "tr": "UEFA Şampiyonlar Ligi",
-    "en": "UEFA Champions League",
-    "de": "UEFA Champions League",
-    "es": "Liga de Campeones",
-    "fr": "Ligue des Champions",
-    "it": "UEFA Champions League",
-    "pt": "Liga dos Campeões",
-    "ar": "دوري أبطال أوروبا"
-   },
-   "home": "Bayern Munich",
-   "away": "Slavia Prague",
-   "homeNames": {
-    "tr": "Bayern Münih",
-    "en": "Bayern Munich",
-    "de": "FC Bayern München",
-    "es": "Bayern Múnich",
-    "fr": "Bayern Munich",
-    "it": "Bayern Monaco",
-    "pt": "Bayern de Munique",
-    "ar": "بايرن ميونيخ"
-   },
-   "awayNames": {
-    "tr": "Slavia Prag",
-    "en": "Slavia Prague",
-    "de": "Slavia Prag",
-    "es": "Slavia Praga",
-    "fr": "Slavia Prague",
-    "it": "Slavia Praga",
-    "pt": "Slavia Praga",
-    "ar": "سلافيا براغ"
-   },
-   "kickoffUtc": "2026-12-08T20:00:00Z",
-   "broadcasts": {
-    "IT": [
-     "Sky Sport 256",
-     "NOW TV (IT)"
-    ],
-    "FR": [
-     "Canal+ Live 3",
-     "Canal+ Live 2",
-     "myCANAL"
-    ],
-    "PT": [
-     "DAZN 4"
-    ],
-    "TR": [
-     "tabii Spor 2"
-    ],
-    "BE": [
-     "Pickx+ Sports 7",
-     "Play Sports",
-     "Play Sports 5"
-    ],
-    "ES": [
-     "M+ Liga de Campeones 4",
-     "M+ Liga de Campeones 6"
-    ],
-    "DE": [
-     "Prime Video (DE)"
-    ],
-    "GB": [
-     "TNT Sports 4",
-     "TNT Sports 9",
-     "HBO Max (UK)"
-    ],
-    "CZ": [
-     "Nova Sport 3"
-    ],
-    "HR": [
-     "Arena Sport 7",
-     "MAX To Go"
-    ],
-    "NO": [
-     "TV 2 Play (NO)"
-    ],
-    "CH": [
-     "Blue Sport 3 Live",
-     "Blue Sport 5 Direct",
-     "Blue Sport 4 Direct F",
-     "Blue Sport 4 Live D"
-    ],
-    "NL": [
-     "Ziggo Sport 3"
-    ],
-    "AR": [
-     "FOX Sports 2",
-     "Disney+ Premium"
-    ],
-    "BR": [
-     "HBO Max"
-    ],
-    "AT": [
-     "Sky Sport Austria 1",
-     "Sky Sport Austria 3",
-     "Sky Go"
-    ],
-    "KR": [
-     "SPOTV NOW"
-    ],
-    "CA": [
-     "DAZN Canada",
-     "OneSoccer"
-    ],
-    "JP": [
-     "WOWOWオンデマンド",
-     "Lemino"
-    ],
-    "MX": [
-     "FOX",
-     "FOX One"
-    ],
-    "NZ": [
-     "DAZN New Zealand"
-    ],
-    "CO": [
-     "ESPN",
-     "Disney+ Premium"
-    ],
-    "US": [
-     "ViX",
-     "Paramount+ (US)"
-    ],
-    "AU": [
-     "Stan Sport"
-    ],
-    "GH": [
-     "SuperSport Football"
-    ],
-    "ZA": [
-     "SuperSport Football"
-    ],
-    "NG": [
-     "SuperSport Football"
-    ],
-    "CL": [
-     "ESPN 2",
-     "Disney+ Premium"
-    ],
-    "PE": [
-     "ESPN 2",
-     "Disney+ Premium"
-    ],
-    "UY": [
-     "ESPN 2",
-     "Disney+ Premium"
-    ],
-    "EC": [
-     "ESPN",
-     "Disney+ Premium"
-    ],
-    "MA": [
-     "beIN Sports 5",
-     "beIN CONNECT"
-    ],
-    "PY": [
-     "ESPN 2",
-     "Disney+ Premium"
-    ],
-    "GT": [
-     "Disney+"
-    ],
-    "SA": [
-     "beIN Sports"
-    ],
-    "DZ": [
-     "beIN Sports"
-    ],
-    "IQ": [
-     "beIN Sports"
-    ],
-    "JO": [
-     "beIN Sports"
-    ],
-    "EG": [
-     "beIN Sports"
-    ],
-    "OM": [
-     "beIN Sports"
-    ],
-    "QA": [
-     "beIN Sports"
-    ],
-    "AE": [
-     "beIN Sports"
-    ],
-    "TN": [
-     "beIN Sports"
-    ],
-    "LY": [
-     "beIN Sports"
-    ],
-    "SN": [
-     "Canal+"
-    ],
-    "CI": [
-     "Canal+"
-    ],
-    "ML": [
-     "Canal+"
-    ],
-    "KW": [
-     "beIN Sports MENA 5",
-     "TOD TV"
-    ],
-    "BH": [
-     "beIN Sports MENA 5",
-     "TOD TV"
-    ]
-   },
-   "sources": [
-    "fotmob"
-   ]
-  },
-  {
-   "id": "football-20261208-barcelona-man-city",
-   "sport": "football",
-   "competitionId": "champions",
-   "tier": "global",
-   "competition": {
-    "tr": "UEFA Şampiyonlar Ligi",
-    "en": "UEFA Champions League",
-    "de": "UEFA Champions League",
-    "es": "Liga de Campeones",
-    "fr": "Ligue des Champions",
-    "it": "UEFA Champions League",
-    "pt": "Liga dos Campeões",
-    "ar": "دوري أبطال أوروبا"
-   },
-   "home": "Barcelona",
-   "away": "Man City",
-   "homeNames": {
-    "tr": "Barcelona",
-    "en": "Barcelona",
-    "de": "FC Barcelona",
-    "es": "FC Barcelona",
-    "fr": "FC Barcelone",
-    "it": "Barcellona",
-    "pt": "Barcelona",
-    "ar": "برشلونة"
-   },
-   "awayNames": {
-    "tr": "Manchester City",
-    "en": "Manchester City",
-    "de": "Manchester City",
-    "es": "Manchester City",
-    "fr": "Manchester City",
-    "it": "Manchester City",
-    "pt": "Manchester City",
-    "ar": "Manchester City"
-   },
-   "kickoffUtc": "2026-12-08T20:00:00Z",
-   "broadcasts": {
-    "IT": [
-     "Sky Sport 254",
-     "Sky Sport Calcio",
-     "NOW TV (IT)"
-    ],
-    "FR": [
-     "Canal+ Sport",
-     "myCANAL"
-    ],
-    "PT": [
-     "DAZN 1"
-    ],
-    "TR": [
-     "tabii Spor"
-    ],
-    "BE": [
-     "Pickx+ Sports 3",
-     "Play Sports",
-     "Play Sports 3"
-    ],
-    "ES": [
-     "Movistar Plus+",
-     "LaLiga TV Bar",
-     "M+ Liga de Campeones",
-     "M+ Liga de Campeones 4"
-    ],
-    "DE": [
-     "DAZN Deutschland"
-    ],
-    "GB": [
-     "Amazon Prime UK"
-    ],
-    "CZ": [
-     "Nova Sport 4"
-    ],
-    "HR": [
-     "MAX To Go",
-     "Arena Sport 1"
-    ],
-    "NO": [
-     "TV 2 Play (NO)"
-    ],
-    "CH": [
-     "Blue Sport D 1",
-     "Blue Sport F",
-     "Blue Sport 1 Direct F",
-     "Blue Sport 2 Direct F"
-    ],
-    "NL": [
-     "Ziggo Sport Kanaal 14",
-     "Ziggo Sport"
-    ],
-    "AR": [
-     "ESPN",
-     "Disney+ Premium"
-    ],
-    "BR": [
-     "TNT",
-     "SBT",
-     "HBO Max"
-    ],
-    "AT": [
-     "Sky Sport Austria 1",
-     "Sky Sport Austria 2",
-     "Sky Go",
-     "WOW"
-    ],
-    "KR": [
-     "SPOTV NOW"
-    ],
-    "CA": [
-     "DAZN Canada"
-    ],
-    "JP": [
-     "WOWOWプライム",
-     "WOWOWオンデマンド",
-     "Lemino"
-    ],
-    "MX": [
-     "TNT Sports",
-     "TNT",
-     "HBO MAX"
-    ],
-    "NZ": [
-     "DAZN New Zealand"
-    ],
-    "CO": [
-     "ESPN 2",
-     "Disney+ Premium"
-    ],
-    "US": [
-     "UniMás",
-     "ViX",
-     "TUDN (US)",
-     "Paramount+ (US)"
-    ],
-    "AU": [
-     "Stan Sport"
-    ],
-    "GH": [
-     "SuperSport Football Plus ROA"
-    ],
-    "ZA": [
-     "SuperSport Football Plus"
-    ],
-    "NG": [
-     "SuperSport Football Plus Nigeria"
-    ],
-    "CL": [
-     "ESPN",
-     "Disney+ Premium"
-    ],
-    "PE": [
-     "ESPN",
-     "Disney+ Premium"
-    ],
-    "UY": [
-     "ESPN",
-     "Disney+ Premium"
-    ],
-    "EC": [
-     "ESPN 2",
-     "Disney+ Premium"
-    ],
-    "MA": [
-     "beIN Sports 2 France",
-     "beIN Sports 1",
-     "beIN CONNECT",
-     "beIN Sports English"
-    ],
-    "PY": [
-     "ESPN",
-     "Disney+ Premium"
-    ],
-    "GT": [
-     "Disney+"
-    ],
-    "SA": [
-     "beIN Sports"
-    ],
-    "DZ": [
-     "beIN Sports"
-    ],
-    "IQ": [
-     "beIN Sports"
-    ],
-    "JO": [
-     "beIN Sports"
-    ],
-    "EG": [
-     "beIN Sports"
-    ],
-    "OM": [
-     "beIN Sports"
-    ],
-    "QA": [
-     "beIN Sports"
-    ],
-    "AE": [
-     "beIN Sports"
-    ],
-    "TN": [
-     "beIN Sports"
-    ],
-    "LY": [
-     "beIN Sports"
-    ],
-    "SN": [
-     "Canal+"
-    ],
-    "CI": [
-     "Canal+"
-    ],
-    "ML": [
-     "Canal+"
-    ],
-    "KW": [
-     "beIN Sports MENA 1",
-     "TOD TV"
-    ],
-    "BH": [
-     "beIN Sports MENA 1",
-     "TOD TV"
-    ]
-   },
-   "sources": [
-    "fotmob"
-   ]
-  },
-  {
-   "id": "football-20261208-roma-sporting-cp",
-   "sport": "football",
-   "competitionId": "champions",
-   "tier": "global",
-   "competition": {
-    "tr": "UEFA Şampiyonlar Ligi",
-    "en": "UEFA Champions League",
-    "de": "UEFA Champions League",
-    "es": "Liga de Campeones",
-    "fr": "Ligue des Champions",
-    "it": "UEFA Champions League",
-    "pt": "Liga dos Campeões",
-    "ar": "دوري أبطال أوروبا"
-   },
-   "home": "Roma",
-   "away": "Sporting CP",
-   "homeNames": {
-    "tr": "Roma",
-    "en": "AS Roma",
-    "de": "AS Rom",
-    "es": "AS Roma",
-    "fr": "AS Rome",
-    "it": "AS Roma",
-    "pt": "AS Roma",
-    "ar": "روما"
-   },
-   "awayNames": {
-    "tr": "Sporting Lizbon",
-    "en": "Sporting CP",
-    "de": "Sporting Lissabon",
-    "es": "Sporting de Portugal",
-    "fr": "Sporting CP",
-    "it": "Sporting Lisbona",
-    "pt": "Sporting",
-    "ar": "سبورتينغ لشبونة"
-   },
-   "kickoffUtc": "2026-12-08T20:00:00Z",
-   "broadcasts": {
-    "IT": [
-     "Sky Sport 252",
-     "Sky Sport 4K (IT)",
-     "Sky Sport Uno",
-     "NOW TV (IT)"
-    ],
-    "FR": [
-     "Canal+ Live 5",
-     "myCANAL"
-    ],
-    "PT": [
-     "Sport TV 5"
-    ],
-    "TR": [
-     "tabii Spor 3"
-    ],
-    "BE": [
-     "Pickx+ Sports 6",
-     "Play Sports 6"
-    ],
-    "ES": [
-     "M+ Liga de Campeones 4",
-     "M+ Liga de Campeones 7"
-    ],
-    "DE": [
-     "DAZN Deutschland"
-    ],
-    "GB": [
-     "TNT Sports 5",
-     "HBO Max (UK)"
-    ],
-    "HR": [
-     "MAX To Go",
-     "Arena Sport 8"
-    ],
-    "NO": [
-     "TV 2 Play (NO)"
-    ],
-    "CH": [
-     "Blue Sport 4 Live",
-     "Blue Sport 6 Direct"
-    ],
-    "NL": [
-     "Ziggo Sport 6"
-    ],
-    "AR": [
-     "ESPN 3",
-     "Disney+ Premium"
-    ],
-    "BR": [
-     "HBO Max"
-    ],
-    "AT": [
-     "Sky Sport Austria 1",
-     "Sky Sport Austria 6",
-     "Sky Go",
-     "WOW"
-    ],
-    "KR": [
-     "SPOTV NOW"
-    ],
-    "CA": [
-     "DAZN Canada"
-    ],
-    "JP": [
-     "WOWOWオンデマンド",
-     "Lemino"
-    ],
-    "MX": [
-     "HBO MAX"
-    ],
-    "NZ": [
-     "DAZN New Zealand"
-    ],
-    "CO": [
-     "ESPN 3",
-     "Disney+ Premium"
-    ],
-    "US": [
-     "ViX",
-     "CBS Sports Network",
-     "Paramount+ (US)"
-    ],
-    "AU": [
-     "Stan Sport"
-    ],
-    "GH": [
-     "SuperSport 1 Africa"
-    ],
-    "ZA": [
-     "SuperSport Kickoff"
-    ],
-    "NG": [
-     "SuperSport Kickoff"
-    ],
-    "CL": [
-     "ESPN 3",
-     "Disney+ Premium"
-    ],
-    "PE": [
-     "ESPN 3",
-     "Disney+ Premium"
-    ],
-    "UY": [
-     "ESPN 3",
-     "Disney+ Premium"
-    ],
-    "EC": [
-     "ESPN 3",
-     "Disney+ Premium"
-    ],
-    "MA": [
-     "beIN Sports 6",
-     "beIN CONNECT"
-    ],
-    "PY": [
-     "ESPN 3",
-     "Disney+ Premium"
-    ],
-    "GT": [
-     "Disney+"
-    ],
-    "SA": [
-     "beIN Sports"
-    ],
-    "DZ": [
-     "beIN Sports"
-    ],
-    "IQ": [
-     "beIN Sports"
-    ],
-    "JO": [
-     "beIN Sports"
-    ],
-    "EG": [
-     "beIN Sports"
-    ],
-    "OM": [
-     "beIN Sports"
-    ],
-    "QA": [
-     "beIN Sports"
-    ],
-    "AE": [
-     "beIN Sports"
-    ],
-    "TN": [
-     "beIN Sports"
-    ],
-    "LY": [
-     "beIN Sports"
-    ],
-    "SN": [
-     "Canal+"
-    ],
-    "CI": [
-     "Canal+"
-    ],
-    "ML": [
-     "Canal+"
-    ],
-    "KW": [
-     "beIN Sports MENA 6",
-     "TOD TV"
-    ],
-    "BH": [
-     "beIN Sports MENA 6",
-     "TOD TV"
-    ]
-   },
-   "sources": [
-    "fotmob"
-   ]
-  },
-  {
-   "id": "football-20261208-aston-villa-psg",
-   "sport": "football",
-   "competitionId": "champions",
-   "tier": "global",
-   "competition": {
-    "tr": "UEFA Şampiyonlar Ligi",
-    "en": "UEFA Champions League",
-    "de": "UEFA Champions League",
-    "es": "Liga de Campeones",
-    "fr": "Ligue des Champions",
-    "it": "UEFA Champions League",
-    "pt": "Liga dos Campeões",
-    "ar": "دوري أبطال أوروبا"
-   },
-   "home": "Aston Villa",
-   "away": "PSG",
-   "homeNames": {
-    "tr": "Aston Villa",
-    "en": "Aston Villa",
-    "de": "Aston Villa",
-    "es": "Aston Villa",
-    "fr": "Aston Villa",
-    "it": "Aston Villa",
-    "pt": "Aston Villa",
-    "ar": "أستون فيلا"
-   },
-   "awayNames": {
-    "tr": "PSG",
-    "en": "Paris Saint-Germain",
-    "de": "Paris Saint-Germain",
-    "es": "PSG",
-    "fr": "Paris Saint-Germain",
-    "it": "PSG",
-    "pt": "PSG",
-    "ar": "باريس سان جيرمان"
-   },
-   "kickoffUtc": "2026-12-08T20:00:00Z",
-   "broadcasts": {
-    "IT": [
-     "Sky Sport Mix (IT)",
-     "Sky Sport 255",
-     "NOW TV (IT)"
-    ],
-    "FR": [
-     "Canal+ Foot",
-     "myCANAL"
-    ],
-    "PT": [
-     "DAZN 3"
-    ],
-    "TR": [
-     "tabii Spor 1"
-    ],
-    "BE": [
-     "Play Sports",
-     "Pickx+ Sports 4",
-     "Play Sports 4"
-    ],
-    "ES": [
-     "M+ Liga de Campeones 3",
-     "M+ Liga de Campeones 4"
-    ],
-    "DE": [
-     "DAZN Deutschland"
-    ],
-    "GB": [
-     "TNT Sports Ultimate",
-     "TNT Sports 1",
-     "HBO Max (UK)"
-    ],
-    "CZ": [
-     "Nova Sport 5"
-    ],
-    "HR": [
-     "MAX To Go",
-     "Arena Sport 5 Croatia",
-     "Arena Sport 5"
-    ],
-    "NO": [
-     "TV 2 Play (NO)",
-     "TV 2 Sport 1"
-    ],
-    "CH": [
-     "CANAL+ Foot",
-     "CANAL+ Sport Event 1",
-     "Blue Sport 7 Live",
-     "Blue Sport D 2"
-    ],
-    "NL": [
-     "Ziggo Sport 2"
-    ],
-    "AR": [
-     "FOX Sports",
-     "Disney+ Premium"
-    ],
-    "BR": [
-     "TNT Sports YouTube",
-     "HBO Max"
-    ],
-    "AT": [
-     "Sky Sport Austria 1",
-     "Sky Sport Austria 4",
-     "Sky Go",
-     "WOW"
-    ],
-    "KR": [
-     "SPOTV NOW"
-    ],
-    "CA": [
-     "DAZN Canada"
-    ],
-    "JP": [
-     "WOWOWライブ",
-     "WOWOWオンデマンド",
-     "Lemino"
-    ],
-    "MX": [
-     "HBO MAX",
-     "Space"
-    ],
-    "NZ": [
-     "DAZN New Zealand"
-    ],
-    "CO": [
-     "ESPN 5",
-     "Disney+ Premium"
-    ],
-    "US": [
-     "DAZN US (Español)",
-     "Paramount+ (US)"
-    ],
-    "AU": [
-     "Stan Sport"
-    ],
-    "GH": [
-     "Supersport Grandstand ROA"
-    ],
-    "ZA": [
-     "SuperSport PSL",
-     "SuperSport Action"
-    ],
-    "NG": [
-     "Supersport Grandstand ROA",
-     "SuperSport Action Africa"
-    ],
-    "CL": [
-     "ESPN Premium",
-     "ESPN 5",
-     "Disney+ Premium"
-    ],
-    "PE": [
-     "ESPN 5",
-     "Disney+ Premium"
-    ],
-    "UY": [
-     "ESPN 5",
-     "Disney+ Premium"
-    ],
-    "EC": [
-     "ESPN 5",
-     "Disney+ Premium"
-    ],
-    "MA": [
-     "beIN Sports 2",
-     "beIN CONNECT",
-     "beIN Sports France"
-    ],
-    "PY": [
-     "ESPN 5",
-     "Disney+ Premium"
-    ],
-    "GT": [
-     "Disney+"
-    ],
-    "SA": [
-     "beIN Sports"
-    ],
-    "DZ": [
-     "beIN Sports"
-    ],
-    "IQ": [
-     "beIN Sports"
-    ],
-    "JO": [
-     "beIN Sports"
-    ],
-    "EG": [
-     "beIN Sports"
-    ],
-    "OM": [
-     "beIN Sports"
-    ],
-    "QA": [
-     "beIN Sports"
-    ],
-    "AE": [
-     "beIN Sports"
-    ],
-    "TN": [
-     "beIN Sports"
-    ],
-    "LY": [
-     "beIN Sports"
-    ],
-    "SN": [
-     "Canal+"
-    ],
-    "CI": [
-     "Canal+"
-    ],
-    "ML": [
-     "Canal+"
-    ],
-    "KW": [
-     "beIN Sports MENA 2",
-     "TOD TV"
-    ],
-    "BH": [
-     "beIN Sports MENA 2",
-     "TOD TV"
-    ]
-   },
-   "sources": [
-    "fotmob"
-   ]
-  },
-  {
-   "id": "football-20261208-man-utd-rb-leipzig",
-   "sport": "football",
-   "competitionId": "champions",
-   "tier": "global",
-   "competition": {
-    "tr": "UEFA Şampiyonlar Ligi",
-    "en": "UEFA Champions League",
-    "de": "UEFA Champions League",
-    "es": "Liga de Campeones",
-    "fr": "Ligue des Champions",
-    "it": "UEFA Champions League",
-    "pt": "Liga dos Campeões",
-    "ar": "دوري أبطال أوروبا"
-   },
-   "home": "Man Utd",
-   "away": "RB Leipzig",
-   "homeNames": {
-    "tr": "Manchester United",
-    "en": "Manchester United",
-    "de": "Manchester United",
-    "es": "Manchester United",
-    "fr": "Manchester United",
-    "it": "Manchester United",
-    "pt": "Manchester United",
-    "ar": "مانشستر يونايتد"
-   },
-   "awayNames": {
-    "tr": "RB Leipzig",
-    "en": "RB Leipzig",
-    "de": "RB Leipzig",
-    "es": "RB Leipzig",
-    "fr": "RB Leipzig",
-    "it": "RB Lipsia",
-    "pt": "RB Leipzig",
-    "ar": "آر بي لايبزيغ"
-   },
-   "kickoffUtc": "2026-12-08T20:00:00Z",
-   "broadcasts": {
-    "IT": [
-     "Sky Sport 257",
-     "NOW TV (IT)"
-    ],
-    "FR": [
-     "Canal+ Live 4",
-     "myCANAL"
-    ],
-    "PT": [
-     "DAZN 2"
-    ],
-    "TR": [
-     "tabii Spor 4"
-    ],
-    "BE": [
-     "Pickx+ Sports 5"
-    ],
-    "ES": [
-     "M+ Liga de Campeones 4",
-     "M+ Liga de Campeones 5"
-    ],
-    "DE": [
-     "DAZN Deutschland"
-    ],
-    "GB": [
-     "TNT Sports 2",
-     "HBO Max (UK)"
-    ],
-    "CZ": [
-     "Nova Sport 6"
-    ],
-    "HR": [
-     "Arena Sport 3",
-     "Arena Sport 3 Croatia",
-     "Arena Sport 1",
-     "MAX To Go"
-    ],
-    "NO": [
-     "TV 2 Play (NO)"
-    ],
-    "CH": [
-     "Blue Sport 2 Live",
-     "Blue Sport 4 Direct"
-    ],
-    "NL": [
-     "Ziggo Sport 5"
-    ],
-    "AR": [
-     "ESPN 2",
-     "Disney+ Premium"
-    ],
-    "BR": [
-     "Space",
-     "HBO Max"
-    ],
-    "AT": [
-     "Sky Sport Austria 1",
-     "Sky Sport Austria 5",
-     "Sky Go"
-    ],
-    "KR": [
-     "SPOTV NOW"
-    ],
-    "CA": [
-     "DAZN Canada"
-    ],
-    "JP": [
-     "WOWOWオンデマンド",
-     "Lemino",
-     "WOWOWシネマ"
-    ],
-    "MX": [
-     "FOX One",
-     "FOX+"
-    ],
-    "NZ": [
-     "DAZN New Zealand"
-    ],
-    "CO": [
-     "ESPN 7",
-     "Disney+ Premium"
-    ],
-    "US": [
-     "ViX",
-     "Paramount+ (US)"
-    ],
-    "AU": [
-     "Stan Sport"
-    ],
-    "GH": [
-     "SuperSport Premier League ROA"
-    ],
-    "ZA": [
-     "SuperSport Premier League"
-    ],
-    "NG": [
-     "SuperSport Premier League Nigeria"
-    ],
-    "CL": [
-     "ESPN 7",
-     "Disney+ Premium"
-    ],
-    "PE": [
-     "ESPN 7",
-     "Disney+ Premium"
-    ],
-    "UY": [
-     "ESPN 7",
-     "Disney+ Premium"
-    ],
-    "EC": [
-     "ESPN 7",
-     "Disney+ Premium"
-    ],
-    "MA": [
-     "beIN Sports 4",
-     "beIN CONNECT"
-    ],
-    "PY": [
-     "ESPN 7",
-     "Disney+ Premium"
-    ],
-    "GT": [
-     "Disney+"
-    ],
-    "SA": [
-     "beIN Sports"
-    ],
-    "DZ": [
-     "beIN Sports"
-    ],
-    "IQ": [
-     "beIN Sports"
-    ],
-    "JO": [
-     "beIN Sports"
-    ],
-    "EG": [
-     "beIN Sports"
-    ],
-    "OM": [
-     "beIN Sports"
-    ],
-    "QA": [
-     "beIN Sports"
-    ],
-    "AE": [
-     "beIN Sports"
-    ],
-    "TN": [
-     "beIN Sports"
-    ],
-    "LY": [
-     "beIN Sports"
-    ],
-    "SN": [
-     "Canal+"
-    ],
-    "CI": [
-     "Canal+"
-    ],
-    "ML": [
-     "Canal+"
-    ],
-    "KW": [
-     "beIN Sports MENA 4",
-     "TOD TV"
-    ],
-    "BH": [
-     "beIN Sports MENA 4",
-     "TOD TV"
-    ]
-   },
-   "sources": [
-    "fotmob"
-   ]
-  },
-  {
-   "id": "football-20261208-napoli-club-brugge",
-   "sport": "football",
-   "competitionId": "champions",
-   "tier": "global",
-   "competition": {
-    "tr": "UEFA Şampiyonlar Ligi",
-    "en": "UEFA Champions League",
-    "de": "UEFA Champions League",
-    "es": "Liga de Campeones",
-    "fr": "Ligue des Champions",
-    "it": "UEFA Champions League",
-    "pt": "Liga dos Campeões",
-    "ar": "دوري أبطال أوروبا"
-   },
-   "home": "Napoli",
-   "away": "Club Brugge",
-   "homeNames": {
-    "tr": "Napoli",
-    "en": "SSC Napoli",
-    "de": "SSC Neapel",
-    "es": "Nápoles",
-    "fr": "Naples",
-    "it": "SSC Napoli",
-    "pt": "Nápoles",
-    "ar": "نابولي"
-   },
-   "awayNames": {
-    "tr": "Club Brugge",
-    "en": "Club Brugge",
-    "de": "Club Brugge",
-    "es": "Club Brugge",
-    "fr": "Club Bruges",
-    "it": "Club Brugge",
-    "pt": "Club Brugge",
-    "ar": "كلوب بروج"
-   },
-   "kickoffUtc": "2026-12-08T20:00:00Z",
-   "broadcasts": {
-    "IT": [
-     "Sky Sport 253",
-     "NOW TV (IT)"
-    ],
-    "FR": [
-     "Canal+ Live 7",
-     "myCANAL"
-    ],
-    "TR": [
-     "tabii Spor 5"
-    ],
-    "BE": [
-     "Pickx+ Sports 2",
-     "VTM GO",
-     "VTM 2"
-    ],
-    "ES": [
-     "M+ Liga de Campeones 4",
-     "M+ Liga de Campeones 8"
-    ],
-    "DE": [
-     "DAZN Deutschland"
-    ],
-    "GB": [
-     "TNT Sports 6",
-     "HBO Max (UK)"
-    ],
-    "HR": [
-     "Arena Sport 6",
-     "MAX To Go"
-    ],
-    "NO": [
-     "TV 2 Play (NO)"
-    ],
-    "CH": [
-     "Blue Sport 5 Live",
-     "Blue Sport 7 Direct"
-    ],
-    "AR": [
-     "ESPN 4",
-     "Disney+ Premium"
-    ],
-    "BR": [
-     "HBO Max"
-    ],
-    "AT": [
-     "Sky Sport Austria 1",
-     "Sky Sport Austria 7",
-     "Sky Go",
-     "WOW"
-    ],
-    "KR": [
-     "SPOTV NOW"
-    ],
-    "CA": [
-     "DAZN Canada"
-    ],
-    "JP": [
-     "WOWOWオンデマンド",
-     "Lemino"
-    ],
-    "MX": [
-     "FOX One"
-    ],
-    "NZ": [
-     "DAZN New Zealand"
-    ],
-    "CO": [
-     "ESPN 4",
-     "Disney+ Premium"
-    ],
-    "US": [
-     "ViX",
-     "CBS Sports Golazo",
-     "Paramount+ (US)",
-     "Pluto (US)"
-    ],
-    "AU": [
-     "Stan Sport"
-    ],
-    "GH": [
-     "SuperSport Laliga ROA"
-    ],
-    "ZA": [
-     "SuperSport Laliga"
-    ],
-    "NG": [
-     "SuperSport Laliga Nigeria"
-    ],
-    "CL": [
-     "ESPN 4",
-     "Disney+ Premium"
-    ],
-    "PE": [
-     "ESPN 4",
-     "Disney+ Premium"
-    ],
-    "UY": [
-     "ESPN 4",
-     "Disney+ Premium"
-    ],
-    "EC": [
-     "ESPN 4",
-     "Disney+ Premium"
-    ],
-    "MA": [
-     "beIN Sports 8",
-     "beIN CONNECT"
-    ],
-    "PY": [
-     "ESPN 4",
-     "Disney+ Premium"
-    ],
-    "PT": [
-     "tabii",
-     "DAZN"
-    ],
-    "NL": [
-     "Ziggo Sport"
-    ],
-    "GT": [
-     "Disney+"
-    ],
-    "SA": [
-     "beIN Sports"
-    ],
-    "DZ": [
-     "beIN Sports"
-    ],
-    "IQ": [
-     "beIN Sports"
-    ],
-    "JO": [
-     "beIN Sports"
-    ],
-    "EG": [
-     "beIN Sports"
-    ],
-    "OM": [
-     "beIN Sports"
-    ],
-    "QA": [
-     "beIN Sports"
-    ],
-    "AE": [
-     "beIN Sports"
-    ],
-    "TN": [
-     "beIN Sports"
-    ],
-    "LY": [
-     "beIN Sports"
-    ],
-    "SN": [
-     "Canal+"
-    ],
-    "CI": [
-     "Canal+"
-    ],
-    "ML": [
-     "Canal+"
-    ],
-    "KW": [
-     "beIN Sports MENA 8"
-    ],
-    "BH": [
-     "beIN Sports MENA 8"
-    ]
-   },
-   "sources": [
-    "fotmob"
-   ]
-  },
-  {
-   "id": "football-20261208-aek-athens-galatasaray",
-   "sport": "football",
-   "competitionId": "champions",
-   "tier": "global",
-   "competition": {
-    "tr": "UEFA Şampiyonlar Ligi",
-    "en": "UEFA Champions League",
-    "de": "UEFA Champions League",
-    "es": "Liga de Campeones",
-    "fr": "Ligue des Champions",
-    "it": "UEFA Champions League",
-    "pt": "Liga dos Campeões",
-    "ar": "دوري أبطال أوروبا"
-   },
-   "home": "AEK Athens",
-   "away": "Galatasaray",
-   "homeNames": {
-    "tr": "AEK Athens",
-    "en": "AEK Athens",
-    "de": "AEK Athens",
-    "es": "AEK Athens",
-    "fr": "AEK Athens",
-    "it": "AEK Athens",
-    "pt": "AEK Athens",
-    "ar": "أيك أثينا"
-   },
-   "awayNames": {
-    "tr": "Galatasaray",
-    "en": "Galatasaray",
-    "de": "Galatasaray",
-    "es": "Galatasaray",
-    "fr": "Galatasaray",
-    "it": "Galatasaray",
-    "pt": "Galatasaray",
-    "ar": "غلطة سراي"
-   },
-   "kickoffUtc": "2026-12-08T20:00:00Z",
-   "broadcasts": {
-    "IT": [
-     "Sky Sport 258",
-     "NOW TV (IT)"
-    ],
-    "FR": [
-     "Canal+ Live 6",
-     "myCANAL"
-    ],
-    "TR": [
-     "TRT 1"
-    ],
-    "BE": [
-     "Play Sports 7",
-     "Pickx+ Sports 8"
-    ],
-    "ES": [
-     "M+ Liga de Campeones 4",
-     "M+ Liga de Campeones 9"
-    ],
-    "DE": [
-     "DAZN Deutschland"
-    ],
-    "GB": [
-     "TNT Sports 7",
-     "HBO Max (UK)"
-    ],
-    "HR": [
-     "Arena Sport 10"
-    ],
-    "NO": [
-     "TV 2 Play (NO)"
-    ],
-    "CH": [
-     "Blue Sport 6 Live",
-     "Blue Sport 8 Direct"
-    ],
-    "AR": [
-     "Flow Sports",
-     "Disney+ Premium"
-    ],
-    "BR": [
-     "HBO Max"
-    ],
-    "AT": [
-     "Sky Sport Austria 1",
-     "Sky Go",
-     "Sky Sport Austria 8",
-     "WOW"
-    ],
-    "KR": [
-     "SPOTV NOW"
-    ],
-    "CA": [
-     "DAZN Canada"
-    ],
-    "JP": [
-     "WOWOWオンデマンド",
-     "Lemino"
-    ],
-    "MX": [
-     "HBO MAX"
-    ],
-    "NZ": [
-     "DAZN New Zealand"
-    ],
-    "CO": [
-     "ESPN 6",
-     "Disney+ Premium"
-    ],
-    "US": [
-     "ViX",
-     "Paramount+ (US)"
-    ],
-    "AU": [
-     "Stan Sport"
-    ],
-    "GH": [
-     "SuperSport Variety 1"
-    ],
-    "ZA": [
-     "SuperSport Extra"
-    ],
-    "NG": [
-     "SuperSport Extra"
-    ],
-    "CL": [
-     "ESPN 6",
-     "Disney+ Premium"
-    ],
-    "PE": [
-     "ESPN 6",
-     "Disney+ Premium"
-    ],
-    "UY": [
-     "ESPN 6",
-     "Disney+ Premium"
-    ],
-    "EC": [
-     "ESPN 6",
-     "Disney+ Premium"
-    ],
-    "MA": [
-     "beIN Sports 7",
-     "beIN CONNECT"
-    ],
-    "PY": [
-     "ESPN 6",
-     "Disney+ Premium"
-    ],
-    "PT": [
-     "tabii",
-     "DAZN"
-    ],
-    "NL": [
-     "Ziggo Sport"
-    ],
-    "GT": [
-     "Disney+"
-    ],
-    "SA": [
-     "beIN Sports"
-    ],
-    "DZ": [
-     "beIN Sports"
-    ],
-    "IQ": [
-     "beIN Sports"
-    ],
-    "JO": [
-     "beIN Sports"
-    ],
-    "EG": [
-     "beIN Sports"
-    ],
-    "OM": [
-     "beIN Sports"
-    ],
-    "QA": [
-     "beIN Sports"
-    ],
-    "AE": [
-     "beIN Sports"
-    ],
-    "TN": [
-     "beIN Sports"
-    ],
-    "LY": [
-     "beIN Sports"
-    ],
-    "SN": [
-     "Canal+"
-    ],
-    "CI": [
-     "Canal+"
-    ],
-    "ML": [
-     "Canal+"
-    ],
-    "KW": [
-     "beIN Sports MENA 7",
-     "TOD TV"
-    ],
-    "BH": [
-     "beIN Sports MENA 7",
-     "TOD TV"
-    ]
-   },
-   "sources": [
-    "fotmob"
-   ]
-  },
-  {
-   "id": "basketball-20261208-la-laguna-tenerife-london-lions",
-   "sport": "basketball",
-   "competitionId": "eurocup",
-   "tier": "regional",
-   "competition": {
-    "tr": "EuroCup",
-    "en": "EuroCup",
-    "de": "EuroCup",
-    "es": "EuroCup",
-    "fr": "EuroCup",
-    "it": "EuroCup",
-    "pt": "EuroCup",
-    "ar": "كأس أوروبا لكرة السلة"
-   },
-   "home": "La Laguna Tenerife",
-   "away": "London Lions",
-   "homeNames": {
-    "tr": "La Laguna Tenerife",
-    "en": "La Laguna Tenerife",
-    "de": "La Laguna Tenerife",
-    "es": "La Laguna Tenerife",
-    "fr": "La Laguna Tenerife",
-    "it": "La Laguna Tenerife",
-    "pt": "La Laguna Tenerife",
-    "ar": "لا لاغونا تينيريفي"
-   },
-   "awayNames": {
-    "tr": "London Lions",
-    "en": "London Lions",
-    "de": "London Lions",
-    "es": "London Lions",
-    "fr": "London Lions",
-    "it": "London Lions",
-    "pt": "London Lions",
-    "ar": "لندن لايونز"
-   },
-   "kickoffUtc": "2026-12-08T20:00:00Z",
-   "broadcasts": {
-    "TR": [
-     "Euroleague TV"
-    ]
-   },
-   "sources": [
-    "euroleague.net"
-   ]
-  },
   {
    "id": "football-20261208-universitario-de-deportes-alianza-lima",
    "sport": "football",
@@ -5160,7 +38,7 @@
     "fr": "Universitario de Deportes",
     "it": "Universitario de Deportes",
     "pt": "Universitario de Deportes",
-    "ar": "Universitario de Deportes"
+    "ar": "يونيفيرسيتاريو دي ديبورتيس ديل بيرو"
    },
    "awayNames": {
     "tr": "Alianza Lima",
@@ -5183,7 +61,8 @@
     ]
    },
    "sources": [
-    "fotmob"
+    "fotmob",
+    "kooora"
    ]
   },
   {
@@ -5461,7 +340,7 @@
     "fr": "Millonarios",
     "it": "Millonarios",
     "pt": "Millonarios",
-    "ar": "Millonarios"
+    "ar": "ميلوناريوس"
    },
    "awayNames": {
     "tr": "Deportivo Cali",
@@ -5486,7 +365,8 @@
     ]
    },
    "sources": [
-    "fotmob"
+    "fotmob",
+    "kooora"
    ]
   },
   {
@@ -5514,7 +394,7 @@
     "fr": "América de Cali",
     "it": "América de Cali",
     "pt": "América de Cali",
-    "ar": "América de Cali"
+    "ar": "أميركا دي كالي"
    },
    "awayNames": {
     "tr": "Atlético Bucaramanga",
@@ -5524,7 +404,7 @@
     "fr": "Atlético Bucaramanga",
     "it": "Atlético Bucaramanga",
     "pt": "Atlético Bucaramanga",
-    "ar": "Atlético Bucaramanga"
+    "ar": "بوكارامانجا"
    },
    "kickoffUtc": "2026-12-09T01:15:00Z",
    "broadcasts": {
@@ -5537,7 +417,8 @@
     ]
    },
    "sources": [
-    "fotmob"
+    "fotmob",
+    "kooora"
    ]
   },
   {
@@ -5788,6 +669,4097 @@
    },
    "sources": [
     "espn"
+   ]
+  },
+  {
+   "id": "football-20261209-obolon-kyiv-kryvbas",
+   "sport": "football",
+   "competitionId": "ukr_pl",
+   "tier": "regional",
+   "competition": {
+    "tr": "Ukrayna Premier Ligi",
+    "en": "Ukrainian Premier League",
+    "de": "Ukrainische Premier League",
+    "es": "Liga Premier de Ucrania",
+    "fr": "Premier League ukrainienne",
+    "it": "Premier League ucraina",
+    "pt": "Liga Premier da Ucrânia",
+    "ar": "الدوري الأوكراني",
+    "uk": "Українська Прем'єр-ліга"
+   },
+   "home": "Obolon Kyiv",
+   "away": "Kryvbas",
+   "homeNames": {
+    "tr": "Obolon Kyiv",
+    "en": "Obolon Kyiv",
+    "de": "Obolon Kyiv",
+    "es": "Obolon Kyiv",
+    "fr": "Obolon Kyiv",
+    "it": "Obolon Kyiv",
+    "pt": "Obolon Kyiv",
+    "ar": "Obolon Kyiv"
+   },
+   "awayNames": {
+    "tr": "Kryvbas",
+    "en": "Kryvbas",
+    "de": "Kryvbas",
+    "es": "Kryvbas",
+    "fr": "Kryvbas",
+    "it": "Kryvbas",
+    "pt": "Kryvbas",
+    "ar": "Kryvbas"
+   },
+   "kickoffUtc": "2026-12-09T11:00:00Z",
+   "broadcasts": {
+    "UA": [
+     "Setanta Sports"
+    ]
+   },
+   "sources": [
+    "fotmob"
+   ]
+  },
+  {
+   "id": "football-20261209-fc-kolos-kovalivka-polissya-zhytomyr",
+   "sport": "football",
+   "competitionId": "ukr_pl",
+   "tier": "regional",
+   "competition": {
+    "tr": "Ukrayna Premier Ligi",
+    "en": "Ukrainian Premier League",
+    "de": "Ukrainische Premier League",
+    "es": "Liga Premier de Ucrania",
+    "fr": "Premier League ukrainienne",
+    "it": "Premier League ucraina",
+    "pt": "Liga Premier da Ucrânia",
+    "ar": "الدوري الأوكراني",
+    "uk": "Українська Прем'єр-ліга"
+   },
+   "home": "FC Kolos Kovalivka",
+   "away": "Polissya Zhytomyr",
+   "homeNames": {
+    "tr": "FC Kolos Kovalivka",
+    "en": "FC Kolos Kovalivka",
+    "de": "FC Kolos Kovalivka",
+    "es": "FC Kolos Kovalivka",
+    "fr": "FC Kolos Kovalivka",
+    "it": "FC Kolos Kovalivka",
+    "pt": "FC Kolos Kovalivka",
+    "ar": "FC Kolos Kovalivka"
+   },
+   "awayNames": {
+    "tr": "Polissya Zhytomyr",
+    "en": "Polissya Zhytomyr",
+    "de": "Polissya Zhytomyr",
+    "es": "Polissya Zhytomyr",
+    "fr": "Polissya Zhytomyr",
+    "it": "Polissya Zhytomyr",
+    "pt": "Polissya Zhytomyr",
+    "ar": "Polissya Zhytomyr"
+   },
+   "kickoffUtc": "2026-12-09T11:00:00Z",
+   "broadcasts": {
+    "UA": [
+     "Setanta Sports"
+    ]
+   },
+   "sources": [
+    "fotmob"
+   ]
+  },
+  {
+   "id": "football-20261209-fc-kharkiv-karpaty",
+   "sport": "football",
+   "competitionId": "ukr_pl",
+   "tier": "regional",
+   "competition": {
+    "tr": "Ukrayna Premier Ligi",
+    "en": "Ukrainian Premier League",
+    "de": "Ukrainische Premier League",
+    "es": "Liga Premier de Ucrania",
+    "fr": "Premier League ukrainienne",
+    "it": "Premier League ucraina",
+    "pt": "Liga Premier da Ucrânia",
+    "ar": "الدوري الأوكراني",
+    "uk": "Українська Прем'єр-ліга"
+   },
+   "home": "FC Kharkiv",
+   "away": "Karpaty",
+   "homeNames": {
+    "tr": "FC Kharkiv",
+    "en": "FC Kharkiv",
+    "de": "FC Kharkiv",
+    "es": "FC Kharkiv",
+    "fr": "FC Kharkiv",
+    "it": "FC Kharkiv",
+    "pt": "FC Kharkiv",
+    "ar": "FC Kharkiv"
+   },
+   "awayNames": {
+    "tr": "Karpaty",
+    "en": "Karpaty",
+    "de": "Karpaty",
+    "es": "Karpaty",
+    "fr": "Karpaty",
+    "it": "Karpaty",
+    "pt": "Karpaty",
+    "ar": "Karpaty"
+   },
+   "kickoffUtc": "2026-12-09T11:00:00Z",
+   "broadcasts": {
+    "UA": [
+     "Setanta Sports"
+    ]
+   },
+   "sources": [
+    "fotmob"
+   ]
+  },
+  {
+   "id": "football-20261209-al-nahda-al-faisaly",
+   "sport": "football",
+   "competitionId": "fm_9469",
+   "tier": "regional",
+   "competition": {
+    "tr": "AFC Champions League Two",
+    "en": "AFC Champions League Two",
+    "de": "AFC Champions League Two",
+    "es": "AFC Champions League Two",
+    "fr": "AFC Champions League Two",
+    "it": "AFC Champions League Two",
+    "pt": "AFC Champions League Two",
+    "ar": "AFC Champions League Two"
+   },
+   "home": "Al-Nahda",
+   "away": "Al-Faisaly",
+   "homeNames": {
+    "tr": "Al-Nahda",
+    "en": "Al-Nahda",
+    "de": "Al-Nahda",
+    "es": "Al-Nahda",
+    "fr": "Al-Nahda",
+    "it": "Al-Nahda",
+    "pt": "Al-Nahda",
+    "ar": "Al-Nahda"
+   },
+   "awayNames": {
+    "tr": "Al-Faisaly",
+    "en": "Al-Faisaly",
+    "de": "Al-Faisaly",
+    "es": "Al-Faisaly",
+    "fr": "Al-Faisaly",
+    "it": "Al-Faisaly",
+    "pt": "Al-Faisaly",
+    "ar": "Al-Faisaly"
+   },
+   "kickoffUtc": "2026-12-09T16:00:00Z",
+   "broadcasts": {
+    "ES": [
+     "The AFC Hub YouTube"
+    ],
+    "MA": [
+     "beIN Sports 8"
+    ]
+   },
+   "sources": [
+    "fotmob"
+   ]
+  },
+  {
+   "id": "football-20261209-al-rayyan-al-taawoun",
+   "sport": "football",
+   "competitionId": "fm_9469",
+   "tier": "regional",
+   "competition": {
+    "tr": "AFC Champions League Two",
+    "en": "AFC Champions League Two",
+    "de": "AFC Champions League Two",
+    "es": "AFC Champions League Two",
+    "fr": "AFC Champions League Two",
+    "it": "AFC Champions League Two",
+    "pt": "AFC Champions League Two",
+    "ar": "AFC Champions League Two"
+   },
+   "home": "Al-Rayyan",
+   "away": "Al Taawoun",
+   "homeNames": {
+    "tr": "Al-Rayyan",
+    "en": "Al-Rayyan",
+    "de": "Al-Rayyan",
+    "es": "Al-Rayyan",
+    "fr": "Al-Rayyan",
+    "it": "Al-Rayyan",
+    "pt": "Al-Rayyan",
+    "ar": "Al-Rayyan"
+   },
+   "awayNames": {
+    "tr": "Al-Taawoun",
+    "en": "Al-Taawoun",
+    "de": "Al-Taawoun",
+    "es": "Al-Taawoun",
+    "fr": "Al-Taawoun",
+    "it": "Al-Taawoun",
+    "pt": "Al-Taawoun",
+    "ar": "التعاون"
+   },
+   "kickoffUtc": "2026-12-09T16:00:00Z",
+   "broadcasts": {
+    "ES": [
+     "The AFC Hub YouTube"
+    ],
+    "JP": [
+     "DAZN"
+    ],
+    "MA": [
+     "beIN Sports 3"
+    ]
+   },
+   "sources": [
+    "fotmob"
+   ]
+  },
+  {
+   "id": "football-20261209-palmeiras-toluca",
+   "sport": "football",
+   "competitionId": "fm_10703",
+   "tier": "regional",
+   "competition": {
+    "tr": "FIFA Intercontinental Cup",
+    "en": "FIFA Intercontinental Cup",
+    "de": "FIFA Intercontinental Cup",
+    "es": "FIFA Intercontinental Cup",
+    "fr": "FIFA Intercontinental Cup",
+    "it": "FIFA Intercontinental Cup",
+    "pt": "FIFA Intercontinental Cup",
+    "ar": "FIFA Intercontinental Cup"
+   },
+   "home": "Palmeiras",
+   "away": "Toluca",
+   "homeNames": {
+    "tr": "Palmeiras",
+    "en": "Palmeiras",
+    "de": "Palmeiras",
+    "es": "Palmeiras",
+    "fr": "Palmeiras",
+    "it": "Palmeiras",
+    "pt": "Palmeiras",
+    "ar": "بالميراس"
+   },
+   "awayNames": {
+    "tr": "Toluca",
+    "en": "Toluca",
+    "de": "Toluca",
+    "es": "Toluca",
+    "fr": "Toluca",
+    "it": "Toluca",
+    "pt": "Toluca",
+    "ar": "تولوكا"
+   },
+   "kickoffUtc": "2026-12-09T17:00:00Z",
+   "broadcasts": {
+    "IT": [
+     "DAZN Italia"
+    ],
+    "DE": [
+     "DAZN Deutschland"
+    ],
+    "FR": [
+     "beIN Sports 2 (FR)"
+    ],
+    "GB": [
+     "DAZN UK",
+     "FIFA+ (UK)"
+    ],
+    "BE": [
+     "DAZN (BE)"
+    ],
+    "HR": [
+     "Arena Sport 1",
+     "Arena Sport 3 Croatia",
+     "Arena Sport 5 Croatia"
+    ],
+    "NL": [
+     "DAZN (NL)"
+    ],
+    "AT": [
+     "Noch zu bestätigen"
+    ],
+    "BR": [
+     "SporTV",
+     "Rede Globo",
+     "CazéTV YouTube",
+     "CazeTV"
+    ],
+    "CH": [
+     "Noch zu bestätigen"
+    ],
+    "AR": [
+     "DAZN App Gratis"
+    ],
+    "NO": [
+     "DAZN NO"
+    ],
+    "NZ": [
+     "beIN Sports Connect New Zealand"
+    ],
+    "CA": [
+     "beIN Sport Canada Espanol"
+    ],
+    "AU": [
+     "beIN Sports 3"
+    ],
+    "MX": [
+     "TUDN",
+     "ViX Premium"
+    ],
+    "JP": [
+     "DAZN"
+    ],
+    "CO": [
+     "DAZN App Gratis"
+    ],
+    "US": [
+     "beIN Sports 3",
+     "beIN Sports (US)",
+     "beIN Sports en Español (US)",
+     "beIN Sports CONNECT (US)"
+    ],
+    "CL": [
+     "DAZN App Gratis"
+    ],
+    "PE": [
+     "DAZN App Gratis"
+    ],
+    "UY": [
+     "DAZN App Gratis"
+    ],
+    "EC": [
+     "DAZN App Gratis"
+    ],
+    "PY": [
+     "DAZN App Gratis"
+    ]
+   },
+   "sources": [
+    "fotmob"
+   ]
+  },
+  {
+   "id": "basketball-20261209-lietkabelis-roma-basketball",
+   "sport": "basketball",
+   "competitionId": "eurocup",
+   "tier": "regional",
+   "competition": {
+    "tr": "EuroCup",
+    "en": "EuroCup",
+    "de": "EuroCup",
+    "es": "EuroCup",
+    "fr": "EuroCup",
+    "it": "EuroCup",
+    "pt": "EuroCup",
+    "ar": "كأس أوروبا لكرة السلة"
+   },
+   "home": "Lietkabelis",
+   "away": "Roma Basketball",
+   "homeNames": {
+    "tr": "Lietkabelis",
+    "en": "Lietkabelis",
+    "de": "Lietkabelis",
+    "es": "Lietkabelis",
+    "fr": "Lietkabelis",
+    "it": "Lietkabelis",
+    "pt": "Lietkabelis",
+    "ar": "ليتكابيليس"
+   },
+   "awayNames": {
+    "tr": "Roma Basketball",
+    "en": "Roma Basketball",
+    "de": "Roma Basketball",
+    "es": "Roma Basketball",
+    "fr": "Roma Basketball",
+    "it": "Roma Basketball",
+    "pt": "Roma Basketball",
+    "ar": "روما لكرة السلة"
+   },
+   "kickoffUtc": "2026-12-09T17:00:00Z",
+   "broadcasts": {
+    "TR": [
+     "Euroleague TV"
+    ]
+   },
+   "sources": [
+    "euroleague.net"
+   ]
+  },
+  {
+   "id": "basketball-20261209-tofas-jl-bourg",
+   "sport": "basketball",
+   "competitionId": "eurocup",
+   "tier": "regional",
+   "competition": {
+    "tr": "EuroCup",
+    "en": "EuroCup",
+    "de": "EuroCup",
+    "es": "EuroCup",
+    "fr": "EuroCup",
+    "it": "EuroCup",
+    "pt": "EuroCup",
+    "ar": "كأس أوروبا لكرة السلة"
+   },
+   "home": "Tofas",
+   "away": "JL Bourg",
+   "homeNames": {
+    "tr": "Tofaş",
+    "en": "Tofaş",
+    "de": "Tofaş",
+    "es": "Tofaş",
+    "fr": "Tofaş",
+    "it": "Tofaş",
+    "pt": "Tofaş",
+    "ar": "Tofaş"
+   },
+   "awayNames": {
+    "tr": "JL Bourg",
+    "en": "JL Bourg",
+    "de": "JL Bourg",
+    "es": "JL Bourg",
+    "fr": "JL Bourg",
+    "it": "JL Bourg",
+    "pt": "JL Bourg",
+    "ar": "بورغ"
+   },
+   "kickoffUtc": "2026-12-09T17:00:00Z",
+   "broadcasts": {
+    "TR": [
+     "Euroleague TV"
+    ]
+   },
+   "sources": [
+    "euroleague.net"
+   ]
+  },
+  {
+   "id": "basketball-20261209-riga-zelli-rostock-seawolves",
+   "sport": "basketball",
+   "competitionId": "eurocup",
+   "tier": "regional",
+   "competition": {
+    "tr": "EuroCup",
+    "en": "EuroCup",
+    "de": "EuroCup",
+    "es": "EuroCup",
+    "fr": "EuroCup",
+    "it": "EuroCup",
+    "pt": "EuroCup",
+    "ar": "كأس أوروبا لكرة السلة"
+   },
+   "home": "Riga Zelli",
+   "away": "Rostock Seawolves",
+   "homeNames": {
+    "tr": "Rīga Zeļļi",
+    "en": "Rīga Zeļļi",
+    "de": "Rīga Zeļļi",
+    "es": "Rīga Zeļļi",
+    "fr": "Rīga Zeļļi",
+    "it": "Rīga Zeļļi",
+    "pt": "Rīga Zeļļi",
+    "ar": "ريغا زيلي"
+   },
+   "awayNames": {
+    "tr": "Rostock Seawolves",
+    "en": "Rostock Seawolves",
+    "de": "Rostock Seawolves",
+    "es": "Rostock Seawolves",
+    "fr": "Rostock Seawolves",
+    "it": "Rostock Seawolves",
+    "pt": "Rostock Seawolves",
+    "ar": "روستوك سيوولفز"
+   },
+   "kickoffUtc": "2026-12-09T17:00:00Z",
+   "broadcasts": {
+    "TR": [
+     "Euroleague TV"
+    ]
+   },
+   "sources": [
+    "euroleague.net"
+   ]
+  },
+  {
+   "id": "basketball-20261209-trabzonspor-basket-lietuvos-rytas",
+   "sport": "basketball",
+   "competitionId": "fiba_cl",
+   "tier": "regional",
+   "competition": {
+    "tr": "FIBA Şampiyonlar Ligi",
+    "en": "FIBA Basketball Champions League",
+    "de": "FIBA Champions League",
+    "es": "Liga de Campeones FIBA",
+    "fr": "Ligue des champions FIBA",
+    "it": "Basketball Champions League",
+    "pt": "Liga dos Campeões FIBA",
+    "ar": "دوري أبطال FIBA"
+   },
+   "home": "Trabzonspor Basket",
+   "away": "Lietuvos Rytas",
+   "homeNames": {
+    "tr": "Trabzonspor",
+    "en": "Trabzonspor Basket",
+    "de": "Trabzonspor Basket",
+    "es": "Trabzonspor Basket",
+    "fr": "Trabzonspor Basket",
+    "it": "Trabzonspor Basket",
+    "pt": "Trabzonspor Basket",
+    "ar": "Trabzonspor Basket"
+   },
+   "awayNames": {
+    "tr": "Lietuvos Rytas",
+    "en": "Lietuvos Rytas",
+    "de": "Lietuvos Rytas",
+    "es": "Lietuvos Rytas",
+    "fr": "Lietuvos Rytas",
+    "it": "Lietuvos Rytas",
+    "pt": "Lietuvos Rytas",
+    "ar": "Lietuvos Rytas"
+   },
+   "kickoffUtc": "2026-12-09T17:00:00Z",
+   "broadcasts": {
+    "TR": [
+     "tabii Spor 7"
+    ]
+   },
+   "sources": [
+    "sporekrani.com"
+   ]
+  },
+  {
+   "id": "football-20261209-betis-como",
+   "sport": "football",
+   "competitionId": "champions",
+   "tier": "global",
+   "competition": {
+    "tr": "UEFA Şampiyonlar Ligi",
+    "en": "UEFA Champions League",
+    "de": "UEFA Champions League",
+    "es": "Liga de Campeones",
+    "fr": "Ligue des Champions",
+    "it": "UEFA Champions League",
+    "pt": "Liga dos Campeões",
+    "ar": "دوري أبطال أوروبا"
+   },
+   "home": "Betis",
+   "away": "Como",
+   "homeNames": {
+    "tr": "Betis",
+    "en": "Real Betis",
+    "de": "Real Betis",
+    "es": "Real Betis",
+    "fr": "Real Betis",
+    "it": "Real Betis",
+    "pt": "Real Betis",
+    "ar": "ريال بيتيس"
+   },
+   "awayNames": {
+    "tr": "Como",
+    "en": "Como",
+    "de": "Como",
+    "es": "Como",
+    "fr": "Como",
+    "it": "Como",
+    "pt": "Como",
+    "ar": "كومو"
+   },
+   "kickoffUtc": "2026-12-09T17:45:00Z",
+   "broadcasts": {
+    "TR": [
+     "tabii Spor 1"
+    ],
+    "IT": [
+     "Sky Sport 253",
+     "Sky Sport Uno",
+     "NOW TV (IT)"
+    ],
+    "DE": [
+     "DAZN Deutschland"
+    ],
+    "PT": [
+     "DAZN 1"
+    ],
+    "FR": [
+     "Canal+ Foot",
+     "myCANAL"
+    ],
+    "GB": [
+     "TNT Sports 3",
+     "HBO Max (UK)"
+    ],
+    "ES": [
+     "M+ Liga de Campeones 3"
+    ],
+    "BE": [
+     "Pickx+ Sports 2",
+     "Play Sports 3",
+     "Play Sports"
+    ],
+    "CZ": [
+     "Nova Sport 4"
+    ],
+    "HR": [
+     "Arena sport 2",
+     "MAX To Go",
+     "Arena Sport 5 Croatia",
+     "Arena Sport 1"
+    ],
+    "NL": [
+     "Ziggo Sport",
+     "Ziggo Sport 2",
+     "Ziggo Sport Kanaal 14"
+    ],
+    "AT": [
+     "Sky Sport Austria 1",
+     "Sky Sport Austria 3",
+     "Sky Go",
+     "WOW"
+    ],
+    "BR": [
+     "TNT",
+     "HBO Max"
+    ],
+    "CH": [
+     "CANAL+ Foot",
+     "Blue Sport 8 Live",
+     "Blue Sport 8 Direct"
+    ],
+    "AR": [
+     "ESPN",
+     "Disney+ Premium"
+    ],
+    "NO": [
+     "TV 2 Play (NO)"
+    ],
+    "NZ": [
+     "DAZN New Zealand"
+    ],
+    "KR": [
+     "SPOTV NOW"
+    ],
+    "CA": [
+     "DAZN Canada"
+    ],
+    "AU": [
+     "Stan Sport"
+    ],
+    "MX": [
+     "FOX One",
+     "FOX+"
+    ],
+    "JP": [
+     "WOWOWライブ",
+     "WOWOWオンデマンド",
+     "Lemino"
+    ],
+    "CO": [
+     "ESPN",
+     "Disney+ Premium"
+    ],
+    "US": [
+     "Paramount+ (US)",
+     "TUDN (US)",
+     "UniMás",
+     "CBS Sports Golazo"
+    ],
+    "GH": [
+     "Supersport Grandstand ROA",
+     "SuperSport Football Plus ROA"
+    ],
+    "MA": [
+     "beIN Sports 4",
+     "beIN CONNECT",
+     "beIN Sports English"
+    ],
+    "CL": [
+     "ESPN",
+     "Disney+ Premium"
+    ],
+    "PE": [
+     "ESPN",
+     "Disney+ Premium"
+    ],
+    "UY": [
+     "ESPN",
+     "Disney+ Premium"
+    ],
+    "EC": [
+     "ESPN",
+     "Disney+ Premium"
+    ],
+    "ZA": [
+     "Supersport Grandstand",
+     "SuperSport Football Plus"
+    ],
+    "NG": [
+     "Supersport Grandstand ROA",
+     "SuperSport Football Plus Nigeria"
+    ],
+    "PY": [
+     "ESPN",
+     "Disney+ Premium"
+    ],
+    "GT": [
+     "Disney+"
+    ],
+    "SA": [
+     "beIN Sports"
+    ],
+    "DZ": [
+     "beIN Sports"
+    ],
+    "IQ": [
+     "beIN Sports"
+    ],
+    "JO": [
+     "beIN Sports"
+    ],
+    "EG": [
+     "beIN Sports"
+    ],
+    "OM": [
+     "beIN Sports"
+    ],
+    "QA": [
+     "beIN Sports"
+    ],
+    "AE": [
+     "beIN Sports"
+    ],
+    "TN": [
+     "beIN Sports"
+    ],
+    "LY": [
+     "beIN Sports"
+    ],
+    "SN": [
+     "Canal+"
+    ],
+    "CI": [
+     "Canal+"
+    ],
+    "ML": [
+     "Canal+"
+    ]
+   },
+   "sources": [
+    "fotmob"
+   ]
+  },
+  {
+   "id": "football-20261209-slovan-bratislava-shakhtar-donetsk",
+   "sport": "football",
+   "competitionId": "champions",
+   "tier": "global",
+   "competition": {
+    "tr": "UEFA Şampiyonlar Ligi",
+    "en": "UEFA Champions League",
+    "de": "UEFA Champions League",
+    "es": "Liga de Campeones",
+    "fr": "Ligue des Champions",
+    "it": "UEFA Champions League",
+    "pt": "Liga dos Campeões",
+    "ar": "دوري أبطال أوروبا"
+   },
+   "home": "Slovan Bratislava",
+   "away": "Shakhtar Donetsk",
+   "homeNames": {
+    "tr": "Slovan Bratislava",
+    "en": "Slovan Bratislava",
+    "de": "Slovan Bratislava",
+    "es": "Slovan Bratislava",
+    "fr": "Slovan Bratislava",
+    "it": "Slovan Bratislava",
+    "pt": "Slovan Bratislava",
+    "ar": "سلوفان براتيسلافا"
+   },
+   "awayNames": {
+    "tr": "Şahtar Donetsk",
+    "en": "Shakhtar Donetsk",
+    "de": "Schachtar Donezk",
+    "es": "Shakhtar Donetsk",
+    "fr": "Chakhtar Donetsk",
+    "it": "Shakhtar Donetsk",
+    "pt": "Shakhtar Donetsk",
+    "ar": "شاختار دونيتسك"
+   },
+   "kickoffUtc": "2026-12-09T17:45:00Z",
+   "broadcasts": {
+    "TR": [
+     "tabii Spor"
+    ],
+    "IT": [
+     "Sky Sport Calcio",
+     "Sky Sport 254",
+     "NOW TV (IT)"
+    ],
+    "DE": [
+     "DAZN Deutschland"
+    ],
+    "PT": [
+     "DAZN 2"
+    ],
+    "FR": [
+     "Canal+ Sport",
+     "myCANAL"
+    ],
+    "GB": [
+     "TNT Sports 10",
+     "HBO Max (UK)"
+    ],
+    "ES": [
+     "M+ Liga de Campeones 5"
+    ],
+    "BE": [
+     "Pickx+ Sports 3",
+     "Play Sports 4",
+     "Play Sports"
+    ],
+    "CZ": [
+     "Nova Sport 5"
+    ],
+    "HR": [
+     "MAX To Go",
+     "Arena Sport 5 Croatia",
+     "Arena Sport 3 Croatia",
+     "Arena Sport 1"
+    ],
+    "NL": [
+     "Ziggo Sport 3"
+    ],
+    "AT": [
+     "Sky Sport Austria 1",
+     "Sky Sport Austria 4",
+     "Sky Go",
+     "WOW"
+    ],
+    "BR": [
+     "Space",
+     "HBO Max"
+    ],
+    "CH": [
+     "Blue Sport 9 Live",
+     "Blue Sport 9 Direct"
+    ],
+    "AR": [
+     "FOX Sports",
+     "Disney+ Premium"
+    ],
+    "NO": [
+     "TV 2 Play (NO)"
+    ],
+    "NZ": [
+     "DAZN New Zealand"
+    ],
+    "KR": [
+     "SPOTV NOW"
+    ],
+    "CA": [
+     "DAZN Canada"
+    ],
+    "AU": [
+     "Stan Sport"
+    ],
+    "MX": [
+     "TNT Sports",
+     "TNT",
+     "HBO MAX"
+    ],
+    "JP": [
+     "WOWOWオンデマンド",
+     "Lemino"
+    ],
+    "CO": [
+     "ESPN 2",
+     "Disney+ Premium"
+    ],
+    "US": [
+     "Paramount+ (US)",
+     "ViX"
+    ],
+    "GH": [
+     "SuperSport Premier League ROA"
+    ],
+    "MA": [
+     "beIN Sports 5",
+     "beIN CONNECT",
+     "beIN Sports English 2"
+    ],
+    "CL": [
+     "ESPN Premium",
+     "Disney+ Premium"
+    ],
+    "PE": [
+     "ESPN 2",
+     "Disney+ Premium"
+    ],
+    "UY": [
+     "ESPN 2",
+     "Disney+ Premium"
+    ],
+    "EC": [
+     "ESPN 2",
+     "Disney+ Premium"
+    ],
+    "ZA": [
+     "SuperSport Premier League"
+    ],
+    "NG": [
+     "SuperSport Premier League Nigeria"
+    ],
+    "PY": [
+     "ESPN 2",
+     "Disney+ Premium"
+    ],
+    "GT": [
+     "Disney+"
+    ],
+    "SA": [
+     "beIN Sports"
+    ],
+    "DZ": [
+     "beIN Sports"
+    ],
+    "IQ": [
+     "beIN Sports"
+    ],
+    "JO": [
+     "beIN Sports"
+    ],
+    "EG": [
+     "beIN Sports"
+    ],
+    "OM": [
+     "beIN Sports"
+    ],
+    "QA": [
+     "beIN Sports"
+    ],
+    "AE": [
+     "beIN Sports"
+    ],
+    "TN": [
+     "beIN Sports"
+    ],
+    "LY": [
+     "beIN Sports"
+    ],
+    "SN": [
+     "Canal+"
+    ],
+    "CI": [
+     "Canal+"
+    ],
+    "ML": [
+     "Canal+"
+    ]
+   },
+   "sources": [
+    "fotmob"
+   ]
+  },
+  {
+   "id": "football-20261209-hellas-verona-avellino",
+   "sport": "football",
+   "competitionId": "seriebit",
+   "tier": "regional",
+   "competition": {
+    "tr": "İtalya Serie B",
+    "en": "Serie B",
+    "de": "Serie B (Italien)",
+    "es": "Serie B (Italia)",
+    "fr": "Serie B (Italie)",
+    "it": "Serie B",
+    "pt": "Serie B (Itália)",
+    "ar": "الدوري الإيطالي الدرجة الثانية"
+   },
+   "home": "Hellas Verona",
+   "away": "Avellino",
+   "homeNames": {
+    "tr": "Verona",
+    "en": "Hellas Verona",
+    "de": "Hellas Verona",
+    "es": "Hellas Verona",
+    "fr": "Hellas Verona",
+    "it": "Verona",
+    "pt": "Hellas Verona",
+    "ar": "هيلاس فيرونا"
+   },
+   "awayNames": {
+    "tr": "Avellino",
+    "en": "Avellino",
+    "de": "Avellino",
+    "es": "Avellino",
+    "fr": "Avellino",
+    "it": "Avellino",
+    "pt": "Avellino",
+    "ar": "أفيلينو"
+   },
+   "kickoffUtc": "2026-12-09T18:00:00Z",
+   "broadcasts": {
+    "DE": [
+     "OneFootball Deutschland"
+    ],
+    "PT": [
+     "OneFootball PPV"
+    ],
+    "ES": [
+     "OneFootball PPV"
+    ],
+    "AT": [
+     "OneFootball PPV"
+    ],
+    "BR": [
+     "OneFootball PPV"
+    ],
+    "CH": [
+     "OneFootball PPV"
+    ],
+    "AR": [
+     "OneFootball PPV"
+    ],
+    "AU": [
+     "OneFootball PPV"
+    ],
+    "MX": [
+     "OneFootball PPV"
+    ],
+    "JP": [
+     "OneFootball PPV"
+    ],
+    "CO": [
+     "OneFootball PPV"
+    ],
+    "CL": [
+     "OneFootball PPV"
+    ],
+    "PE": [
+     "OneFootball PPV"
+    ],
+    "UY": [
+     "OneFootball PPV"
+    ],
+    "EC": [
+     "OneFootball PPV"
+    ],
+    "PY": [
+     "OneFootball PPV"
+    ]
+   },
+   "sources": [
+    "fotmob"
+   ]
+  },
+  {
+   "id": "basketball-20261209-ratiopharm-ulm-manresa",
+   "sport": "basketball",
+   "competitionId": "eurocup",
+   "tier": "regional",
+   "competition": {
+    "tr": "EuroCup",
+    "en": "EuroCup",
+    "de": "EuroCup",
+    "es": "EuroCup",
+    "fr": "EuroCup",
+    "it": "EuroCup",
+    "pt": "EuroCup",
+    "ar": "كأس أوروبا لكرة السلة"
+   },
+   "home": "Ratiopharm Ulm",
+   "away": "Manresa",
+   "homeNames": {
+    "tr": "ratiopharm Ulm",
+    "en": "ratiopharm Ulm",
+    "de": "ratiopharm Ulm",
+    "es": "ratiopharm Ulm",
+    "fr": "ratiopharm Ulm",
+    "it": "ratiopharm Ulm",
+    "pt": "ratiopharm Ulm",
+    "ar": "راتيوفارم أولم"
+   },
+   "awayNames": {
+    "tr": "Manresa",
+    "en": "Manresa",
+    "de": "Manresa",
+    "es": "Manresa",
+    "fr": "Manresa",
+    "it": "Manresa",
+    "pt": "Manresa",
+    "ar": "مانريسا"
+   },
+   "kickoffUtc": "2026-12-09T18:00:00Z",
+   "broadcasts": {
+    "TR": [
+     "Euroleague TV"
+    ]
+   },
+   "sources": [
+    "euroleague.net"
+   ]
+  },
+  {
+   "id": "basketball-20261209-slask-wroclaw-dolomiti-energia-trento",
+   "sport": "basketball",
+   "competitionId": "eurocup",
+   "tier": "regional",
+   "competition": {
+    "tr": "EuroCup",
+    "en": "EuroCup",
+    "de": "EuroCup",
+    "es": "EuroCup",
+    "fr": "EuroCup",
+    "it": "EuroCup",
+    "pt": "EuroCup",
+    "ar": "كأس أوروبا لكرة السلة"
+   },
+   "home": "Slask Wroclaw",
+   "away": "Dolomiti Energia Trento",
+   "homeNames": {
+    "tr": "Śląsk Wrocław",
+    "en": "Śląsk Wrocław",
+    "de": "Śląsk Wrocław",
+    "es": "Śląsk Wrocław",
+    "fr": "Śląsk Wrocław",
+    "it": "Śląsk Wrocław",
+    "pt": "Śląsk Wrocław",
+    "ar": "شلونسك فروتسواف"
+   },
+   "awayNames": {
+    "tr": "Dolomiti Energia Trento",
+    "en": "Dolomiti Energia Trento",
+    "de": "Dolomiti Energia Trento",
+    "es": "Dolomiti Energia Trento",
+    "fr": "Dolomiti Energia Trento",
+    "it": "Dolomiti Energia Trento",
+    "pt": "Dolomiti Energia Trento",
+    "ar": "ترينتو"
+   },
+   "kickoffUtc": "2026-12-09T18:00:00Z",
+   "broadcasts": {
+    "TR": [
+     "Euroleague TV"
+    ]
+   },
+   "sources": [
+    "euroleague.net"
+   ]
+  },
+  {
+   "id": "football-20261209-rayo-vallecano-athletic-club",
+   "sport": "football",
+   "competitionId": "laliga",
+   "tier": "global",
+   "competition": {
+    "tr": "İspanya LaLiga",
+    "en": "LaLiga",
+    "de": "LaLiga",
+    "es": "LaLiga",
+    "fr": "LaLiga",
+    "it": "LaLiga",
+    "pt": "LaLiga",
+    "ar": "الدوري الإسباني"
+   },
+   "home": "Rayo Vallecano",
+   "away": "Athletic Club",
+   "homeNames": {
+    "tr": "Rayo Vallecano",
+    "en": "Rayo Vallecano",
+    "de": "Rayo Vallecano",
+    "es": "Rayo Vallecano",
+    "fr": "Rayo Vallecano",
+    "it": "Rayo Vallecano",
+    "pt": "Rayo Vallecano",
+    "ar": "رايو فاليكانو"
+   },
+   "awayNames": {
+    "tr": "Athletic Club",
+    "en": "Athletic Club",
+    "de": "Athletic Bilbao",
+    "es": "Athletic Club",
+    "fr": "Athletic Club",
+    "it": "Athletic Club",
+    "pt": "Athletic Club",
+    "ar": "أتلتيك بيلباو"
+   },
+   "kickoffUtc": "2026-12-09T19:00:00Z",
+   "broadcasts": {
+    "TR": [
+     "S Sport",
+     "S Sport Plus"
+    ],
+    "IT": [
+     "DAZN Italia"
+    ],
+    "DE": [
+     "DAZN Deutschland"
+    ],
+    "FR": [
+     "DAZN 1 (FR)",
+     "DAZN.com (FR)"
+    ],
+    "GB": [
+     "Premier Sports 1 UK",
+     "Premier Sports Player"
+    ],
+    "ES": [
+     "DAZN",
+     "DAZN LaLiga",
+     "DAZN App Gratis",
+     "LaLiga TV M2"
+    ],
+    "BE": [
+     "DAZN (BE)"
+    ],
+    "HR": [
+     "SportKlub",
+     "Arena Sport"
+    ],
+    "AT": [
+     "DAZN"
+    ],
+    "BR": [
+     "CazeTV",
+     "Disney+ Premium"
+    ],
+    "CH": [
+     "DAZN"
+    ],
+    "AR": [
+     "Disney+ Premium"
+    ],
+    "NO": [
+     "TV 2 Sport Premium"
+    ],
+    "NZ": [
+     "beIN Sports Connect New Zealand"
+    ],
+    "KR": [
+     "Coupang Play"
+    ],
+    "CA": [
+     "TSN+"
+    ],
+    "AU": [
+     "beIN Sports 2"
+    ],
+    "JP": [
+     "DAZN",
+     "U-NEXT"
+    ],
+    "CO": [
+     "Disney+ Premium"
+    ],
+    "US": [
+     "ESPN Deportes",
+     "ESPN Unlimited",
+     "ESPN Select"
+    ],
+    "GH": [
+     "SuperSport GOtv LaLiga",
+     "SuperSport Laliga ROA",
+     "DStv Now",
+     "SuperSport Kickoff"
+    ],
+    "MA": [
+     "beIN Sports 9",
+     "beIN CONNECT",
+     "TOD"
+    ],
+    "CL": [
+     "Disney+ Premium"
+    ],
+    "PE": [
+     "Disney+ Premium"
+    ],
+    "UY": [
+     "Disney+ Premium"
+    ],
+    "EC": [
+     "Disney+ Premium"
+    ],
+    "ZA": [
+     "SuperSport GOtv LaLiga",
+     "SuperSport 1 Africa",
+     "StarTimes App",
+     "OneFootball"
+    ],
+    "NG": [
+     "SuperSport 1 Africa",
+     "StarTimes App"
+    ],
+    "PY": [
+     "Disney+ Premium"
+    ],
+    "PT": [
+     "DAZN"
+    ],
+    "MX": [
+     "Sky Sports"
+    ],
+    "SA": [
+     "beIN Sports"
+    ],
+    "DZ": [
+     "beIN Sports"
+    ],
+    "IQ": [
+     "beIN Sports"
+    ],
+    "JO": [
+     "beIN Sports"
+    ],
+    "EG": [
+     "beIN Sports"
+    ],
+    "OM": [
+     "beIN Sports"
+    ],
+    "QA": [
+     "beIN Sports"
+    ],
+    "AE": [
+     "beIN Sports"
+    ],
+    "TN": [
+     "beIN Sports"
+    ],
+    "LY": [
+     "beIN Sports"
+    ],
+    "SN": [
+     "Canal+"
+    ],
+    "CI": [
+     "Canal+"
+    ],
+    "ML": [
+     "Canal+"
+    ]
+   },
+   "sources": [
+    "fotmob"
+   ]
+  },
+  {
+   "id": "football-20261209-arezzo-cesena",
+   "sport": "football",
+   "competitionId": "seriebit",
+   "tier": "regional",
+   "competition": {
+    "tr": "İtalya Serie B",
+    "en": "Serie B",
+    "de": "Serie B (Italien)",
+    "es": "Serie B (Italia)",
+    "fr": "Serie B (Italie)",
+    "it": "Serie B",
+    "pt": "Serie B (Itália)",
+    "ar": "الدوري الإيطالي الدرجة الثانية"
+   },
+   "home": "Arezzo",
+   "away": "Cesena",
+   "homeNames": {
+    "tr": "Arezzo",
+    "en": "Arezzo",
+    "de": "Arezzo",
+    "es": "Arezzo",
+    "fr": "Arezzo",
+    "it": "Arezzo",
+    "pt": "Arezzo",
+    "ar": "Arezzo"
+   },
+   "awayNames": {
+    "tr": "Cesena",
+    "en": "Cesena",
+    "de": "Cesena",
+    "es": "Cesena",
+    "fr": "Cesena",
+    "it": "Cesena",
+    "pt": "Cesena",
+    "ar": "تشيزينا"
+   },
+   "kickoffUtc": "2026-12-09T19:00:00Z",
+   "broadcasts": {
+    "DE": [
+     "OneFootball Deutschland"
+    ],
+    "PT": [
+     "OneFootball PPV"
+    ],
+    "ES": [
+     "OneFootball PPV"
+    ],
+    "AT": [
+     "OneFootball PPV"
+    ],
+    "BR": [
+     "OneFootball PPV"
+    ],
+    "CH": [
+     "OneFootball PPV"
+    ],
+    "AR": [
+     "OneFootball PPV"
+    ],
+    "AU": [
+     "OneFootball PPV"
+    ],
+    "MX": [
+     "OneFootball PPV"
+    ],
+    "JP": [
+     "OneFootball PPV"
+    ],
+    "CO": [
+     "OneFootball PPV"
+    ],
+    "CL": [
+     "OneFootball PPV"
+    ],
+    "PE": [
+     "OneFootball PPV"
+    ],
+    "UY": [
+     "OneFootball PPV"
+    ],
+    "EC": [
+     "OneFootball PPV"
+    ],
+    "PY": [
+     "OneFootball PPV"
+    ]
+   },
+   "sources": [
+    "fotmob"
+   ]
+  },
+  {
+   "id": "football-20261209-catanzaro-virtus-entella",
+   "sport": "football",
+   "competitionId": "seriebit",
+   "tier": "regional",
+   "competition": {
+    "tr": "İtalya Serie B",
+    "en": "Serie B",
+    "de": "Serie B (Italien)",
+    "es": "Serie B (Italia)",
+    "fr": "Serie B (Italie)",
+    "it": "Serie B",
+    "pt": "Serie B (Itália)",
+    "ar": "الدوري الإيطالي الدرجة الثانية"
+   },
+   "home": "Catanzaro",
+   "away": "Virtus Entella",
+   "homeNames": {
+    "tr": "Catanzaro",
+    "en": "Catanzaro",
+    "de": "Catanzaro",
+    "es": "Catanzaro",
+    "fr": "Catanzaro",
+    "it": "Catanzaro",
+    "pt": "Catanzaro",
+    "ar": "كاتانزارو"
+   },
+   "awayNames": {
+    "tr": "Virtus Entella",
+    "en": "Virtus Entella",
+    "de": "Virtus Entella",
+    "es": "Virtus Entella",
+    "fr": "Virtus Entella",
+    "it": "Virtus Entella",
+    "pt": "Virtus Entella",
+    "ar": "فيرتوس إنتيلا"
+   },
+   "kickoffUtc": "2026-12-09T19:00:00Z",
+   "broadcasts": {
+    "DE": [
+     "OneFootball Deutschland"
+    ],
+    "PT": [
+     "OneFootball PPV"
+    ],
+    "ES": [
+     "OneFootball PPV"
+    ],
+    "AT": [
+     "OneFootball PPV"
+    ],
+    "BR": [
+     "OneFootball PPV"
+    ],
+    "CH": [
+     "OneFootball PPV"
+    ],
+    "AR": [
+     "OneFootball PPV"
+    ],
+    "AU": [
+     "OneFootball PPV"
+    ],
+    "MX": [
+     "OneFootball PPV"
+    ],
+    "JP": [
+     "OneFootball PPV"
+    ],
+    "CO": [
+     "OneFootball PPV"
+    ],
+    "CL": [
+     "OneFootball PPV"
+    ],
+    "PE": [
+     "OneFootball PPV"
+    ],
+    "UY": [
+     "OneFootball PPV"
+    ],
+    "EC": [
+     "OneFootball PPV"
+    ],
+    "PY": [
+     "OneFootball PPV"
+    ]
+   },
+   "sources": [
+    "fotmob"
+   ]
+  },
+  {
+   "id": "football-20261209-empoli-sudtirol",
+   "sport": "football",
+   "competitionId": "seriebit",
+   "tier": "regional",
+   "competition": {
+    "tr": "İtalya Serie B",
+    "en": "Serie B",
+    "de": "Serie B (Italien)",
+    "es": "Serie B (Italia)",
+    "fr": "Serie B (Italie)",
+    "it": "Serie B",
+    "pt": "Serie B (Itália)",
+    "ar": "الدوري الإيطالي الدرجة الثانية"
+   },
+   "home": "Empoli",
+   "away": "Sudtirol",
+   "homeNames": {
+    "tr": "Empoli",
+    "en": "Empoli",
+    "de": "Empoli",
+    "es": "Empoli",
+    "fr": "Empoli",
+    "it": "Empoli",
+    "pt": "Empoli",
+    "ar": "إمبولي"
+   },
+   "awayNames": {
+    "tr": "Südtirol",
+    "en": "Südtirol",
+    "de": "FC Südtirol",
+    "es": "Südtirol",
+    "fr": "Südtirol",
+    "it": "Südtirol",
+    "pt": "Südtirol",
+    "ar": "زودتيرول"
+   },
+   "kickoffUtc": "2026-12-09T19:00:00Z",
+   "broadcasts": {
+    "DE": [
+     "OneFootball Deutschland"
+    ],
+    "PT": [
+     "OneFootball PPV"
+    ],
+    "ES": [
+     "OneFootball PPV"
+    ],
+    "AT": [
+     "OneFootball PPV"
+    ],
+    "BR": [
+     "OneFootball PPV"
+    ],
+    "CH": [
+     "OneFootball PPV"
+    ],
+    "AR": [
+     "OneFootball PPV"
+    ],
+    "AU": [
+     "OneFootball PPV"
+    ],
+    "MX": [
+     "OneFootball PPV"
+    ],
+    "JP": [
+     "OneFootball PPV"
+    ],
+    "CO": [
+     "OneFootball PPV"
+    ],
+    "CL": [
+     "OneFootball PPV"
+    ],
+    "PE": [
+     "OneFootball PPV"
+    ],
+    "UY": [
+     "OneFootball PPV"
+    ],
+    "EC": [
+     "OneFootball PPV"
+    ],
+    "PY": [
+     "OneFootball PPV"
+    ]
+   },
+   "sources": [
+    "fotmob"
+   ]
+  },
+  {
+   "id": "football-20261209-palermo-cremonese",
+   "sport": "football",
+   "competitionId": "seriebit",
+   "tier": "regional",
+   "competition": {
+    "tr": "İtalya Serie B",
+    "en": "Serie B",
+    "de": "Serie B (Italien)",
+    "es": "Serie B (Italia)",
+    "fr": "Serie B (Italie)",
+    "it": "Serie B",
+    "pt": "Serie B (Itália)",
+    "ar": "الدوري الإيطالي الدرجة الثانية"
+   },
+   "home": "Palermo",
+   "away": "Cremonese",
+   "homeNames": {
+    "tr": "Palermo",
+    "en": "Palermo",
+    "de": "US Palermo",
+    "es": "Palermo",
+    "fr": "Palerme",
+    "it": "Palermo",
+    "pt": "Palermo",
+    "ar": "باليرمو"
+   },
+   "awayNames": {
+    "tr": "Cremonese",
+    "en": "Cremonese",
+    "de": "Cremonese",
+    "es": "Cremonese",
+    "fr": "Cremonese",
+    "it": "Cremonese",
+    "pt": "Cremonese",
+    "ar": "Cremonese"
+   },
+   "kickoffUtc": "2026-12-09T19:00:00Z",
+   "broadcasts": {
+    "DE": [
+     "OneFootball Deutschland"
+    ],
+    "PT": [
+     "OneFootball PPV"
+    ],
+    "ES": [
+     "OneFootball PPV"
+    ],
+    "AT": [
+     "OneFootball PPV"
+    ],
+    "BR": [
+     "OneFootball PPV"
+    ],
+    "CH": [
+     "Blue Sport 10 Live",
+     "OneFootball PPV",
+     "Blue Sport 10 Direct"
+    ],
+    "AR": [
+     "OneFootball PPV"
+    ],
+    "AU": [
+     "OneFootball PPV"
+    ],
+    "MX": [
+     "OneFootball PPV"
+    ],
+    "JP": [
+     "OneFootball PPV"
+    ],
+    "CO": [
+     "OneFootball PPV"
+    ],
+    "US": [
+     "FOX Soccer Plus",
+     "Fox Sports online"
+    ],
+    "CL": [
+     "OneFootball PPV"
+    ],
+    "PE": [
+     "OneFootball PPV"
+    ],
+    "UY": [
+     "OneFootball PPV"
+    ],
+    "EC": [
+     "OneFootball PPV"
+    ],
+    "PY": [
+     "OneFootball PPV"
+    ]
+   },
+   "sources": [
+    "fotmob"
+   ]
+  },
+  {
+   "id": "basketball-20261209-napoli-basketball-buducnost",
+   "sport": "basketball",
+   "competitionId": "eurocup",
+   "tier": "regional",
+   "competition": {
+    "tr": "EuroCup",
+    "en": "EuroCup",
+    "de": "EuroCup",
+    "es": "EuroCup",
+    "fr": "EuroCup",
+    "it": "EuroCup",
+    "pt": "EuroCup",
+    "ar": "كأس أوروبا لكرة السلة"
+   },
+   "home": "Napoli Basketball",
+   "away": "Buducnost",
+   "homeNames": {
+    "tr": "Napoli Basketball",
+    "en": "Napoli Basketball",
+    "de": "Napoli Basketball",
+    "es": "Napoli Basketball",
+    "fr": "Napoli Basketball",
+    "it": "Napoli Basketball",
+    "pt": "Napoli Basketball",
+    "ar": "نابولي لكرة السلة"
+   },
+   "awayNames": {
+    "tr": "Budućnost",
+    "en": "Budućnost",
+    "de": "Budućnost",
+    "es": "Budućnost",
+    "fr": "Budućnost",
+    "it": "Budućnost",
+    "pt": "Budućnost",
+    "ar": "بودوتشنوست"
+   },
+   "kickoffUtc": "2026-12-09T19:00:00Z",
+   "broadcasts": {
+    "TR": [
+     "Euroleague TV"
+    ]
+   },
+   "sources": [
+    "euroleague.net"
+   ]
+  },
+  {
+   "id": "basketball-20261209-reyer-venezia-u-bt-cluj-napoca",
+   "sport": "basketball",
+   "competitionId": "eurocup",
+   "tier": "regional",
+   "competition": {
+    "tr": "EuroCup",
+    "en": "EuroCup",
+    "de": "EuroCup",
+    "es": "EuroCup",
+    "fr": "EuroCup",
+    "it": "EuroCup",
+    "pt": "EuroCup",
+    "ar": "كأس أوروبا لكرة السلة"
+   },
+   "home": "Reyer Venezia",
+   "away": "U-BT Cluj-Napoca",
+   "homeNames": {
+    "tr": "Reyer Venezia",
+    "en": "Reyer Venezia",
+    "de": "Reyer Venezia",
+    "es": "Reyer Venezia",
+    "fr": "Reyer Venezia",
+    "it": "Reyer Venezia",
+    "pt": "Reyer Venezia",
+    "ar": "رييه فينيسيا"
+   },
+   "awayNames": {
+    "tr": "U-BT Cluj-Napoca",
+    "en": "U-BT Cluj-Napoca",
+    "de": "U-BT Cluj-Napoca",
+    "es": "U-BT Cluj-Napoca",
+    "fr": "U-BT Cluj-Napoca",
+    "it": "U-BT Cluj-Napoca",
+    "pt": "U-BT Cluj-Napoca",
+    "ar": "كلوج نابوكا"
+   },
+   "kickoffUtc": "2026-12-09T19:00:00Z",
+   "broadcasts": {
+    "TR": [
+     "Euroleague TV"
+    ]
+   },
+   "sources": [
+    "euroleague.net"
+   ]
+  },
+  {
+   "id": "basketball-20261209-hapoel-jerusalem-cedevita-olimpija",
+   "sport": "basketball",
+   "competitionId": "eurocup",
+   "tier": "regional",
+   "competition": {
+    "tr": "EuroCup",
+    "en": "EuroCup",
+    "de": "EuroCup",
+    "es": "EuroCup",
+    "fr": "EuroCup",
+    "it": "EuroCup",
+    "pt": "EuroCup",
+    "ar": "كأس أوروبا لكرة السلة"
+   },
+   "home": "Hapoel Jerusalem",
+   "away": "Cedevita Olimpija",
+   "homeNames": {
+    "tr": "Hapoel Jerusalem",
+    "en": "Hapoel Jerusalem",
+    "de": "Hapoel Jerusalem",
+    "es": "Hapoel Jerusalem",
+    "fr": "Hapoel Jerusalem",
+    "it": "Hapoel Jerusalem",
+    "pt": "Hapoel Jerusalem",
+    "ar": "هبوعيل القدس"
+   },
+   "awayNames": {
+    "tr": "Cedevita Olimpija",
+    "en": "Cedevita Olimpija",
+    "de": "Cedevita Olimpija",
+    "es": "Cedevita Olimpija",
+    "fr": "Cedevita Olimpija",
+    "it": "Cedevita Olimpija",
+    "pt": "Cedevita Olimpija",
+    "ar": "تسيديفيتا أوليمبيا"
+   },
+   "kickoffUtc": "2026-12-09T19:00:00Z",
+   "broadcasts": {
+    "TR": [
+     "Euroleague TV"
+    ]
+   },
+   "sources": [
+    "euroleague.net"
+   ]
+  },
+  {
+   "id": "basketball-20261209-maxima-roma-turk-telekom",
+   "sport": "basketball",
+   "competitionId": "eurocup",
+   "tier": "regional",
+   "competition": {
+    "tr": "EuroCup",
+    "en": "EuroCup",
+    "de": "EuroCup",
+    "es": "EuroCup",
+    "fr": "EuroCup",
+    "it": "EuroCup",
+    "pt": "EuroCup",
+    "ar": "كأس أوروبا لكرة السلة"
+   },
+   "home": "Maxima Roma",
+   "away": "Turk Telekom",
+   "homeNames": {
+    "tr": "Maxima Roma",
+    "en": "Maxima Roma",
+    "de": "Maxima Roma",
+    "es": "Maxima Roma",
+    "fr": "Maxima Roma",
+    "it": "Maxima Roma",
+    "pt": "Maxima Roma",
+    "ar": "ماكسيما روما"
+   },
+   "awayNames": {
+    "tr": "Türk Telekom",
+    "en": "Türk Telekom",
+    "de": "Türk Telekom",
+    "es": "Türk Telekom",
+    "fr": "Türk Telekom",
+    "it": "Türk Telekom",
+    "pt": "Türk Telekom",
+    "ar": "Türk Telekom"
+   },
+   "kickoffUtc": "2026-12-09T19:30:00Z",
+   "broadcasts": {
+    "TR": [
+     "Euroleague TV"
+    ]
+   },
+   "sources": [
+    "euroleague.net"
+   ]
+  },
+  {
+   "id": "basketball-20261209-san-pablo-burgos-aris",
+   "sport": "basketball",
+   "competitionId": "eurocup",
+   "tier": "regional",
+   "competition": {
+    "tr": "EuroCup",
+    "en": "EuroCup",
+    "de": "EuroCup",
+    "es": "EuroCup",
+    "fr": "EuroCup",
+    "it": "EuroCup",
+    "pt": "EuroCup",
+    "ar": "كأس أوروبا لكرة السلة"
+   },
+   "home": "San Pablo Burgos",
+   "away": "Aris",
+   "homeNames": {
+    "tr": "San Pablo Burgos",
+    "en": "San Pablo Burgos",
+    "de": "San Pablo Burgos",
+    "es": "San Pablo Burgos",
+    "fr": "San Pablo Burgos",
+    "it": "San Pablo Burgos",
+    "pt": "San Pablo Burgos",
+    "ar": "سان بابلو بورغوس"
+   },
+   "awayNames": {
+    "tr": "Aris",
+    "en": "Aris",
+    "de": "Aris",
+    "es": "Aris",
+    "fr": "Aris",
+    "it": "Aris",
+    "pt": "Aris",
+    "ar": "آريس"
+   },
+   "kickoffUtc": "2026-12-09T19:30:00Z",
+   "broadcasts": {
+    "TR": [
+     "Euroleague TV"
+    ]
+   },
+   "sources": [
+    "euroleague.net"
+   ]
+  },
+  {
+   "id": "football-20261209-derby-county-bristol-city",
+   "sport": "football",
+   "competitionId": "championship",
+   "tier": "regional",
+   "competition": {
+    "tr": "İngiltere Championship",
+    "en": "EFL Championship",
+    "de": "Championship",
+    "es": "Championship",
+    "fr": "Championship",
+    "it": "Championship",
+    "pt": "Championship",
+    "ar": "دوري البطولة الإنجليزي"
+   },
+   "home": "Derby County",
+   "away": "Bristol City",
+   "homeNames": {
+    "tr": "Derby County",
+    "en": "Derby County",
+    "de": "Derby County",
+    "es": "Derby County",
+    "fr": "Derby County",
+    "it": "Derby County",
+    "pt": "Derby County",
+    "ar": "ديربي كاونتي"
+   },
+   "awayNames": {
+    "tr": "Bristol City",
+    "en": "Bristol City",
+    "de": "Bristol City",
+    "es": "Bristol City",
+    "fr": "Bristol City",
+    "it": "Bristol City",
+    "pt": "Bristol City",
+    "ar": "بريستول سيتي"
+   },
+   "kickoffUtc": "2026-12-09T19:45:00Z",
+   "broadcasts": {
+    "GB": [
+     "Sky Sports+ app",
+     "NOW"
+    ],
+    "NO": [
+     "TV 2 Play (NO)",
+     "Viaplay NO"
+    ]
+   },
+   "sources": [
+    "fotmob"
+   ]
+  },
+  {
+   "id": "football-20261209-lincoln-city-stoke-city",
+   "sport": "football",
+   "competitionId": "championship",
+   "tier": "regional",
+   "competition": {
+    "tr": "İngiltere Championship",
+    "en": "EFL Championship",
+    "de": "Championship",
+    "es": "Championship",
+    "fr": "Championship",
+    "it": "Championship",
+    "pt": "Championship",
+    "ar": "دوري البطولة الإنجليزي"
+   },
+   "home": "Lincoln City",
+   "away": "Stoke City",
+   "homeNames": {
+    "tr": "Lincoln City",
+    "en": "Lincoln City",
+    "de": "Lincoln City",
+    "es": "Lincoln City",
+    "fr": "Lincoln City",
+    "it": "Lincoln City",
+    "pt": "Lincoln City",
+    "ar": "Lincoln City"
+   },
+   "awayNames": {
+    "tr": "Stoke City",
+    "en": "Stoke City",
+    "de": "Stoke City",
+    "es": "Stoke City",
+    "fr": "Stoke City",
+    "it": "Stoke City",
+    "pt": "Stoke City",
+    "ar": "Stoke City"
+   },
+   "kickoffUtc": "2026-12-09T19:45:00Z",
+   "broadcasts": {
+    "GB": [
+     "Sky Sports+ app",
+     "Sky Sports+ HD",
+     "NOW"
+    ],
+    "NO": [
+     "TV 2 Play (NO)",
+     "Viaplay NO"
+    ],
+    "US": [
+     "Paramount+ (US)"
+    ]
+   },
+   "sources": [
+    "fotmob"
+   ]
+  },
+  {
+   "id": "football-20261209-preston-north-end-portsmouth",
+   "sport": "football",
+   "competitionId": "championship",
+   "tier": "regional",
+   "competition": {
+    "tr": "İngiltere Championship",
+    "en": "EFL Championship",
+    "de": "Championship",
+    "es": "Championship",
+    "fr": "Championship",
+    "it": "Championship",
+    "pt": "Championship",
+    "ar": "دوري البطولة الإنجليزي"
+   },
+   "home": "Preston North End",
+   "away": "Portsmouth",
+   "homeNames": {
+    "tr": "Preston North End",
+    "en": "Preston North End",
+    "de": "Preston North End",
+    "es": "Preston North End",
+    "fr": "Preston North End",
+    "it": "Preston North End",
+    "pt": "Preston North End",
+    "ar": "Preston North End"
+   },
+   "awayNames": {
+    "tr": "Portsmouth",
+    "en": "Portsmouth",
+    "de": "Portsmouth",
+    "es": "Portsmouth",
+    "fr": "Portsmouth",
+    "it": "Portsmouth",
+    "pt": "Portsmouth",
+    "ar": "بورتسموث"
+   },
+   "kickoffUtc": "2026-12-09T19:45:00Z",
+   "broadcasts": {
+    "GB": [
+     "Sky Sports+ app",
+     "NOW"
+    ],
+    "NO": [
+     "TV 2 Play (NO)",
+     "Viaplay NO"
+    ]
+   },
+   "sources": [
+    "fotmob"
+   ]
+  },
+  {
+   "id": "football-20261209-southampton-burnley",
+   "sport": "football",
+   "competitionId": "championship",
+   "tier": "regional",
+   "competition": {
+    "tr": "İngiltere Championship",
+    "en": "EFL Championship",
+    "de": "Championship",
+    "es": "Championship",
+    "fr": "Championship",
+    "it": "Championship",
+    "pt": "Championship",
+    "ar": "دوري البطولة الإنجليزي"
+   },
+   "home": "Southampton",
+   "away": "Burnley",
+   "homeNames": {
+    "tr": "Southampton",
+    "en": "Southampton",
+    "de": "FC Southampton",
+    "es": "Southampton",
+    "fr": "Southampton",
+    "it": "Southampton",
+    "pt": "Southampton",
+    "ar": "ساوثهامبتون"
+   },
+   "awayNames": {
+    "tr": "Burnley",
+    "en": "Burnley",
+    "de": "FC Burnley",
+    "es": "Burnley",
+    "fr": "Burnley",
+    "it": "Burnley",
+    "pt": "Burnley",
+    "ar": "بيرنلي"
+   },
+   "kickoffUtc": "2026-12-09T20:00:00Z",
+   "broadcasts": {
+    "TR": [
+     "S Sport Plus"
+    ],
+    "PT": [
+     "Sport TV 1"
+    ],
+    "FR": [
+     "beIN Sports MAX 4 (FR)"
+    ],
+    "GB": [
+     "Sky Sports+ app",
+     "Sky Sports Main Event",
+     "Sky Sports Football",
+     "Sky Sports UHD 1"
+    ],
+    "HR": [
+     "Arena Sport 9 Croatia"
+    ],
+    "NL": [
+     "Viaplay NL"
+    ],
+    "BR": [
+     "ESPN 4",
+     "Disney+ Premium"
+    ],
+    "AR": [
+     "Disney+ Premium"
+    ],
+    "NO": [
+     "TV 2 Play (NO)",
+     "V sport 1 NO",
+     "Viaplay NO"
+    ],
+    "NZ": [
+     "beIN Sports Connect New Zealand"
+    ],
+    "CA": [
+     "DAZN Canada"
+    ],
+    "AU": [
+     "beIN Sports 3"
+    ],
+    "MX": [
+     "ESPN 2",
+     "Disney+ Premium"
+    ],
+    "JP": [
+     "DAZN"
+    ],
+    "CO": [
+     "Disney+ Premium"
+    ],
+    "US": [
+     "Paramount+ (US)"
+    ],
+    "GH": [
+     "ESPN Africa"
+    ],
+    "MA": [
+     "beIN Sports English 2",
+     "beIN Sports XTRA"
+    ],
+    "CL": [
+     "Disney+ Premium"
+    ],
+    "PE": [
+     "Disney+ Premium"
+    ],
+    "UY": [
+     "Disney+ Premium"
+    ],
+    "EC": [
+     "Disney+ Premium"
+    ],
+    "ZA": [
+     "ESPN Africa"
+    ],
+    "NG": [
+     "ESPN Africa"
+    ],
+    "PY": [
+     "Disney+ Premium"
+    ]
+   },
+   "sources": [
+    "fotmob"
+   ]
+  },
+  {
+   "id": "football-20261209-fc-andorra-mallorca",
+   "sport": "football",
+   "competitionId": "laliga2",
+   "tier": "regional",
+   "competition": {
+    "tr": "LaLiga Hypermotion",
+    "en": "LaLiga Hypermotion",
+    "de": "LaLiga Hypermotion",
+    "es": "LaLiga Hypermotion",
+    "fr": "LaLiga Hypermotion",
+    "it": "LaLiga Hypermotion",
+    "pt": "LaLiga Hypermotion",
+    "ar": "دوري الدرجة الثانية الإسباني"
+   },
+   "home": "FC Andorra",
+   "away": "Mallorca",
+   "homeNames": {
+    "tr": "FC Andorra",
+    "en": "FC Andorra",
+    "de": "FC Andorra",
+    "es": "FC Andorra",
+    "fr": "FC Andorra",
+    "it": "FC Andorra",
+    "pt": "FC Andorra",
+    "ar": "إف سي أندورا"
+   },
+   "awayNames": {
+    "tr": "Mallorca",
+    "en": "Mallorca",
+    "de": "Mallorca",
+    "es": "Mallorca",
+    "fr": "Mallorca",
+    "it": "Mallorca",
+    "pt": "Mallorca",
+    "ar": "Mallorca"
+   },
+   "kickoffUtc": "2026-12-09T20:00:00Z",
+   "broadcasts": {
+    "TR": [
+     "S Sport"
+    ],
+    "ES": [
+     "DAZN",
+     "LaLiga TV M5",
+     "IB3",
+     "LALIGA TV Hypermotion 2"
+    ],
+    "US": [
+     "ESPN Select",
+     "ESPN Unlimited"
+    ],
+    "GH": [
+     "StarTimes Ghana"
+    ],
+    "ZA": [
+     "StarTimes App"
+    ],
+    "NG": [
+     "StarTimes App"
+    ]
+   },
+   "sources": [
+    "fotmob"
+   ]
+  },
+  {
+   "id": "football-20261209-castellon-eibar",
+   "sport": "football",
+   "competitionId": "laliga2",
+   "tier": "regional",
+   "competition": {
+    "tr": "LaLiga Hypermotion",
+    "en": "LaLiga Hypermotion",
+    "de": "LaLiga Hypermotion",
+    "es": "LaLiga Hypermotion",
+    "fr": "LaLiga Hypermotion",
+    "it": "LaLiga Hypermotion",
+    "pt": "LaLiga Hypermotion",
+    "ar": "دوري الدرجة الثانية الإسباني"
+   },
+   "home": "Castellon",
+   "away": "Eibar",
+   "homeNames": {
+    "tr": "Castellón",
+    "en": "Castellón",
+    "de": "Castellón",
+    "es": "Castellón",
+    "fr": "Castellón",
+    "it": "Castellón",
+    "pt": "Castellón",
+    "ar": "Castellón"
+   },
+   "awayNames": {
+    "tr": "Eibar",
+    "en": "Eibar",
+    "de": "Eibar",
+    "es": "Eibar",
+    "fr": "Eibar",
+    "it": "Eibar",
+    "pt": "Eibar",
+    "ar": "Eibar"
+   },
+   "kickoffUtc": "2026-12-09T20:00:00Z",
+   "broadcasts": {
+    "TR": [
+     "S Sport Plus",
+     "S Sport 2",
+     "S Sport"
+    ],
+    "GB": [
+     "Premier Sports Player",
+     "Premier Sports Events"
+    ],
+    "ES": [
+     "DAZN",
+     "LaLiga TV M4",
+     "LALIGA TV Hypermotion 3"
+    ],
+    "GH": [
+     "StarTimes Ghana"
+    ],
+    "MA": [
+     "beIN CONNECT"
+    ],
+    "ZA": [
+     "StarTimes App"
+    ],
+    "NG": [
+     "StarTimes App"
+    ],
+    "US": [
+     "ESPN Unlimited",
+     "ESPN Select"
+    ]
+   },
+   "sources": [
+    "fotmob"
+   ]
+  },
+  {
+   "id": "football-20261209-granada-tenerife",
+   "sport": "football",
+   "competitionId": "laliga2",
+   "tier": "regional",
+   "competition": {
+    "tr": "LaLiga Hypermotion",
+    "en": "LaLiga Hypermotion",
+    "de": "LaLiga Hypermotion",
+    "es": "LaLiga Hypermotion",
+    "fr": "LaLiga Hypermotion",
+    "it": "LaLiga Hypermotion",
+    "pt": "LaLiga Hypermotion",
+    "ar": "دوري الدرجة الثانية الإسباني"
+   },
+   "home": "Granada",
+   "away": "Tenerife",
+   "homeNames": {
+    "tr": "Granada",
+    "en": "Granada",
+    "de": "Granada",
+    "es": "Granada",
+    "fr": "Granada",
+    "it": "Granada",
+    "pt": "Granada",
+    "ar": "Granada"
+   },
+   "awayNames": {
+    "tr": "Tenerife",
+    "en": "CD Tenerife",
+    "de": "CD Teneriffa",
+    "es": "CD Tenerife",
+    "fr": "CD Tenerife",
+    "it": "Tenerife",
+    "pt": "CD Tenerife",
+    "ar": "تينيريفي"
+   },
+   "kickoffUtc": "2026-12-09T20:00:00Z",
+   "broadcasts": {
+    "ES": [
+     "DAZN",
+     "LaLiga TV M3",
+     "LALIGA TV Hypermotion"
+    ],
+    "US": [
+     "ESPN Unlimited",
+     "ESPN Select"
+    ]
+   },
+   "sources": [
+    "fotmob"
+   ]
+  },
+  {
+   "id": "football-20261209-liverpool-porto",
+   "sport": "football",
+   "competitionId": "champions",
+   "tier": "global",
+   "competition": {
+    "tr": "UEFA Şampiyonlar Ligi",
+    "en": "UEFA Champions League",
+    "de": "UEFA Champions League",
+    "es": "Liga de Campeones",
+    "fr": "Ligue des Champions",
+    "it": "UEFA Champions League",
+    "pt": "Liga dos Campeões",
+    "ar": "دوري أبطال أوروبا"
+   },
+   "home": "Liverpool",
+   "away": "Porto",
+   "homeNames": {
+    "tr": "Liverpool",
+    "en": "Liverpool",
+    "de": "Liverpool",
+    "es": "Liverpool",
+    "fr": "Liverpool",
+    "it": "Liverpool",
+    "pt": "Liverpool",
+    "ar": "ليفربول"
+   },
+   "awayNames": {
+    "tr": "FC Porto",
+    "en": "FC Porto",
+    "de": "FC Porto",
+    "es": "FC Porto",
+    "fr": "FC Porto",
+    "it": "FC Porto",
+    "pt": "FC Porto",
+    "ar": "بورتو"
+   },
+   "kickoffUtc": "2026-12-09T20:00:00Z",
+   "broadcasts": {
+    "TR": [
+     "tabii Spor 1"
+    ],
+    "IT": [
+     "Sky Sport 254",
+     "NOW TV (IT)"
+    ],
+    "DE": [
+     "DAZN Deutschland"
+    ],
+    "PT": [
+     "Sport TV 5"
+    ],
+    "FR": [
+     "Canal+ Live 5",
+     "myCANAL"
+    ],
+    "GB": [
+     "TNT Sports 2",
+     "HBO Max (UK)"
+    ],
+    "ES": [
+     "M+ Liga de Campeones 4",
+     "M+ Liga de Campeones 5"
+    ],
+    "BE": [
+     "Pickx+ Sports 5",
+     "Play Sports",
+     "Play Sports 4"
+    ],
+    "CZ": [
+     "Nova Sport 5"
+    ],
+    "HR": [
+     "Arena Sport 1",
+     "Arena Sport 3 Croatia",
+     "MAX To Go",
+     "Arena Sport 3"
+    ],
+    "NL": [
+     "Ziggo Sport 3"
+    ],
+    "AT": [
+     "Sky Sport Austria 1",
+     "Sky Sport Austria 4",
+     "Sky Go",
+     "WOW"
+    ],
+    "BR": [
+     "TNT",
+     "TNT Sports YouTube",
+     "HBO Max"
+    ],
+    "CH": [
+     "Blue Sport 1 Live",
+     "Blue Sport 2 Direct",
+     "Blue Sport 4 Direct F",
+     "Blue Sport 4 Live D"
+    ],
+    "AR": [
+     "FOX Sports 2",
+     "Disney+ Premium"
+    ],
+    "NO": [
+     "TV 2 Play (NO)"
+    ],
+    "NZ": [
+     "DAZN New Zealand"
+    ],
+    "KR": [
+     "SPOTV NOW"
+    ],
+    "CA": [
+     "DAZN Canada"
+    ],
+    "AU": [
+     "Stan Sport"
+    ],
+    "MX": [
+     "HBO MAX"
+    ],
+    "JP": [
+     "WOWOWライブ",
+     "WOWOWオンデマンド",
+     "Lemino"
+    ],
+    "CO": [
+     "ESPN 2",
+     "Disney+ Premium"
+    ],
+    "US": [
+     "ViX",
+     "UniMás",
+     "TUDN (US)",
+     "Paramount+ (US)"
+    ],
+    "GH": [
+     "SuperSport Premier League ROA"
+    ],
+    "MA": [
+     "beIN Sports 3",
+     "beIN Sports 2 France",
+     "beIN CONNECT"
+    ],
+    "CL": [
+     "ESPN 2",
+     "Disney+ Premium"
+    ],
+    "PE": [
+     "ESPN 2",
+     "Disney+ Premium"
+    ],
+    "UY": [
+     "ESPN 2",
+     "Disney+ Premium"
+    ],
+    "EC": [
+     "ESPN 2",
+     "Disney+ Premium"
+    ],
+    "ZA": [
+     "SuperSport Premier League"
+    ],
+    "NG": [
+     "SuperSport Premier League Nigeria"
+    ],
+    "PY": [
+     "ESPN 2",
+     "Disney+ Premium"
+    ],
+    "GT": [
+     "Disney+"
+    ],
+    "SA": [
+     "beIN Sports"
+    ],
+    "DZ": [
+     "beIN Sports"
+    ],
+    "IQ": [
+     "beIN Sports"
+    ],
+    "JO": [
+     "beIN Sports"
+    ],
+    "EG": [
+     "beIN Sports"
+    ],
+    "OM": [
+     "beIN Sports"
+    ],
+    "QA": [
+     "beIN Sports"
+    ],
+    "AE": [
+     "beIN Sports"
+    ],
+    "TN": [
+     "beIN Sports"
+    ],
+    "LY": [
+     "beIN Sports"
+    ],
+    "SN": [
+     "Canal+"
+    ],
+    "CI": [
+     "Canal+"
+    ],
+    "ML": [
+     "Canal+"
+    ]
+   },
+   "sources": [
+    "fotmob"
+   ]
+  },
+  {
+   "id": "football-20261209-arsenal-real-madrid",
+   "sport": "football",
+   "competitionId": "champions",
+   "tier": "global",
+   "competition": {
+    "tr": "UEFA Şampiyonlar Ligi",
+    "en": "UEFA Champions League",
+    "de": "UEFA Champions League",
+    "es": "Liga de Campeones",
+    "fr": "Ligue des Champions",
+    "it": "UEFA Champions League",
+    "pt": "Liga dos Campeões",
+    "ar": "دوري أبطال أوروبا"
+   },
+   "home": "Arsenal",
+   "away": "Real Madrid",
+   "homeNames": {
+    "tr": "Arsenal",
+    "en": "Arsenal",
+    "de": "Arsenal",
+    "es": "Arsenal",
+    "fr": "Arsenal",
+    "it": "Arsenal",
+    "pt": "Arsenal",
+    "ar": "أرسنال"
+   },
+   "awayNames": {
+    "tr": "Real Madrid",
+    "en": "Real Madrid",
+    "de": "Real Madrid",
+    "es": "Real Madrid",
+    "fr": "Real Madrid",
+    "it": "Real Madrid",
+    "pt": "Real Madrid",
+    "ar": "ريال مدريد"
+   },
+   "kickoffUtc": "2026-12-09T20:00:00Z",
+   "broadcasts": {
+    "TR": [
+     "tabii Spor",
+     "İçtimai TV"
+    ],
+    "IT": [
+     "Sky Sport 252",
+     "TV8 (IT)",
+     "Sky Sport Calcio",
+     "NOW TV (IT)"
+    ],
+    "DE": [
+     "DAZN Deutschland"
+    ],
+    "PT": [
+     "DAZN 1"
+    ],
+    "FR": [
+     "Canal+",
+     "myCANAL"
+    ],
+    "GB": [
+     "TNT Sports Ultimate",
+     "TNT Sports 1",
+     "HBO Max (UK)"
+    ],
+    "ES": [
+     "LaLiga TV Bar",
+     "M+ Liga de Campeones",
+     "M+ Liga de Campeones 4"
+    ],
+    "BE": [
+     "Pickx+ Sports 2",
+     "VTM GO",
+     "VTM 2"
+    ],
+    "CZ": [
+     "Nova Sport 3"
+    ],
+    "HR": [
+     "Arena Sport 1",
+     "Arena Sport 3 Croatia",
+     "Arena Sport 5 Croatia",
+     "MAX To Go"
+    ],
+    "NL": [
+     "Ziggo Sport 2"
+    ],
+    "AT": [
+     "Sky Sport Austria 1",
+     "Sky Sport Austria 3",
+     "Sky Go",
+     "WOW"
+    ],
+    "BR": [
+     "HBO Max"
+    ],
+    "CH": [
+     "TV8",
+     "Blue Sport D 1",
+     "Blue Sport F",
+     "Blue Sport 1 Direct F"
+    ],
+    "AR": [
+     "FOX Sports",
+     "Disney+ Premium"
+    ],
+    "NO": [
+     "TV 2 Play (NO)"
+    ],
+    "NZ": [
+     "DAZN New Zealand"
+    ],
+    "KR": [
+     "SPOTV NOW"
+    ],
+    "CA": [
+     "DAZN Canada"
+    ],
+    "AU": [
+     "Stan Sport"
+    ],
+    "MX": [
+     "FOX One",
+     "FOX+"
+    ],
+    "JP": [
+     "WOWOWプライム",
+     "WOWOWオンデマンド",
+     "Lemino"
+    ],
+    "CO": [
+     "ESPN",
+     "Disney+ Premium"
+    ],
+    "US": [
+     "DAZN US (Español)",
+     "Paramount+ (US)"
+    ],
+    "GH": [
+     "SuperSport Football Plus ROA"
+    ],
+    "MA": [
+     "beIN Sports 1",
+     "beIN CONNECT",
+     "beIN Sports France",
+     "beIN Sports English"
+    ],
+    "CL": [
+     "ESPN Premium",
+     "ESPN 5",
+     "Disney+ Premium"
+    ],
+    "PE": [
+     "ESPN",
+     "Disney+ Premium"
+    ],
+    "UY": [
+     "ESPN",
+     "Disney+ Premium"
+    ],
+    "EC": [
+     "ESPN",
+     "Disney+ Premium"
+    ],
+    "ZA": [
+     "SuperSport Football Plus"
+    ],
+    "NG": [
+     "SuperSport Football Plus Nigeria"
+    ],
+    "PY": [
+     "ESPN",
+     "Disney+ Premium"
+    ],
+    "GT": [
+     "Disney+"
+    ],
+    "SA": [
+     "beIN Sports"
+    ],
+    "DZ": [
+     "beIN Sports"
+    ],
+    "IQ": [
+     "beIN Sports"
+    ],
+    "JO": [
+     "beIN Sports"
+    ],
+    "EG": [
+     "beIN Sports"
+    ],
+    "OM": [
+     "beIN Sports"
+    ],
+    "QA": [
+     "beIN Sports"
+    ],
+    "AE": [
+     "beIN Sports"
+    ],
+    "TN": [
+     "beIN Sports"
+    ],
+    "LY": [
+     "beIN Sports"
+    ],
+    "SN": [
+     "Canal+"
+    ],
+    "CI": [
+     "Canal+"
+    ],
+    "ML": [
+     "Canal+"
+    ]
+   },
+   "sources": [
+    "fotmob"
+   ]
+  },
+  {
+   "id": "football-20261209-dortmund-inter",
+   "sport": "football",
+   "competitionId": "champions",
+   "tier": "global",
+   "competition": {
+    "tr": "UEFA Şampiyonlar Ligi",
+    "en": "UEFA Champions League",
+    "de": "UEFA Champions League",
+    "es": "Liga de Campeones",
+    "fr": "Ligue des Champions",
+    "it": "UEFA Champions League",
+    "pt": "Liga dos Campeões",
+    "ar": "دوري أبطال أوروبا"
+   },
+   "home": "Dortmund",
+   "away": "Inter",
+   "homeNames": {
+    "tr": "Borussia Dortmund",
+    "en": "Borussia Dortmund",
+    "de": "Borussia Dortmund",
+    "es": "Borussia Dortmund",
+    "fr": "Borussia Dortmund",
+    "it": "Borussia Dortmund",
+    "pt": "Borussia Dortmund",
+    "ar": "Borussia Dortmund"
+   },
+   "awayNames": {
+    "tr": "Inter Milan",
+    "en": "Inter Milan",
+    "de": "Inter Mailand",
+    "es": "Inter de Milán",
+    "fr": "Inter Milan",
+    "it": "FC Internazionale",
+    "pt": "Inter de Milão",
+    "ar": "إنتر ميلان"
+   },
+   "kickoffUtc": "2026-12-09T20:00:00Z",
+   "broadcasts": {
+    "TR": [
+     "tabii Spor 2"
+    ],
+    "IT": [
+     "Prime Video (IT)"
+    ],
+    "DE": [
+     "DAZN Deutschland"
+    ],
+    "PT": [
+     "DAZN 3"
+    ],
+    "FR": [
+     "Canal+ Live 4",
+     "myCANAL"
+    ],
+    "GB": [
+     "TNT Sports 5",
+     "HBO Max (UK)"
+    ],
+    "ES": [
+     "M+ Liga de Campeones 4",
+     "M+ Liga de Campeones 6"
+    ],
+    "BE": [
+     "Play Sports",
+     "Play Sports 3",
+     "Pickx+ Sports 3"
+    ],
+    "CZ": [
+     "Nova Sport 6"
+    ],
+    "HR": [
+     "Arena sport 2",
+     "MAX To Go"
+    ],
+    "NL": [
+     "Ziggo Sport 5"
+    ],
+    "AT": [
+     "Sky Sport Austria 1",
+     "Sky Sport Austria 2",
+     "Sky Go"
+    ],
+    "BR": [
+     "HBO Max"
+    ],
+    "CH": [
+     "SRF zwei",
+     "Play SRF",
+     "RSI La 2",
+     "SRF Sport"
+    ],
+    "AR": [
+     "ESPN 2",
+     "Disney+ Premium"
+    ],
+    "NO": [
+     "TV 2 Sport 1",
+     "TV 2 Play (NO)"
+    ],
+    "NZ": [
+     "DAZN New Zealand"
+    ],
+    "KR": [
+     "SPOTV NOW"
+    ],
+    "CA": [
+     "DAZN Canada"
+    ],
+    "AU": [
+     "Stan Sport"
+    ],
+    "MX": [
+     "FOX",
+     "FOX One"
+    ],
+    "JP": [
+     "WOWOWオンデマンド",
+     "Lemino"
+    ],
+    "CO": [
+     "ESPN 3",
+     "Disney+ Premium"
+    ],
+    "US": [
+     "ViX",
+     "CBS Sports Golazo",
+     "Paramount+ (US)",
+     "Pluto (US)"
+    ],
+    "GH": [
+     "Supersport Grandstand ROA"
+    ],
+    "MA": [
+     "beIN Sports 4",
+     "beIN CONNECT"
+    ],
+    "CL": [
+     "ESPN 3",
+     "Disney+ Premium"
+    ],
+    "PE": [
+     "ESPN 3",
+     "Disney+ Premium"
+    ],
+    "UY": [
+     "ESPN 3",
+     "Disney+ Premium"
+    ],
+    "EC": [
+     "ESPN 3",
+     "Disney+ Premium"
+    ],
+    "ZA": [
+     "SuperSport PSL",
+     "SuperSport Action"
+    ],
+    "NG": [
+     "Supersport Grandstand ROA",
+     "SuperSport Action Africa"
+    ],
+    "PY": [
+     "ESPN 3",
+     "Disney+ Premium"
+    ],
+    "GT": [
+     "Disney+"
+    ],
+    "SA": [
+     "beIN Sports"
+    ],
+    "DZ": [
+     "beIN Sports"
+    ],
+    "IQ": [
+     "beIN Sports"
+    ],
+    "JO": [
+     "beIN Sports"
+    ],
+    "EG": [
+     "beIN Sports"
+    ],
+    "OM": [
+     "beIN Sports"
+    ],
+    "QA": [
+     "beIN Sports"
+    ],
+    "AE": [
+     "beIN Sports"
+    ],
+    "TN": [
+     "beIN Sports"
+    ],
+    "LY": [
+     "beIN Sports"
+    ],
+    "SN": [
+     "Canal+"
+    ],
+    "CI": [
+     "Canal+"
+    ],
+    "ML": [
+     "Canal+"
+    ]
+   },
+   "sources": [
+    "fotmob"
+   ]
+  },
+  {
+   "id": "football-20261209-psv-atletico",
+   "sport": "football",
+   "competitionId": "champions",
+   "tier": "global",
+   "competition": {
+    "tr": "UEFA Şampiyonlar Ligi",
+    "en": "UEFA Champions League",
+    "de": "UEFA Champions League",
+    "es": "Liga de Campeones",
+    "fr": "Ligue des Champions",
+    "it": "UEFA Champions League",
+    "pt": "Liga dos Campeões",
+    "ar": "دوري أبطال أوروبا"
+   },
+   "home": "PSV",
+   "away": "Atletico",
+   "homeNames": {
+    "tr": "PSV Eindhoven",
+    "en": "PSV Eindhoven",
+    "de": "PSV Eindhoven",
+    "es": "PSV Eindhoven",
+    "fr": "PSV Eindhoven",
+    "it": "PSV Eindhoven",
+    "pt": "PSV Eindhoven",
+    "ar": "آيندهوفن"
+   },
+   "awayNames": {
+    "tr": "Atletico Madrid",
+    "en": "Atlético Madrid",
+    "de": "Atlético Madrid",
+    "es": "Atlético de Madrid",
+    "fr": "Atlético Madrid",
+    "it": "Atlético Madrid",
+    "pt": "Atlético de Madrid",
+    "ar": "أتلتيكو مدريد"
+   },
+   "kickoffUtc": "2026-12-09T20:00:00Z",
+   "broadcasts": {
+    "TR": [
+     "tabii Spor 3"
+    ],
+    "IT": [
+     "Sky Sport 255",
+     "NOW TV (IT)"
+    ],
+    "DE": [
+     "DAZN Deutschland"
+    ],
+    "PT": [
+     "DAZN 2"
+    ],
+    "FR": [
+     "Canal+ Live 6",
+     "myCANAL"
+    ],
+    "GB": [
+     "TNT Sports 6",
+     "HBO Max (UK)"
+    ],
+    "ES": [
+     "M+ Liga de Campeones 2",
+     "M+ Liga de Campeones 4"
+    ],
+    "BE": [
+     "Play Sports",
+     "Pickx+ Sports 4",
+     "Play Sports 5"
+    ],
+    "CZ": [
+     "Nova Sport 4"
+    ],
+    "HR": [
+     "Arena Sport 3 Croatia",
+     "MAX To Go",
+     "Arena Sport 7",
+     "Arena Sport 1"
+    ],
+    "NL": [
+     "Ziggo Sport",
+     "Ziggo Sport Kanaal 14"
+    ],
+    "AT": [
+     "Sky Sport Austria 1",
+     "Sky Sport Austria 7",
+     "Sky Go",
+     "WOW"
+    ],
+    "BR": [
+     "Space",
+     "HBO Max"
+    ],
+    "CH": [
+     "Blue Sport 2 Live",
+     "Blue Sport 3 Direct"
+    ],
+    "AR": [
+     "ESPN",
+     "Disney+ Premium"
+    ],
+    "NO": [
+     "TV 2 Play (NO)"
+    ],
+    "NZ": [
+     "DAZN New Zealand"
+    ],
+    "KR": [
+     "SPOTV NOW"
+    ],
+    "CA": [
+     "DAZN Canada",
+     "OneSoccer"
+    ],
+    "AU": [
+     "Stan Sport"
+    ],
+    "MX": [
+     "TNT Sports",
+     "TNT",
+     "HBO MAX"
+    ],
+    "JP": [
+     "WOWOWオンデマンド",
+     "Lemino",
+     "WOWOWシネマ"
+    ],
+    "CO": [
+     "ESPN 5",
+     "Disney+ Premium"
+    ],
+    "US": [
+     "DAZN US (Español)",
+     "Paramount+ (US)"
+    ],
+    "GH": [
+     "SuperSport 1 Africa"
+    ],
+    "MA": [
+     "beIN Sports 5",
+     "beIN CONNECT"
+    ],
+    "CL": [
+     "ESPN",
+     "Disney+ Premium"
+    ],
+    "PE": [
+     "ESPN 5",
+     "Disney+ Premium"
+    ],
+    "UY": [
+     "ESPN 5",
+     "Disney+ Premium"
+    ],
+    "EC": [
+     "ESPN 5",
+     "Disney+ Premium"
+    ],
+    "ZA": [
+     "SuperSport Kickoff"
+    ],
+    "NG": [
+     "SuperSport Kickoff"
+    ],
+    "PY": [
+     "ESPN 5",
+     "Disney+ Premium"
+    ],
+    "GT": [
+     "Disney+"
+    ],
+    "SA": [
+     "beIN Sports"
+    ],
+    "DZ": [
+     "beIN Sports"
+    ],
+    "IQ": [
+     "beIN Sports"
+    ],
+    "JO": [
+     "beIN Sports"
+    ],
+    "EG": [
+     "beIN Sports"
+    ],
+    "OM": [
+     "beIN Sports"
+    ],
+    "QA": [
+     "beIN Sports"
+    ],
+    "AE": [
+     "beIN Sports"
+    ],
+    "TN": [
+     "beIN Sports"
+    ],
+    "LY": [
+     "beIN Sports"
+    ],
+    "SN": [
+     "Canal+"
+    ],
+    "CI": [
+     "Canal+"
+    ],
+    "ML": [
+     "Canal+"
+    ]
+   },
+   "sources": [
+    "fotmob"
+   ]
+  },
+  {
+   "id": "football-20261209-stuttgart-lille",
+   "sport": "football",
+   "competitionId": "champions",
+   "tier": "global",
+   "competition": {
+    "tr": "UEFA Şampiyonlar Ligi",
+    "en": "UEFA Champions League",
+    "de": "UEFA Champions League",
+    "es": "Liga de Campeones",
+    "fr": "Ligue des Champions",
+    "it": "UEFA Champions League",
+    "pt": "Liga dos Campeões",
+    "ar": "دوري أبطال أوروبا"
+   },
+   "home": "Stuttgart",
+   "away": "Lille",
+   "homeNames": {
+    "tr": "VfB Stuttgart",
+    "en": "VfB Stuttgart",
+    "de": "VfB Stuttgart",
+    "es": "VfB Stuttgart",
+    "fr": "VfB Stuttgart",
+    "it": "VfB Stuttgart",
+    "pt": "VfB Stuttgart",
+    "ar": "VfB Stuttgart"
+   },
+   "awayNames": {
+    "tr": "Lille",
+    "en": "LOSC Lille",
+    "de": "OSC Lille",
+    "es": "Lille OSC",
+    "fr": "Lille OSC",
+    "it": "Lille",
+    "pt": "Lille",
+    "ar": "ليل"
+   },
+   "kickoffUtc": "2026-12-09T20:00:00Z",
+   "broadcasts": {
+    "TR": [
+     "tabii Spor 4"
+    ],
+    "IT": [
+     "Sky Sport 256",
+     "NOW TV (IT)"
+    ],
+    "DE": [
+     "DAZN Deutschland"
+    ],
+    "PT": [
+     "DAZN 4"
+    ],
+    "FR": [
+     "Canal+ Foot",
+     "myCANAL"
+    ],
+    "GB": [
+     "TNT Sports 7",
+     "HBO Max (UK)"
+    ],
+    "ES": [
+     "M+ Liga de Campeones 4",
+     "M+ Liga de Campeones 7"
+    ],
+    "BE": [
+     "Pickx+ Sports 6"
+    ],
+    "HR": [
+     "Arena Sport 8",
+     "Arena Sport 3 Croatia",
+     "Arena Sport 5 Croatia",
+     "Arena Sport 1"
+    ],
+    "AT": [
+     "Sky Sport Austria 1",
+     "Sky Sport Austria 5",
+     "Sky Go"
+    ],
+    "BR": [
+     "HBO Max"
+    ],
+    "CH": [
+     "CANAL+ Foot",
+     "CANAL+ Sport Event 1",
+     "Blue Sport 3 Live",
+     "Blue Sport 4 Direct"
+    ],
+    "AR": [
+     "Flow Sports",
+     "Disney+ Premium"
+    ],
+    "NO": [
+     "TV 2 Play (NO)"
+    ],
+    "NZ": [
+     "DAZN New Zealand"
+    ],
+    "KR": [
+     "SPOTV NOW"
+    ],
+    "CA": [
+     "DAZN Canada"
+    ],
+    "AU": [
+     "Stan Sport"
+    ],
+    "MX": [
+     "FOX One"
+    ],
+    "JP": [
+     "WOWOWオンデマンド",
+     "Lemino"
+    ],
+    "CO": [
+     "ESPN 6",
+     "Disney+ Premium"
+    ],
+    "US": [
+     "ViX",
+     "Paramount+ (US)"
+    ],
+    "GH": [
+     "SuperSport Football"
+    ],
+    "MA": [
+     "beIN Sports 6",
+     "beIN CONNECT"
+    ],
+    "CL": [
+     "ESPN 6",
+     "Disney+ Premium"
+    ],
+    "PE": [
+     "ESPN 6",
+     "Disney+ Premium"
+    ],
+    "UY": [
+     "ESPN 6",
+     "Disney+ Premium"
+    ],
+    "EC": [
+     "ESPN 6",
+     "Disney+ Premium"
+    ],
+    "ZA": [
+     "SuperSport Football"
+    ],
+    "NG": [
+     "SuperSport Football"
+    ],
+    "PY": [
+     "ESPN 6",
+     "Disney+ Premium"
+    ],
+    "NL": [
+     "Ziggo Sport"
+    ],
+    "GT": [
+     "Disney+"
+    ],
+    "SA": [
+     "beIN Sports"
+    ],
+    "DZ": [
+     "beIN Sports"
+    ],
+    "IQ": [
+     "beIN Sports"
+    ],
+    "JO": [
+     "beIN Sports"
+    ],
+    "EG": [
+     "beIN Sports"
+    ],
+    "OM": [
+     "beIN Sports"
+    ],
+    "QA": [
+     "beIN Sports"
+    ],
+    "AE": [
+     "beIN Sports"
+    ],
+    "TN": [
+     "beIN Sports"
+    ],
+    "LY": [
+     "beIN Sports"
+    ],
+    "SN": [
+     "Canal+"
+    ],
+    "CI": [
+     "Canal+"
+    ],
+    "ML": [
+     "Canal+"
+    ]
+   },
+   "sources": [
+    "fotmob"
+   ]
+  },
+  {
+   "id": "football-20261209-lask-fenerbahce",
+   "sport": "football",
+   "competitionId": "champions",
+   "tier": "global",
+   "competition": {
+    "tr": "UEFA Şampiyonlar Ligi",
+    "en": "UEFA Champions League",
+    "de": "UEFA Champions League",
+    "es": "Liga de Campeones",
+    "fr": "Ligue des Champions",
+    "it": "UEFA Champions League",
+    "pt": "Liga dos Campeões",
+    "ar": "دوري أبطال أوروبا"
+   },
+   "home": "LASK",
+   "away": "Fenerbahce",
+   "homeNames": {
+    "tr": "LASK",
+    "en": "LASK",
+    "de": "LASK",
+    "es": "LASK",
+    "fr": "LASK",
+    "it": "LASK",
+    "pt": "LASK",
+    "ar": "لاسك لينز"
+   },
+   "awayNames": {
+    "tr": "Fenerbahçe",
+    "en": "Fenerbahçe",
+    "de": "Fenerbahçe",
+    "es": "Fenerbahçe",
+    "fr": "Fenerbahçe",
+    "it": "Fenerbahçe",
+    "pt": "Fenerbahçe",
+    "ar": "فنربخشة"
+   },
+   "kickoffUtc": "2026-12-09T20:00:00Z",
+   "broadcasts": {
+    "TR": [
+     "TRT 1"
+    ],
+    "IT": [
+     "Sky Sport 257",
+     "NOW TV (IT)"
+    ],
+    "DE": [
+     "DAZN Deutschland"
+    ],
+    "FR": [
+     "Canal+ Live 7",
+     "myCANAL"
+    ],
+    "GB": [
+     "TNT Sports 9",
+     "HBO Max (UK)"
+    ],
+    "ES": [
+     "M+ Liga de Campeones 4",
+     "M+ Liga de Campeones 9"
+    ],
+    "BE": [
+     "Play Sports 6",
+     "Pickx+ Sports 7"
+    ],
+    "HR": [
+     "Arena Sport 1",
+     "Arena Sport 3 Croatia",
+     "Arena Sport 5 Croatia",
+     "Arena Sport 10"
+    ],
+    "NL": [
+     "Ziggo Sport 6"
+    ],
+    "AT": [
+     "Noch zu bestätigen"
+    ],
+    "BR": [
+     "HBO Max"
+    ],
+    "CH": [
+     "Blue Sport 4 Live",
+     "Blue Sport 5 Direct"
+    ],
+    "AR": [
+     "ESPN 3",
+     "Disney+ Premium"
+    ],
+    "NO": [
+     "TV 2 Play (NO)"
+    ],
+    "NZ": [
+     "DAZN New Zealand"
+    ],
+    "KR": [
+     "SPOTV NOW"
+    ],
+    "CA": [
+     "DAZN Canada"
+    ],
+    "AU": [
+     "Stan Sport"
+    ],
+    "MX": [
+     "HBO MAX",
+     "Space"
+    ],
+    "JP": [
+     "WOWOWオンデマンド",
+     "Lemino"
+    ],
+    "CO": [
+     "ESPN 7",
+     "Disney+ Premium"
+    ],
+    "US": [
+     "Paramount+ (US)",
+     "ViX"
+    ],
+    "GH": [
+     "SuperSport Laliga ROA"
+    ],
+    "MA": [
+     "beIN Sports 7",
+     "beIN CONNECT"
+    ],
+    "CL": [
+     "ESPN 7",
+     "Disney+ Premium"
+    ],
+    "PE": [
+     "ESPN 7",
+     "Disney+ Premium"
+    ],
+    "UY": [
+     "ESPN 7",
+     "Disney+ Premium"
+    ],
+    "EC": [
+     "ESPN 7",
+     "Disney+ Premium"
+    ],
+    "ZA": [
+     "SuperSport Laliga"
+    ],
+    "NG": [
+     "SuperSport Laliga Nigeria"
+    ],
+    "PY": [
+     "ESPN 7",
+     "Disney+ Premium"
+    ],
+    "PT": [
+     "tabii",
+     "DAZN"
+    ],
+    "GT": [
+     "Disney+"
+    ],
+    "SA": [
+     "beIN Sports"
+    ],
+    "DZ": [
+     "beIN Sports"
+    ],
+    "IQ": [
+     "beIN Sports"
+    ],
+    "JO": [
+     "beIN Sports"
+    ],
+    "EG": [
+     "beIN Sports"
+    ],
+    "OM": [
+     "beIN Sports"
+    ],
+    "QA": [
+     "beIN Sports"
+    ],
+    "AE": [
+     "beIN Sports"
+    ],
+    "TN": [
+     "beIN Sports"
+    ],
+    "LY": [
+     "beIN Sports"
+    ],
+    "SN": [
+     "Canal+"
+    ],
+    "CI": [
+     "Canal+"
+    ],
+    "ML": [
+     "Canal+"
+    ]
+   },
+   "sources": [
+    "fotmob"
+   ]
+  },
+  {
+   "id": "football-20261209-lens-bodo-glimt",
+   "sport": "football",
+   "competitionId": "champions",
+   "tier": "global",
+   "competition": {
+    "tr": "UEFA Şampiyonlar Ligi",
+    "en": "UEFA Champions League",
+    "de": "UEFA Champions League",
+    "es": "Liga de Campeones",
+    "fr": "Ligue des Champions",
+    "it": "UEFA Champions League",
+    "pt": "Liga dos Campeões",
+    "ar": "دوري أبطال أوروبا"
+   },
+   "home": "Lens",
+   "away": "Bodo Glimt",
+   "homeNames": {
+    "tr": "Lens",
+    "en": "RC Lens",
+    "de": "RC Lens",
+    "es": "Lens",
+    "fr": "RC Lens",
+    "it": "Lens",
+    "pt": "Lens",
+    "ar": "لانس"
+   },
+   "awayNames": {
+    "tr": "Bodø/Glimt",
+    "en": "Bodø/Glimt",
+    "de": "Bodø/Glimt",
+    "es": "Bodø/Glimt",
+    "fr": "Bodø/Glimt",
+    "it": "Bodø/Glimt",
+    "pt": "Bodø/Glimt",
+    "ar": "بودو غليمت"
+   },
+   "kickoffUtc": "2026-12-09T20:00:00Z",
+   "broadcasts": {
+    "TR": [
+     "tabii Spor 5"
+    ],
+    "IT": [
+     "Sky Sport 258",
+     "NOW TV (IT)"
+    ],
+    "DE": [
+     "DAZN Deutschland"
+    ],
+    "FR": [
+     "Canal+ Sport",
+     "myCANAL"
+    ],
+    "GB": [
+     "TNT Sports 8",
+     "HBO Max (UK)"
+    ],
+    "ES": [
+     "M+ Liga de Campeones 4",
+     "M+ Liga de Campeones 8"
+    ],
+    "BE": [
+     "Play Sports 7",
+     "Pickx+ Sports 8"
+    ],
+    "HR": [
+     "Arena Sport 1",
+     "Arena Sport 3 Croatia",
+     "MAX To Go",
+     "Arena Sport 6"
+    ],
+    "AT": [
+     "Sky Sport Austria 1",
+     "Sky Sport Austria 6",
+     "Sky Go",
+     "WOW"
+    ],
+    "BR": [
+     "HBO Max"
+    ],
+    "CH": [
+     "Blue Sport 5 Live",
+     "Blue Sport 6 Direct"
+    ],
+    "AR": [
+     "ESPN 4",
+     "Disney+ Premium"
+    ],
+    "NO": [
+     "TV 2 Play (NO)"
+    ],
+    "NZ": [
+     "DAZN New Zealand"
+    ],
+    "KR": [
+     "SPOTV NOW"
+    ],
+    "CA": [
+     "DAZN Canada"
+    ],
+    "AU": [
+     "Stan Sport"
+    ],
+    "MX": [
+     "FOX One"
+    ],
+    "JP": [
+     "WOWOWオンデマンド",
+     "Lemino"
+    ],
+    "CO": [
+     "ESPN 4",
+     "Disney+ Premium"
+    ],
+    "US": [
+     "Paramount+ (US)",
+     "ViX",
+     "CBS Sports Network"
+    ],
+    "GH": [
+     "SuperSport Variety 1"
+    ],
+    "MA": [
+     "beIN Sports 8",
+     "beIN CONNECT"
+    ],
+    "CL": [
+     "ESPN 4",
+     "Disney+ Premium"
+    ],
+    "PE": [
+     "ESPN 4",
+     "Disney+ Premium"
+    ],
+    "UY": [
+     "ESPN 4",
+     "Disney+ Premium"
+    ],
+    "EC": [
+     "ESPN 4",
+     "Disney+ Premium"
+    ],
+    "ZA": [
+     "SuperSport Extra"
+    ],
+    "NG": [
+     "SuperSport Extra"
+    ],
+    "PY": [
+     "ESPN 4",
+     "Disney+ Premium"
+    ],
+    "PT": [
+     "tabii",
+     "DAZN"
+    ],
+    "NL": [
+     "Ziggo Sport"
+    ],
+    "GT": [
+     "Disney+"
+    ],
+    "SA": [
+     "beIN Sports"
+    ],
+    "DZ": [
+     "beIN Sports"
+    ],
+    "IQ": [
+     "beIN Sports"
+    ],
+    "JO": [
+     "beIN Sports"
+    ],
+    "EG": [
+     "beIN Sports"
+    ],
+    "OM": [
+     "beIN Sports"
+    ],
+    "QA": [
+     "beIN Sports"
+    ],
+    "AE": [
+     "beIN Sports"
+    ],
+    "TN": [
+     "beIN Sports"
+    ],
+    "LY": [
+     "beIN Sports"
+    ],
+    "SN": [
+     "Canal+"
+    ],
+    "CI": [
+     "Canal+"
+    ],
+    "ML": [
+     "Canal+"
+    ]
+   },
+   "sources": [
+    "fotmob"
+   ]
+  },
+  {
+   "id": "football-20261209-peru-panama",
+   "sport": "football",
+   "competitionId": "friendly",
+   "tier": "global",
+   "competition": {
+    "tr": "Uluslararası Hazırlık Maçı",
+    "en": "International Friendly",
+    "de": "Freundschaftsspiel",
+    "es": "Amistoso Internacional",
+    "fr": "Match Amical International",
+    "it": "Amichevole Internazionale",
+    "pt": "Amistoso Internacional",
+    "ar": "مباراة ودية دولية"
+   },
+   "home": "Peru",
+   "away": "Panama",
+   "homeNames": {
+    "tr": "Peru",
+    "en": "Peru",
+    "de": "Peru",
+    "es": "Perú",
+    "fr": "Pérou",
+    "it": "Perù",
+    "pt": "Peru",
+    "ar": "بيرو"
+   },
+   "awayNames": {
+    "tr": "Panama",
+    "en": "Panama",
+    "de": "Panama",
+    "es": "Panama",
+    "fr": "Panama",
+    "it": "Panama",
+    "pt": "Panama",
+    "ar": "Panama"
+   },
+   "kickoffUtc": "2026-12-09T23:00:00Z",
+   "broadcasts": {
+    "PE": [
+     "América Televisión",
+     "América tvGO",
+     "TV360 App",
+     "Bicolor+ Premium"
+    ]
+   },
+   "sources": [
+    "fotmob"
+   ]
+  },
+  {
+   "id": "football-20261210-santa-fe-independiente-medellin",
+   "sport": "football",
+   "competitionId": "liga_dimayor",
+   "tier": "regional",
+   "competition": {
+    "tr": "Kolombiya Liga BetPlay",
+    "en": "Liga BetPlay DIMAYOR",
+    "de": "Liga BetPlay DIMAYOR",
+    "es": "Liga BetPlay DIMAYOR",
+    "fr": "Liga BetPlay DIMAYOR",
+    "it": "Liga BetPlay DIMAYOR",
+    "pt": "Liga BetPlay DIMAYOR",
+    "ar": "الدوري الكولومبي"
+   },
+   "home": "Santa Fe",
+   "away": "Independiente Medellin",
+   "homeNames": {
+    "tr": "Santa Fe",
+    "en": "Santa Fe",
+    "de": "Santa Fe",
+    "es": "Santa Fe",
+    "fr": "Santa Fe",
+    "it": "Santa Fe",
+    "pt": "Santa Fe",
+    "ar": "سانتا في"
+   },
+   "awayNames": {
+    "tr": "Independiente Medellín",
+    "en": "Independiente Medellín",
+    "de": "Independiente Medellín",
+    "es": "Independiente Medellín",
+    "fr": "Independiente Medellín",
+    "it": "Independiente Medellín",
+    "pt": "Independiente Medellín",
+    "ar": "Independiente Medellín"
+   },
+   "kickoffUtc": "2026-12-10T00:30:00Z",
+   "broadcasts": {
+    "CO": [
+     "Win Fútbol +",
+     "Win Play"
+    ],
+    "US": [
+     "Fanatiz"
+    ]
+   },
+   "sources": [
+    "fotmob"
+   ]
+  },
+  {
+   "id": "football-20261210-atletico-nacional-once-caldas",
+   "sport": "football",
+   "competitionId": "liga_dimayor",
+   "tier": "regional",
+   "competition": {
+    "tr": "Kolombiya Liga BetPlay",
+    "en": "Liga BetPlay DIMAYOR",
+    "de": "Liga BetPlay DIMAYOR",
+    "es": "Liga BetPlay DIMAYOR",
+    "fr": "Liga BetPlay DIMAYOR",
+    "it": "Liga BetPlay DIMAYOR",
+    "pt": "Liga BetPlay DIMAYOR",
+    "ar": "الدوري الكولومبي"
+   },
+   "home": "Atletico Nacional",
+   "away": "Once Caldas",
+   "homeNames": {
+    "tr": "Atlético Nacional",
+    "en": "Atlético Nacional",
+    "de": "Atlético Nacional",
+    "es": "Atlético Nacional",
+    "fr": "Atlético Nacional",
+    "it": "Atlético Nacional",
+    "pt": "Atlético Nacional",
+    "ar": "Atlético Nacional"
+   },
+   "awayNames": {
+    "tr": "Once Caldas",
+    "en": "Once Caldas",
+    "de": "Once Caldas",
+    "es": "Once Caldas",
+    "fr": "Once Caldas",
+    "it": "Once Caldas",
+    "pt": "Once Caldas",
+    "ar": "أونسي كالداس"
+   },
+   "kickoffUtc": "2026-12-10T00:30:00Z",
+   "broadcasts": {
+    "CO": [
+     "Win Sports",
+     "Win Play"
+    ],
+    "US": [
+     "Fanatiz"
+    ]
+   },
+   "sources": [
+    "fotmob"
    ]
   }
  ]
