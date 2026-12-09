@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-09T05:53:15.000Z",
+ "generated_at": "2026-12-09T17:32:07.000Z",
  "date": "2026-12-09",
  "model": "user-provided",
  "stats": {
-  "total": 47,
-  "withChannel": 47,
+  "total": 51,
+  "withChannel": 51,
   "bySport": {
-   "football": 34,
-   "basketball": 13
+   "football": 37,
+   "basketball": 14
   },
   "warnings": 0,
   "searches": 0
@@ -859,6 +859,42 @@
     ],
     "MA": [
      "beIN Sports 8"
+    ],
+    "SA": [
+     "beIN Sports MENA 8"
+    ],
+    "QA": [
+     "beIN Sports MENA 8"
+    ],
+    "AE": [
+     "beIN Sports MENA 8"
+    ],
+    "EG": [
+     "beIN Sports MENA 8"
+    ],
+    "DZ": [
+     "beIN Sports MENA 8"
+    ],
+    "TN": [
+     "beIN Sports MENA 8"
+    ],
+    "IQ": [
+     "beIN Sports MENA 8"
+    ],
+    "JO": [
+     "beIN Sports MENA 8"
+    ],
+    "OM": [
+     "beIN Sports MENA 8"
+    ],
+    "LY": [
+     "beIN Sports MENA 8"
+    ],
+    "KW": [
+     "beIN Sports MENA 8"
+    ],
+    "BH": [
+     "beIN Sports MENA 8"
     ]
    },
    "sources": [
@@ -1127,6 +1163,25 @@
     "BH": [
      "beIN Sports MENA 2",
      "TOD TV"
+    ],
+    "TR": [
+     "beIN CONNECT"
+    ],
+    "PT": [
+     "Fanatiz"
+    ],
+    "ES": [
+     "DAZN",
+     "DAZN App Gratis"
+    ],
+    "GH": [
+     "SuperSport 1 Africa"
+    ],
+    "NG": [
+     "SuperSport Kickoff"
+    ],
+    "ZA": [
+     "SuperSport Kickoff"
     ]
    },
    "sources": [
@@ -1954,6 +2009,102 @@
    ]
   },
   {
+   "id": "football-20261209-modern-sport-fc-olympic-el-qanah-fc",
+   "sport": "football",
+   "competitionId": "egypt_pl",
+   "tier": "regional",
+   "competition": {
+    "tr": "Mısır Premier Ligi",
+    "en": "Egyptian Premier League",
+    "de": "Ägyptische Premier League",
+    "es": "Liga Premier de Egipto",
+    "fr": "Championnat d'Égypte",
+    "it": "Premier League egiziana",
+    "pt": "Liga Premier do Egito",
+    "ar": "الدوري المصري الممتاز"
+   },
+   "home": "Modern Sport FC",
+   "away": "Olympic El Qanah FC",
+   "homeNames": {
+    "tr": "Modern Sport FC",
+    "en": "Modern Sport FC",
+    "de": "Modern Sport FC",
+    "es": "Modern Sport FC",
+    "fr": "Modern Sport FC",
+    "it": "Modern Sport FC",
+    "pt": "Modern Sport FC",
+    "ar": "مودرن سبورت"
+   },
+   "awayNames": {
+    "tr": "Olympic El Qanah FC",
+    "en": "Olympic El Qanah FC",
+    "de": "Olympic El Qanah FC",
+    "es": "Olympic El Qanah FC",
+    "fr": "Olympic El Qanah FC",
+    "it": "Olympic El Qanah FC",
+    "pt": "Olympic El Qanah FC",
+    "ar": "القناة"
+   },
+   "kickoffUtc": "2026-12-09T18:00:00Z",
+   "broadcasts": {
+    "EG": [
+     "On Sport Max"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
+   ]
+  },
+  {
+   "id": "football-20261209-zamalek-sc-al-masry-sc",
+   "sport": "football",
+   "competitionId": "egypt_pl",
+   "tier": "regional",
+   "competition": {
+    "tr": "Mısır Premier Ligi",
+    "en": "Egyptian Premier League",
+    "de": "Ägyptische Premier League",
+    "es": "Liga Premier de Egipto",
+    "fr": "Championnat d'Égypte",
+    "it": "Premier League egiziana",
+    "pt": "Liga Premier do Egito",
+    "ar": "الدوري المصري الممتاز"
+   },
+   "home": "Zamalek SC",
+   "away": "Al Masry SC",
+   "homeNames": {
+    "tr": "Zamalek SC",
+    "en": "Zamalek SC",
+    "de": "Zamalek SC",
+    "es": "Zamalek SC",
+    "fr": "Zamalek SC",
+    "it": "Zamalek SC",
+    "pt": "Zamalek SC",
+    "ar": "الزمالك"
+   },
+   "awayNames": {
+    "tr": "Al Masry SC",
+    "en": "Al Masry SC",
+    "de": "Al Masry SC",
+    "es": "Al Masry SC",
+    "fr": "Al Masry SC",
+    "it": "Al Masry SC",
+    "pt": "Al Masry SC",
+    "ar": "المصري"
+   },
+   "kickoffUtc": "2026-12-09T18:00:00Z",
+   "broadcasts": {
+    "EG": [
+     "On Sport"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
+   ]
+  },
+  {
    "id": "football-20261209-rayo-vallecano-athletic-club",
    "sport": "football",
    "competitionId": "laliga",
@@ -2662,6 +2813,54 @@
    },
    "sources": [
     "euroleague.net"
+   ]
+  },
+  {
+   "id": "basketball-20261209-morabanc-andorra-zaragoza",
+   "sport": "basketball",
+   "competitionId": "acb",
+   "tier": "regional",
+   "competition": {
+    "tr": "İspanya Basketbol Ligi",
+    "en": "Spanish ACB League",
+    "de": "Spanische ACB-Liga",
+    "es": "Liga Endesa",
+    "fr": "Championnat d'Espagne de basket",
+    "it": "Lega spagnola di basket",
+    "pt": "Liga espanhola de basquetebol",
+    "ar": "الدوري الإسباني لكرة السلة"
+   },
+   "home": "MoraBanc Andorra",
+   "away": "Zaragoza",
+   "homeNames": {
+    "tr": "MoraBanc Andorra",
+    "en": "MoraBanc Andorra",
+    "de": "MoraBanc Andorra",
+    "es": "MoraBanc Andorra",
+    "fr": "MoraBanc Andorra",
+    "it": "MoraBanc Andorra",
+    "pt": "MoraBanc Andorra",
+    "ar": "MoraBanc Andorra"
+   },
+   "awayNames": {
+    "tr": "Zaragoza",
+    "en": "Zaragoza",
+    "de": "Zaragoza",
+    "es": "Zaragoza",
+    "fr": "Zaragoza",
+    "it": "Zaragoza",
+    "pt": "Zaragoza",
+    "ar": "Zaragoza"
+   },
+   "kickoffUtc": "2026-12-09T19:00:00Z",
+   "broadcasts": {
+    "TR": [
+     "Spor Smart",
+     "Smart Spor HD"
+    ]
+   },
+   "sources": [
+    "sporekrani.com"
    ]
   },
   {
@@ -3942,6 +4141,14 @@
     ],
     "ML": [
      "Canal+"
+    ],
+    "KW": [
+     "beIN Sports MENA 4",
+     "TOD TV"
+    ],
+    "BH": [
+     "beIN Sports MENA 4",
+     "TOD TV"
     ]
    },
    "sources": [
@@ -4579,6 +4786,14 @@
     ],
     "ML": [
      "Canal+"
+    ],
+    "KW": [
+     "beIN Sports MENA 7",
+     "TOD TV"
+    ],
+    "BH": [
+     "beIN Sports MENA 7",
+     "TOD TV"
     ]
    },
    "sources": [
@@ -4798,6 +5013,54 @@
    ]
   },
   {
+   "id": "football-20261209-rs-berkane-far-rabat",
+   "sport": "football",
+   "competitionId": "botola",
+   "tier": "regional",
+   "competition": {
+    "tr": "Fas Botola Pro",
+    "en": "Botola Pro",
+    "de": "Botola Pro",
+    "es": "Botola Pro",
+    "fr": "Botola Pro",
+    "it": "Botola Pro",
+    "pt": "Botola Pro",
+    "ar": "البطولة الاحترافية"
+   },
+   "home": "RS Berkane",
+   "away": "FAR Rabat",
+   "homeNames": {
+    "tr": "RS Berkane",
+    "en": "RS Berkane",
+    "de": "RS Berkane",
+    "es": "RS Berkane",
+    "fr": "RS Berkane",
+    "it": "RS Berkane",
+    "pt": "RS Berkane",
+    "ar": "نهضة بركان"
+   },
+   "awayNames": {
+    "tr": "FAR Rabat",
+    "en": "FAR Rabat",
+    "de": "FAR Rabat",
+    "es": "FAR Rabat",
+    "fr": "FAR Rabat",
+    "it": "FAR Rabat",
+    "pt": "FAR Rabat",
+    "ar": "الجيش الملكي"
+   },
+   "kickoffUtc": "2026-12-09T20:00:00Z",
+   "broadcasts": {
+    "MA": [
+     "SNRT Live"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
+   ]
+  },
+  {
    "id": "football-20261209-peru-panama",
    "sport": "football",
    "competitionId": "friendly",
@@ -4892,6 +5155,33 @@
     ],
     "US": [
      "Fanatiz"
+    ],
+    "PT": [
+     "Fanatiz"
+    ],
+    "ES": [
+     "RCN Nuestra Tele"
+    ],
+    "AR": [
+     "RCN Nuestra Tele"
+    ],
+    "BR": [
+     "RCN Nuestra Tele"
+    ],
+    "MX": [
+     "RCN Nuestra Tele"
+    ],
+    "UY": [
+     "RCN Nuestra Tele"
+    ],
+    "PE": [
+     "RCN Nuestra Tele"
+    ],
+    "EC": [
+     "RCN Nuestra Tele"
+    ],
+    "CL": [
+     "RCN Nuestra Tele"
     ]
    },
    "sources": [
@@ -4943,6 +5233,33 @@
     ],
     "US": [
      "Fanatiz"
+    ],
+    "PT": [
+     "Fanatiz"
+    ],
+    "ES": [
+     "RCN Nuestra Tele"
+    ],
+    "AR": [
+     "RCN Nuestra Tele"
+    ],
+    "BR": [
+     "RCN Nuestra Tele"
+    ],
+    "MX": [
+     "RCN Nuestra Tele"
+    ],
+    "UY": [
+     "RCN Nuestra Tele"
+    ],
+    "PE": [
+     "RCN Nuestra Tele"
+    ],
+    "EC": [
+     "RCN Nuestra Tele"
+    ],
+    "CL": [
+     "RCN Nuestra Tele"
     ]
    },
    "sources": [
