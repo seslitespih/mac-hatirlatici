@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-10T00:36:12.000Z",
+ "generated_at": "2026-12-10T05:27:16.000Z",
  "date": "2026-12-10",
  "model": "user-provided",
  "stats": {
-  "total": 58,
-  "withChannel": 58,
+  "total": 65,
+  "withChannel": 65,
   "bySport": {
-   "football": 43,
+   "football": 50,
    "basketball": 15
   },
   "warnings": 0,
@@ -220,6 +220,55 @@
    ]
   },
   {
+   "id": "football-20261210-fk-radnicki-1923-partizan-beograd",
+   "sport": "football",
+   "competitionId": "rs_superliga",
+   "tier": "regional",
+   "competition": {
+    "tr": "Sırbistan SuperLiga",
+    "en": "Serbian SuperLiga",
+    "de": "Serbische SuperLiga",
+    "es": "SuperLiga de Serbia",
+    "fr": "SuperLiga serbe",
+    "it": "SuperLiga serba",
+    "pt": "SuperLiga Sérvia",
+    "ar": "الدوري الصربي",
+    "sr": "Superliga Srbije"
+   },
+   "home": "FK Radnicki 1923",
+   "away": "Partizan Beograd",
+   "homeNames": {
+    "tr": "FK Radnicki 1923",
+    "en": "FK Radnicki 1923",
+    "de": "FK Radnicki 1923",
+    "es": "FK Radnicki 1923",
+    "fr": "FK Radnicki 1923",
+    "it": "FK Radnicki 1923",
+    "pt": "FK Radnicki 1923",
+    "ar": "رادنيكي"
+   },
+   "awayNames": {
+    "tr": "Partizan Beograd",
+    "en": "Partizan Beograd",
+    "de": "Partizan Beograd",
+    "es": "Partizan Beograd",
+    "fr": "Partizan Beograd",
+    "it": "Partizan Beograd",
+    "pt": "Partizan Beograd",
+    "ar": "بارتيزان بلغراد"
+   },
+   "kickoffUtc": "2026-12-10T12:00:00Z",
+   "broadcasts": {
+    "RS": [
+     "Arena Sport"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
+   ]
+  },
+  {
    "id": "football-20261210-umraniyespor-boluspor",
    "sport": "football",
    "competitionId": "tff1",
@@ -305,6 +354,205 @@
    "sources": [
     "fotmob",
     "kooora"
+   ]
+  },
+  {
+   "id": "football-20261210-al-faisaly-al-khaleej",
+   "sport": "football",
+   "competitionId": "saudi_pl",
+   "tier": "global",
+   "competition": {
+    "tr": "Suudi Pro Lig",
+    "en": "Saudi Pro League",
+    "de": "Saudi Pro League",
+    "es": "Liga Profesional Saudí",
+    "fr": "Saudi Pro League",
+    "it": "Saudi Pro League",
+    "pt": "Liga Saudita",
+    "ar": "دوري روشن السعودي"
+   },
+   "home": "Al-Faisaly",
+   "away": "Al-Khaleej",
+   "homeNames": {
+    "tr": "Al-Faisaly",
+    "en": "Al-Faisaly",
+    "de": "Al-Faisaly",
+    "es": "Al-Faisaly",
+    "fr": "Al-Faisaly",
+    "it": "Al-Faisaly",
+    "pt": "Al-Faisaly",
+    "ar": "الفيصلي"
+   },
+   "awayNames": {
+    "tr": "Al-Khaleej",
+    "en": "Al-Khaleej",
+    "de": "Al-Khaleej",
+    "es": "Al-Khaleej",
+    "fr": "Al-Khaleej",
+    "it": "Al-Khaleej",
+    "pt": "Al-Khaleej",
+    "ar": "الخليج"
+   },
+   "kickoffUtc": "2026-12-10T14:45:00Z",
+   "broadcasts": {
+    "SA": [
+     "Thmanyah"
+    ],
+    "QA": [
+     "Thmanyah"
+    ],
+    "AE": [
+     "Thmanyah"
+    ],
+    "EG": [
+     "Thmanyah"
+    ],
+    "MA": [
+     "Thmanyah"
+    ],
+    "DZ": [
+     "Thmanyah"
+    ],
+    "TN": [
+     "Thmanyah"
+    ],
+    "IQ": [
+     "Thmanyah"
+    ],
+    "JO": [
+     "Thmanyah"
+    ],
+    "OM": [
+     "Thmanyah"
+    ],
+    "LY": [
+     "Thmanyah"
+    ],
+    "KW": [
+     "Thmanyah"
+    ],
+    "BH": [
+     "Thmanyah"
+    ],
+    "TR": [
+     "HT Spor",
+     "S Sport Plus"
+    ],
+    "DE": [
+     "DAZN"
+    ],
+    "AT": [
+     "DAZN"
+    ],
+    "CH": [
+     "DAZN"
+    ],
+    "FR": [
+     "DAZN"
+    ],
+    "US": [
+     "Fox Sports"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
+   ]
+  },
+  {
+   "id": "football-20261210-asyut-petroleum-zed-fc",
+   "sport": "football",
+   "competitionId": "egypt_pl",
+   "tier": "regional",
+   "competition": {
+    "tr": "Mısır Premier Ligi",
+    "en": "Egyptian Premier League",
+    "de": "Ägyptische Premier League",
+    "es": "Liga Premier de Egipto",
+    "fr": "Championnat d'Égypte",
+    "it": "Premier League egiziana",
+    "pt": "Liga Premier do Egito",
+    "ar": "الدوري المصري الممتاز"
+   },
+   "home": "Asyut Petroleum",
+   "away": "ZED FC",
+   "homeNames": {
+    "tr": "Asyut Petroleum",
+    "en": "Asyut Petroleum",
+    "de": "Asyut Petroleum",
+    "es": "Asyut Petroleum",
+    "fr": "Asyut Petroleum",
+    "it": "Asyut Petroleum",
+    "pt": "Asyut Petroleum",
+    "ar": "بترول أسيوط"
+   },
+   "awayNames": {
+    "tr": "ZED FC",
+    "en": "ZED FC",
+    "de": "ZED FC",
+    "es": "ZED FC",
+    "fr": "ZED FC",
+    "it": "ZED FC",
+    "pt": "ZED FC",
+    "ar": "زد"
+   },
+   "kickoffUtc": "2026-12-10T15:00:00Z",
+   "broadcasts": {
+    "EG": [
+     "On Sport Plus"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
+   ]
+  },
+  {
+   "id": "football-20261210-petrojet-suez-pyramids-fc",
+   "sport": "football",
+   "competitionId": "egypt_pl",
+   "tier": "regional",
+   "competition": {
+    "tr": "Mısır Premier Ligi",
+    "en": "Egyptian Premier League",
+    "de": "Ägyptische Premier League",
+    "es": "Liga Premier de Egipto",
+    "fr": "Championnat d'Égypte",
+    "it": "Premier League egiziana",
+    "pt": "Liga Premier do Egito",
+    "ar": "الدوري المصري الممتاز"
+   },
+   "home": "Petrojet-Suez",
+   "away": "Pyramids FC",
+   "homeNames": {
+    "tr": "Petrojet-Suez",
+    "en": "Petrojet-Suez",
+    "de": "Petrojet-Suez",
+    "es": "Petrojet-Suez",
+    "fr": "Petrojet-Suez",
+    "it": "Petrojet-Suez",
+    "pt": "Petrojet-Suez",
+    "ar": "السويس بتروجيت"
+   },
+   "awayNames": {
+    "tr": "Pyramids FC",
+    "en": "Pyramids FC",
+    "de": "Pyramids FC",
+    "es": "Pyramids FC",
+    "fr": "Pyramids FC",
+    "it": "Pyramids FC",
+    "pt": "Pyramids FC",
+    "ar": "بيراميدز"
+   },
+   "kickoffUtc": "2026-12-10T15:00:00Z",
+   "broadcasts": {
+    "EG": [
+     "On Sport Max"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
    ]
   },
   {
@@ -716,6 +964,12 @@
     ],
     "LY": [
      "beIN Sports"
+    ],
+    "KW": [
+     "TOD TV"
+    ],
+    "BH": [
+     "TOD TV"
     ]
    },
    "sources": [
@@ -1310,6 +1564,12 @@
     ],
     "LY": [
      "beIN Sports"
+    ],
+    "KW": [
+     "TOD TV"
+    ],
+    "BH": [
+     "TOD TV"
     ]
    },
    "sources": [
@@ -1859,6 +2119,12 @@
     ],
     "LY": [
      "beIN Sports"
+    ],
+    "KW": [
+     "beIN Sports MENA 9"
+    ],
+    "BH": [
+     "beIN Sports MENA 9"
     ]
    },
    "sources": [
@@ -3027,6 +3293,42 @@
     ],
     "IT": [
      "Sky Sport"
+    ],
+    "SA": [
+     "beIN Sports MENA 8"
+    ],
+    "QA": [
+     "beIN Sports MENA 8"
+    ],
+    "AE": [
+     "beIN Sports MENA 8"
+    ],
+    "EG": [
+     "beIN Sports MENA 8"
+    ],
+    "DZ": [
+     "beIN Sports MENA 8"
+    ],
+    "TN": [
+     "beIN Sports MENA 8"
+    ],
+    "IQ": [
+     "beIN Sports MENA 8"
+    ],
+    "JO": [
+     "beIN Sports MENA 8"
+    ],
+    "OM": [
+     "beIN Sports MENA 8"
+    ],
+    "LY": [
+     "beIN Sports MENA 8"
+    ],
+    "KW": [
+     "beIN Sports MENA 8"
+    ],
+    "BH": [
+     "beIN Sports MENA 8"
     ]
    },
    "sources": [
@@ -3169,6 +3471,54 @@
     ],
     "IT": [
      "Sky Sport"
+    ],
+    "SA": [
+     "beIN Sports MENA 1",
+     "TOD TV"
+    ],
+    "QA": [
+     "beIN Sports MENA 1",
+     "TOD TV"
+    ],
+    "AE": [
+     "beIN Sports MENA 1",
+     "TOD TV"
+    ],
+    "EG": [
+     "beIN Sports MENA 1",
+     "TOD TV"
+    ],
+    "DZ": [
+     "beIN Sports MENA 1",
+     "TOD TV"
+    ],
+    "TN": [
+     "beIN Sports MENA 1",
+     "TOD TV"
+    ],
+    "IQ": [
+     "beIN Sports MENA 1",
+     "TOD TV"
+    ],
+    "JO": [
+     "beIN Sports MENA 1",
+     "TOD TV"
+    ],
+    "OM": [
+     "beIN Sports MENA 1",
+     "TOD TV"
+    ],
+    "LY": [
+     "beIN Sports MENA 1",
+     "TOD TV"
+    ],
+    "KW": [
+     "beIN Sports MENA 1",
+     "TOD TV"
+    ],
+    "BH": [
+     "beIN Sports MENA 1",
+     "TOD TV"
     ]
    },
    "sources": [
@@ -3305,6 +3655,54 @@
     "DE": [
      "RTL+",
      "RTL"
+    ],
+    "SA": [
+     "beIN Sports MENA 5",
+     "TOD TV"
+    ],
+    "QA": [
+     "beIN Sports MENA 5",
+     "TOD TV"
+    ],
+    "AE": [
+     "beIN Sports MENA 5",
+     "TOD TV"
+    ],
+    "EG": [
+     "beIN Sports MENA 5",
+     "TOD TV"
+    ],
+    "DZ": [
+     "beIN Sports MENA 5",
+     "TOD TV"
+    ],
+    "TN": [
+     "beIN Sports MENA 5",
+     "TOD TV"
+    ],
+    "IQ": [
+     "beIN Sports MENA 5",
+     "TOD TV"
+    ],
+    "JO": [
+     "beIN Sports MENA 5",
+     "TOD TV"
+    ],
+    "OM": [
+     "beIN Sports MENA 5",
+     "TOD TV"
+    ],
+    "LY": [
+     "beIN Sports MENA 5",
+     "TOD TV"
+    ],
+    "KW": [
+     "beIN Sports MENA 5",
+     "TOD TV"
+    ],
+    "BH": [
+     "beIN Sports MENA 5",
+     "TOD TV"
     ]
    },
    "sources": [
@@ -3477,7 +3875,7 @@
    "broadcasts": {
     "TR": [
      "S Sport Plus",
-     "S Sport 2",
+     "S Sport",
      "Idman TV"
     ]
    },
@@ -3525,13 +3923,107 @@
    "kickoffUtc": "2026-12-10T18:00:00Z",
    "broadcasts": {
     "TR": [
-     "S Sport Plus",
-     "S Sport 2",
-     "Idman TV"
+     "S Sport Plus"
     ]
    },
    "sources": [
     "euroleague.net"
+   ]
+  },
+  {
+   "id": "football-20261210-abo-qir-semad-smouha-sc",
+   "sport": "football",
+   "competitionId": "egypt_pl",
+   "tier": "regional",
+   "competition": {
+    "tr": "Mısır Premier Ligi",
+    "en": "Egyptian Premier League",
+    "de": "Ägyptische Premier League",
+    "es": "Liga Premier de Egipto",
+    "fr": "Championnat d'Égypte",
+    "it": "Premier League egiziana",
+    "pt": "Liga Premier do Egito",
+    "ar": "الدوري المصري الممتاز"
+   },
+   "home": "Abo Qir Semad",
+   "away": "Smouha SC",
+   "homeNames": {
+    "tr": "Abo Qir Semad",
+    "en": "Abo Qir Semad",
+    "de": "Abo Qir Semad",
+    "es": "Abo Qir Semad",
+    "fr": "Abo Qir Semad",
+    "it": "Abo Qir Semad",
+    "pt": "Abo Qir Semad",
+    "ar": "أبو قير للأسمدة"
+   },
+   "awayNames": {
+    "tr": "Smouha SC",
+    "en": "Smouha SC",
+    "de": "Smouha SC",
+    "es": "Smouha SC",
+    "fr": "Smouha SC",
+    "it": "Smouha SC",
+    "pt": "Smouha SC",
+    "ar": "سموحة"
+   },
+   "kickoffUtc": "2026-12-10T18:00:00Z",
+   "broadcasts": {
+    "EG": [
+     "On Sport Max"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
+   ]
+  },
+  {
+   "id": "football-20261210-ghazl-al-mahalla-al-ahly-sc",
+   "sport": "football",
+   "competitionId": "egypt_pl",
+   "tier": "regional",
+   "competition": {
+    "tr": "Mısır Premier Ligi",
+    "en": "Egyptian Premier League",
+    "de": "Ägyptische Premier League",
+    "es": "Liga Premier de Egipto",
+    "fr": "Championnat d'Égypte",
+    "it": "Premier League egiziana",
+    "pt": "Liga Premier do Egito",
+    "ar": "الدوري المصري الممتاز"
+   },
+   "home": "Ghazl Al Mahalla",
+   "away": "Al Ahly SC",
+   "homeNames": {
+    "tr": "Ghazl Al Mahalla",
+    "en": "Ghazl Al Mahalla",
+    "de": "Ghazl Al Mahalla",
+    "es": "Ghazl Al Mahalla",
+    "fr": "Ghazl Al Mahalla",
+    "it": "Ghazl Al Mahalla",
+    "pt": "Ghazl Al Mahalla",
+    "ar": "غزل المحلة"
+   },
+   "awayNames": {
+    "tr": "Al Ahly SC",
+    "en": "Al Ahly SC",
+    "de": "Al Ahly SC",
+    "es": "Al Ahly SC",
+    "fr": "Al Ahly SC",
+    "it": "Al Ahly SC",
+    "pt": "Al Ahly SC",
+    "ar": "الأهلي"
+   },
+   "kickoffUtc": "2026-12-10T18:00:00Z",
+   "broadcasts": {
+    "EG": [
+     "On Sport"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
    ]
   },
   {
@@ -3574,13 +4066,59 @@
    "kickoffUtc": "2026-12-10T18:45:00Z",
    "broadcasts": {
     "TR": [
-     "S Sport Plus",
-     "S Sport 2",
-     "Idman TV"
+     "S Sport Plus"
     ]
    },
    "sources": [
     "euroleague.net"
+   ]
+  },
+  {
+   "id": "football-20261210-mc-alger-es-setif",
+   "sport": "football",
+   "competitionId": "alg_l1",
+   "tier": "regional",
+   "competition": {
+    "tr": "Cezayir Ligue 1",
+    "en": "Algerian Ligue 1",
+    "de": "Algerische Ligue 1",
+    "es": "Liga de Argelia",
+    "fr": "Ligue 1 Mobilis",
+    "it": "Ligue 1 algerina",
+    "pt": "Liga Argelina",
+    "ar": "الرابطة الجزائرية المحترفة الأولى"
+   },
+   "home": "MC Alger",
+   "away": "ES Setif",
+   "homeNames": {
+    "tr": "MC Alger",
+    "en": "MC Alger",
+    "de": "MC Alger",
+    "es": "MC Alger",
+    "fr": "MC Alger",
+    "it": "MC Alger",
+    "pt": "MC Alger",
+    "ar": "مولودية الجزائر"
+   },
+   "awayNames": {
+    "tr": "ES Setif",
+    "en": "ES Setif",
+    "de": "ES Setif",
+    "es": "ES Setif",
+    "fr": "ES Setif",
+    "it": "ES Setif",
+    "pt": "ES Setif",
+    "ar": "وفاق سطيف"
+   },
+   "kickoffUtc": "2026-12-10T19:00:00Z",
+   "broadcasts": {
+    "DZ": [
+     "ENTV"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
    ]
   },
   {
@@ -3623,9 +4161,7 @@
    "kickoffUtc": "2026-12-10T19:30:00Z",
    "broadcasts": {
     "TR": [
-     "S Sport Plus",
-     "S Sport 2",
-     "Idman TV"
+     "S Sport Plus"
     ]
    },
    "sources": [
@@ -3672,9 +4208,7 @@
    "kickoffUtc": "2026-12-10T19:30:00Z",
    "broadcasts": {
     "TR": [
-     "S Sport Plus",
-     "S Sport 2",
-     "Idman TV"
+     "S Sport Plus"
     ]
    },
    "sources": [
@@ -4661,6 +5195,14 @@
     ],
     "LY": [
      "beIN Sports"
+    ],
+    "KW": [
+     "beIN Sports MENA 5",
+     "TOD TV"
+    ],
+    "BH": [
+     "beIN Sports MENA 5",
+     "TOD TV"
     ]
    },
    "sources": [
@@ -4838,6 +5380,14 @@
     ],
     "LY": [
      "beIN Sports"
+    ],
+    "KW": [
+     "beIN Sports MENA 6",
+     "TOD TV"
+    ],
+    "BH": [
+     "beIN Sports MENA 6",
+     "TOD TV"
     ]
    },
    "sources": [
@@ -5008,6 +5558,12 @@
     ],
     "LY": [
      "beIN Sports"
+    ],
+    "KW": [
+     "beIN Sports MENA 8"
+    ],
+    "BH": [
+     "beIN Sports MENA 8"
     ]
    },
    "sources": [
