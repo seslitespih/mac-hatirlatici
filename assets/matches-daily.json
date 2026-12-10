@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-10T09:45:19.000Z",
+ "generated_at": "2026-12-10T19:04:51.000Z",
  "date": "2026-12-10",
  "model": "user-provided",
  "stats": {
-  "total": 65,
-  "withChannel": 65,
+  "total": 66,
+  "withChannel": 66,
   "bySport": {
-   "football": 50,
+   "football": 51,
    "basketball": 15
   },
   "warnings": 0,
@@ -354,6 +354,74 @@
    "sources": [
     "fotmob",
     "kooora"
+   ]
+  },
+  {
+   "id": "football-20261210-abha-al-riyadh",
+   "sport": "football",
+   "competitionId": "saudi_pl",
+   "tier": "global",
+   "competition": {
+    "tr": "Suudi Pro Lig",
+    "en": "Saudi Pro League",
+    "de": "Saudi Pro League",
+    "es": "Liga Profesional Saudí",
+    "fr": "Saudi Pro League",
+    "it": "Saudi Pro League",
+    "pt": "Liga Saudita",
+    "ar": "دوري روشن السعودي"
+   },
+   "home": "Abha",
+   "away": "Al Riyadh",
+   "homeNames": {
+    "tr": "Abha",
+    "en": "Abha",
+    "de": "Abha",
+    "es": "Abha",
+    "fr": "Abha",
+    "it": "Abha",
+    "pt": "Abha",
+    "ar": "أبها"
+   },
+   "awayNames": {
+    "tr": "Al-Riyadh",
+    "en": "Al-Riyadh",
+    "de": "Al-Riyadh",
+    "es": "Al-Riyadh",
+    "fr": "Al-Riyadh",
+    "it": "Al-Riyadh",
+    "pt": "Al-Riyadh",
+    "ar": "الرياض"
+   },
+   "kickoffUtc": "2026-12-10T12:30:00Z",
+   "broadcasts": {
+    "TR": [
+     "HT Spor",
+     "S Sport Plus"
+    ],
+    "SA": [
+     "Thmanyah",
+     "STC TV"
+    ],
+    "DE": [
+     "DAZN"
+    ],
+    "AT": [
+     "DAZN"
+    ],
+    "CH": [
+     "DAZN"
+    ],
+    "FR": [
+     "DAZN"
+    ],
+    "US": [
+     "Fox Sports"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
    ]
   },
   {
@@ -1378,6 +1446,9 @@
     "IT": [
      "Sky Sport",
      "TV8"
+    ],
+    "BR": [
+     "CazeTV"
     ]
    },
    "sources": [
@@ -2666,6 +2737,9 @@
     ],
     "IT": [
      "Sky Sport"
+    ],
+    "BR": [
+     "CazeTV"
     ]
    },
    "sources": [
@@ -4593,6 +4667,9 @@
     "BH": [
      "beIN Sports MENA 2",
      "TOD TV"
+    ],
+    "BR": [
+     "CNN Esportes YouTube"
     ]
    },
    "sources": [
@@ -5564,6 +5641,9 @@
     ],
     "BH": [
      "beIN Sports MENA 8"
+    ],
+    "BR": [
+     "CazeTV"
     ]
    },
    "sources": [
@@ -6436,6 +6516,9 @@
     ],
     "IT": [
      "Sky Sport"
+    ],
+    "BR": [
+     "CazeTV"
     ]
    },
    "sources": [
