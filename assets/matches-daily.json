@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-11T07:26:23.000Z",
+ "generated_at": "2026-12-11T10:56:09.000Z",
  "date": "2026-12-11",
  "model": "user-provided",
  "stats": {
-  "total": 48,
-  "withChannel": 48,
+  "total": 53,
+  "withChannel": 53,
   "bySport": {
-   "basketball": 20,
-   "football": 28
+   "basketball": 21,
+   "football": 32
   },
   "warnings": 0,
   "searches": 0
@@ -3348,6 +3348,58 @@
    ]
   },
   {
+   "id": "football-20261211-shamakhi-fk-sumqayit",
+   "sport": "football",
+   "competitionId": "aze_pl",
+   "tier": "regional",
+   "competition": {
+    "tr": "Azerbaycan Premyer Liqası",
+    "en": "Azerbaijan Premier League",
+    "de": "Aserbaidschanische Premier League",
+    "es": "Liga Premier de Azerbaiyán",
+    "fr": "Premier League azerbaïdjanaise",
+    "it": "Premier League azera",
+    "pt": "Primeira Liga do Azerbaijão",
+    "ar": "الدوري الأذربيجاني الممتاز"
+   },
+   "home": "Shamakhi FK",
+   "away": "Sumqayit",
+   "homeNames": {
+    "tr": "Shamakhi FK",
+    "en": "Shamakhi FK",
+    "de": "Shamakhi FK",
+    "es": "Shamakhi FK",
+    "fr": "Shamakhi FK",
+    "it": "Shamakhi FK",
+    "pt": "Shamakhi FK",
+    "ar": "انتر باكو"
+   },
+   "awayNames": {
+    "tr": "Sumqayıt",
+    "en": "Sumqayit",
+    "de": "Sumqayit",
+    "es": "Sumqayit",
+    "fr": "Sumqayit",
+    "it": "Sumqayit",
+    "pt": "Sumqayit",
+    "ar": "سومقايت"
+   },
+   "kickoffUtc": "2026-12-11T10:00:00Z",
+   "broadcasts": {
+    "TR": [
+     "Idman TV"
+    ],
+    "AZ": [
+     "CBC Sport",
+     "Idman TV"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
+   ]
+  },
+  {
    "id": "football-20261211-al-qadsiah-al-fateh-fc",
    "sport": "football",
    "competitionId": "saudi_pl",
@@ -3481,6 +3533,58 @@
    },
    "sources": [
     "fotmob"
+   ]
+  },
+  {
+   "id": "football-20261211-fk-qabala-fc-kapaz",
+   "sport": "football",
+   "competitionId": "aze_pl",
+   "tier": "regional",
+   "competition": {
+    "tr": "Azerbaycan Premyer Liqası",
+    "en": "Azerbaijan Premier League",
+    "de": "Aserbaidschanische Premier League",
+    "es": "Liga Premier de Azerbaiyán",
+    "fr": "Premier League azerbaïdjanaise",
+    "it": "Premier League azera",
+    "pt": "Primeira Liga do Azerbaijão",
+    "ar": "الدوري الأذربيجاني الممتاز"
+   },
+   "home": "FK Qabala",
+   "away": "FC Kapaz",
+   "homeNames": {
+    "tr": "FK Qabala",
+    "en": "FK Qabala",
+    "de": "FK Qabala",
+    "es": "FK Qabala",
+    "fr": "FK Qabala",
+    "it": "FK Qabala",
+    "pt": "FK Qabala",
+    "ar": "إف ك كابالا"
+   },
+   "awayNames": {
+    "tr": "FC Kapaz",
+    "en": "FC Kapaz",
+    "de": "FC Kapaz",
+    "es": "FC Kapaz",
+    "fr": "FC Kapaz",
+    "it": "FC Kapaz",
+    "pt": "FC Kapaz",
+    "ar": "جانيا"
+   },
+   "kickoffUtc": "2026-12-11T12:30:00Z",
+   "broadcasts": {
+    "TR": [
+     "Idman TV"
+    ],
+    "AZ": [
+     "CBC Sport",
+     "Idman TV"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
    ]
   },
   {
@@ -3881,6 +3985,58 @@
     "FR": [
      "beIN Sports",
      "beIN Sports Connect"
+    ],
+    "SA": [
+     "beIN Sports MENA 1",
+     "TOD TV"
+    ],
+    "QA": [
+     "beIN Sports MENA 1",
+     "TOD TV"
+    ],
+    "AE": [
+     "beIN Sports MENA 1",
+     "TOD TV"
+    ],
+    "EG": [
+     "beIN Sports MENA 1",
+     "TOD TV"
+    ],
+    "MA": [
+     "beIN Sports MENA 1",
+     "TOD TV"
+    ],
+    "DZ": [
+     "beIN Sports MENA 1",
+     "TOD TV"
+    ],
+    "TN": [
+     "beIN Sports MENA 1",
+     "TOD TV"
+    ],
+    "IQ": [
+     "beIN Sports MENA 1",
+     "TOD TV"
+    ],
+    "JO": [
+     "beIN Sports MENA 1",
+     "TOD TV"
+    ],
+    "OM": [
+     "beIN Sports MENA 1",
+     "TOD TV"
+    ],
+    "LY": [
+     "beIN Sports MENA 1",
+     "TOD TV"
+    ],
+    "KW": [
+     "beIN Sports MENA 1",
+     "TOD TV"
+    ],
+    "BH": [
+     "beIN Sports MENA 1",
+     "TOD TV"
     ]
    },
    "sources": [
@@ -3929,10 +4085,97 @@
     "TR": [
      "TRT Spor",
      "beIN Sports 2"
+    ],
+    "SA": [
+     "TOD TV"
+    ],
+    "QA": [
+     "TOD TV"
+    ],
+    "AE": [
+     "TOD TV"
+    ],
+    "EG": [
+     "TOD TV"
+    ],
+    "MA": [
+     "TOD TV"
+    ],
+    "DZ": [
+     "TOD TV"
+    ],
+    "TN": [
+     "TOD TV"
+    ],
+    "IQ": [
+     "TOD TV"
+    ],
+    "JO": [
+     "TOD TV"
+    ],
+    "OM": [
+     "TOD TV"
+    ],
+    "LY": [
+     "TOD TV"
+    ],
+    "KW": [
+     "TOD TV"
+    ],
+    "BH": [
+     "TOD TV"
     ]
    },
    "sources": [
     "fotmob"
+   ]
+  },
+  {
+   "id": "football-20261211-usm-alger-mc-oran",
+   "sport": "football",
+   "competitionId": "alg_l1",
+   "tier": "regional",
+   "competition": {
+    "tr": "Cezayir Ligue 1",
+    "en": "Algerian Ligue 1",
+    "de": "Algerische Ligue 1",
+    "es": "Liga de Argelia",
+    "fr": "Ligue 1 Mobilis",
+    "it": "Ligue 1 algerina",
+    "pt": "Liga Argelina",
+    "ar": "الرابطة الجزائرية المحترفة الأولى"
+   },
+   "home": "USM Alger",
+   "away": "MC Oran",
+   "homeNames": {
+    "tr": "USM Alger",
+    "en": "USM Alger",
+    "de": "USM Alger",
+    "es": "USM Alger",
+    "fr": "USM Alger",
+    "it": "USM Alger",
+    "pt": "USM Alger",
+    "ar": "اتحاد العاصمة"
+   },
+   "awayNames": {
+    "tr": "MC Oran",
+    "en": "MC Oran",
+    "de": "MC Oran",
+    "es": "MC Oran",
+    "fr": "MC Oran",
+    "it": "MC Oran",
+    "pt": "MC Oran",
+    "ar": "مولودية وهران"
+   },
+   "kickoffUtc": "2026-12-11T17:00:00Z",
+   "broadcasts": {
+    "DZ": [
+     "ENTV"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
    ]
   },
   {
@@ -4382,6 +4625,56 @@
    ]
   },
   {
+   "id": "football-20261211-universitatea-cluj-cfr-cluj",
+   "sport": "football",
+   "competitionId": "ro_liga1",
+   "tier": "regional",
+   "competition": {
+    "tr": "Romanya SuperLiga",
+    "en": "Romanian SuperLiga",
+    "de": "Rumänische SuperLiga",
+    "es": "SuperLiga de Rumanía",
+    "fr": "SuperLiga roumaine",
+    "it": "SuperLiga rumena",
+    "pt": "SuperLiga Romena",
+    "ar": "الدوري الروماني",
+    "ro": "SuperLiga"
+   },
+   "home": "Universitatea Cluj",
+   "away": "CFR Cluj",
+   "homeNames": {
+    "tr": "Universitatea Cluj",
+    "en": "Universitatea Cluj",
+    "de": "Universitatea Cluj",
+    "es": "Universitatea Cluj",
+    "fr": "Universitatea Cluj",
+    "it": "Universitatea Cluj",
+    "pt": "Universitatea Cluj",
+    "ar": "يونيفيرسيتاتي كلوج"
+   },
+   "awayNames": {
+    "tr": "CFR Cluj",
+    "en": "CFR Cluj",
+    "de": "CFR Cluj",
+    "es": "CFR Cluj",
+    "fr": "CFR Cluj",
+    "it": "CFR Cluj",
+    "pt": "CFR Cluj",
+    "ar": "سي إف آر كلوج"
+   },
+   "kickoffUtc": "2026-12-11T18:00:00Z",
+   "broadcasts": {
+    "RO": [
+     "Digi Sport",
+     "Prima Sport"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
+   ]
+  },
+  {
    "id": "football-20261211-austria-lustenau-hartberg",
    "sport": "football",
    "competitionId": "aut_bundesliga",
@@ -4558,6 +4851,45 @@
    "broadcasts": {
     "FR": [
      "beIN Sports MAX 4 (FR)"
+    ],
+    "SA": [
+     "beIN Sports MAX 4"
+    ],
+    "QA": [
+     "beIN Sports MAX 4"
+    ],
+    "AE": [
+     "beIN Sports MAX 4"
+    ],
+    "EG": [
+     "beIN Sports MAX 4"
+    ],
+    "MA": [
+     "beIN Sports MAX 4"
+    ],
+    "DZ": [
+     "beIN Sports MAX 4"
+    ],
+    "TN": [
+     "beIN Sports MAX 4"
+    ],
+    "IQ": [
+     "beIN Sports MAX 4"
+    ],
+    "JO": [
+     "beIN Sports MAX 4"
+    ],
+    "OM": [
+     "beIN Sports MAX 4"
+    ],
+    "LY": [
+     "beIN Sports MAX 4"
+    ],
+    "KW": [
+     "beIN Sports MAX 4"
+    ],
+    "BH": [
+     "beIN Sports MAX 4"
     ]
    },
    "sources": [
@@ -4972,6 +5304,54 @@
     ],
     "MA": [
      "beIN Sports 3"
+    ],
+    "SA": [
+     "beIN Sports MENA 3",
+     "TOD TV"
+    ],
+    "QA": [
+     "beIN Sports MENA 3",
+     "TOD TV"
+    ],
+    "AE": [
+     "beIN Sports MENA 3",
+     "TOD TV"
+    ],
+    "EG": [
+     "beIN Sports MENA 3",
+     "TOD TV"
+    ],
+    "DZ": [
+     "beIN Sports MENA 3",
+     "TOD TV"
+    ],
+    "TN": [
+     "beIN Sports MENA 3",
+     "TOD TV"
+    ],
+    "IQ": [
+     "beIN Sports MENA 3",
+     "TOD TV"
+    ],
+    "JO": [
+     "beIN Sports MENA 3",
+     "TOD TV"
+    ],
+    "OM": [
+     "beIN Sports MENA 3",
+     "TOD TV"
+    ],
+    "LY": [
+     "beIN Sports MENA 3",
+     "TOD TV"
+    ],
+    "KW": [
+     "beIN Sports MENA 3",
+     "TOD TV"
+    ],
+    "BH": [
+     "beIN Sports MENA 3",
+     "TOD TV"
     ]
    },
    "sources": [
@@ -5126,6 +5506,42 @@
     "PY": [
      "ESPN 5",
      "Disney+ Premium"
+    ],
+    "SA": [
+     "MBC Shahid"
+    ],
+    "QA": [
+     "MBC Shahid"
+    ],
+    "AE": [
+     "MBC Shahid"
+    ],
+    "EG": [
+     "MBC Shahid"
+    ],
+    "DZ": [
+     "MBC Shahid"
+    ],
+    "TN": [
+     "MBC Shahid"
+    ],
+    "IQ": [
+     "MBC Shahid"
+    ],
+    "JO": [
+     "MBC Shahid"
+    ],
+    "OM": [
+     "MBC Shahid"
+    ],
+    "LY": [
+     "MBC Shahid"
+    ],
+    "KW": [
+     "MBC Shahid"
+    ],
+    "BH": [
+     "MBC Shahid"
     ]
    },
    "sources": [
@@ -5781,6 +6197,54 @@
     "PY": [
      "ESPN 7",
      "Disney+ Premium"
+    ],
+    "SA": [
+     "beIN Sports MENA 4",
+     "TOD TV"
+    ],
+    "QA": [
+     "beIN Sports MENA 4",
+     "TOD TV"
+    ],
+    "AE": [
+     "beIN Sports MENA 4",
+     "TOD TV"
+    ],
+    "EG": [
+     "beIN Sports MENA 4",
+     "TOD TV"
+    ],
+    "DZ": [
+     "beIN Sports MENA 4",
+     "TOD TV"
+    ],
+    "TN": [
+     "beIN Sports MENA 4",
+     "TOD TV"
+    ],
+    "IQ": [
+     "beIN Sports MENA 4",
+     "TOD TV"
+    ],
+    "JO": [
+     "beIN Sports MENA 4",
+     "TOD TV"
+    ],
+    "OM": [
+     "beIN Sports MENA 4",
+     "TOD TV"
+    ],
+    "LY": [
+     "beIN Sports MENA 4",
+     "TOD TV"
+    ],
+    "KW": [
+     "beIN Sports MENA 4",
+     "TOD TV"
+    ],
+    "BH": [
+     "beIN Sports MENA 4",
+     "TOD TV"
     ]
    },
    "sources": [
@@ -6042,6 +6506,54 @@
    },
    "sources": [
     "fotmob"
+   ]
+  },
+  {
+   "id": "basketball-20261211-la-laguna-tenerife-manresa",
+   "sport": "basketball",
+   "competitionId": "acb",
+   "tier": "regional",
+   "competition": {
+    "tr": "İspanya Basketbol Ligi",
+    "en": "Spanish ACB League",
+    "de": "Spanische ACB-Liga",
+    "es": "Liga Endesa",
+    "fr": "Championnat d'Espagne de basket",
+    "it": "Lega spagnola di basket",
+    "pt": "Liga espanhola de basquetebol",
+    "ar": "الدوري الإسباني لكرة السلة"
+   },
+   "home": "La Laguna Tenerife",
+   "away": "Manresa",
+   "homeNames": {
+    "tr": "La Laguna Tenerife",
+    "en": "La Laguna Tenerife",
+    "de": "La Laguna Tenerife",
+    "es": "La Laguna Tenerife",
+    "fr": "La Laguna Tenerife",
+    "it": "La Laguna Tenerife",
+    "pt": "La Laguna Tenerife",
+    "ar": "لا لاغونا تينيريفي"
+   },
+   "awayNames": {
+    "tr": "Manresa",
+    "en": "Manresa",
+    "de": "Manresa",
+    "es": "Manresa",
+    "fr": "Manresa",
+    "it": "Manresa",
+    "pt": "Manresa",
+    "ar": "مانريسا"
+   },
+   "kickoffUtc": "2026-12-11T20:00:00Z",
+   "broadcasts": {
+    "TR": [
+     "Spor Smart",
+     "Smart Spor HD"
+    ]
+   },
+   "sources": [
+    "sporekrani.com"
    ]
   },
   {
