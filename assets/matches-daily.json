@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-13T05:48:41.000Z",
+ "generated_at": "2026-12-13T09:08:53.000Z",
  "date": "2026-12-13",
  "model": "user-provided",
  "stats": {
-  "total": 117,
-  "withChannel": 117,
+  "total": 128,
+  "withChannel": 128,
   "bySport": {
    "basketball": 20,
-   "football": 93,
+   "football": 104,
    "volleyball": 4
   },
   "warnings": 0,
@@ -2173,6 +2173,45 @@
     "TR": [
      "tabii Spor 6",
      "beIN Sports Max 2"
+    ],
+    "SA": [
+     "TOD TV"
+    ],
+    "QA": [
+     "TOD TV"
+    ],
+    "AE": [
+     "TOD TV"
+    ],
+    "EG": [
+     "TOD TV"
+    ],
+    "MA": [
+     "TOD TV"
+    ],
+    "DZ": [
+     "TOD TV"
+    ],
+    "TN": [
+     "TOD TV"
+    ],
+    "IQ": [
+     "TOD TV"
+    ],
+    "JO": [
+     "TOD TV"
+    ],
+    "OM": [
+     "TOD TV"
+    ],
+    "LY": [
+     "TOD TV"
+    ],
+    "KW": [
+     "TOD TV"
+    ],
+    "BH": [
+     "TOD TV"
     ]
    },
    "sources": [
@@ -2860,6 +2899,107 @@
    ]
   },
   {
+   "id": "football-20261213-qarabag-fk-zira",
+   "sport": "football",
+   "competitionId": "aze_pl",
+   "tier": "regional",
+   "competition": {
+    "tr": "Azerbaycan Premyer Liqası",
+    "en": "Azerbaijan Premier League",
+    "de": "Aserbaidschanische Premier League",
+    "es": "Liga Premier de Azerbaiyán",
+    "fr": "Premier League azerbaïdjanaise",
+    "it": "Premier League azera",
+    "pt": "Primeira Liga do Azerbaijão",
+    "ar": "الدوري الأذربيجاني الممتاز"
+   },
+   "home": "Qarabag FK",
+   "away": "Zira",
+   "homeNames": {
+    "tr": "Qarabag FK",
+    "en": "Qarabag FK",
+    "de": "Qarabag FK",
+    "es": "Qarabag FK",
+    "fr": "Qarabag FK",
+    "it": "Qarabag FK",
+    "pt": "Qarabag FK",
+    "ar": "كاراباج"
+   },
+   "awayNames": {
+    "tr": "Zira",
+    "en": "Zira",
+    "de": "Zira",
+    "es": "Zira",
+    "fr": "Zira",
+    "it": "Zira",
+    "pt": "Zira",
+    "ar": "زيره"
+   },
+   "kickoffUtc": "2026-12-13T12:00:00Z",
+   "broadcasts": {
+    "TR": [
+     "Idman TV"
+    ],
+    "AZ": [
+     "CBC Sport",
+     "Idman TV"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
+   ]
+  },
+  {
+   "id": "football-20261213-zalaegerszeg-kispest-honved",
+   "sport": "football",
+   "competitionId": "hu_nb1",
+   "tier": "regional",
+   "competition": {
+    "tr": "Macaristan NB I",
+    "en": "Hungarian NB I",
+    "de": "Ungarische NB I",
+    "es": "NB I de Hungría",
+    "fr": "NB I hongroise",
+    "it": "NB I ungherese",
+    "pt": "NB I da Hungria",
+    "ar": "الدوري المجري",
+    "hu": "NB I"
+   },
+   "home": "Zalaegerszeg",
+   "away": "Kispest Honved",
+   "homeNames": {
+    "tr": "Zalaegerszeg",
+    "en": "Zalaegerszeg",
+    "de": "Zalaegerszeg",
+    "es": "Zalaegerszeg",
+    "fr": "Zalaegerszeg",
+    "it": "Zalaegerszeg",
+    "pt": "Zalaegerszeg",
+    "ar": "زالايجيرسزيج"
+   },
+   "awayNames": {
+    "tr": "Kispest Honved",
+    "en": "Kispest Honved",
+    "de": "Kispest Honved",
+    "es": "Kispest Honved",
+    "fr": "Kispest Honved",
+    "it": "Kispest Honved",
+    "pt": "Kispest Honved",
+    "ar": "بودابست هونفيد"
+   },
+   "kickoffUtc": "2026-12-13T12:15:00Z",
+   "broadcasts": {
+    "HU": [
+     "M4 Sport"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
+   ]
+  },
+  {
    "id": "football-20261213-anderlecht-sporting-charleroi",
    "sport": "football",
    "competitionId": "belgian_pl",
@@ -3011,6 +3151,45 @@
     ],
     "PY": [
      "Disney+ Premium"
+    ],
+    "SA": [
+     "MBC Shahid"
+    ],
+    "QA": [
+     "MBC Shahid"
+    ],
+    "AE": [
+     "MBC Shahid"
+    ],
+    "EG": [
+     "MBC Shahid"
+    ],
+    "MA": [
+     "MBC Shahid"
+    ],
+    "DZ": [
+     "MBC Shahid"
+    ],
+    "TN": [
+     "MBC Shahid"
+    ],
+    "IQ": [
+     "MBC Shahid"
+    ],
+    "JO": [
+     "MBC Shahid"
+    ],
+    "OM": [
+     "MBC Shahid"
+    ],
+    "LY": [
+     "MBC Shahid"
+    ],
+    "KW": [
+     "MBC Shahid"
+    ],
+    "BH": [
+     "MBC Shahid"
     ]
    },
    "sources": [
@@ -3131,6 +3310,58 @@
     ],
     "PY": [
      "Disney+ Premium"
+    ],
+    "SA": [
+     "MBC Shahid",
+     "beIN Sports MAX 4"
+    ],
+    "QA": [
+     "MBC Shahid",
+     "beIN Sports MAX 4"
+    ],
+    "AE": [
+     "MBC Shahid",
+     "beIN Sports MAX 4"
+    ],
+    "EG": [
+     "MBC Shahid",
+     "beIN Sports MAX 4"
+    ],
+    "MA": [
+     "MBC Shahid",
+     "beIN Sports MAX 4"
+    ],
+    "DZ": [
+     "MBC Shahid",
+     "beIN Sports MAX 4"
+    ],
+    "TN": [
+     "MBC Shahid",
+     "beIN Sports MAX 4"
+    ],
+    "IQ": [
+     "MBC Shahid",
+     "beIN Sports MAX 4"
+    ],
+    "JO": [
+     "MBC Shahid",
+     "beIN Sports MAX 4"
+    ],
+    "OM": [
+     "MBC Shahid",
+     "beIN Sports MAX 4"
+    ],
+    "LY": [
+     "MBC Shahid",
+     "beIN Sports MAX 4"
+    ],
+    "KW": [
+     "MBC Shahid",
+     "beIN Sports MAX 4"
+    ],
+    "BH": [
+     "MBC Shahid",
+     "beIN Sports MAX 4"
     ]
    },
    "sources": [
@@ -3827,6 +4058,45 @@
     "TR": [
      "TRT Spor",
      "beIN Sports Max 2"
+    ],
+    "SA": [
+     "TOD TV"
+    ],
+    "QA": [
+     "TOD TV"
+    ],
+    "AE": [
+     "TOD TV"
+    ],
+    "EG": [
+     "TOD TV"
+    ],
+    "MA": [
+     "TOD TV"
+    ],
+    "DZ": [
+     "TOD TV"
+    ],
+    "TN": [
+     "TOD TV"
+    ],
+    "IQ": [
+     "TOD TV"
+    ],
+    "JO": [
+     "TOD TV"
+    ],
+    "OM": [
+     "TOD TV"
+    ],
+    "LY": [
+     "TOD TV"
+    ],
+    "KW": [
+     "TOD TV"
+    ],
+    "BH": [
+     "TOD TV"
     ]
    },
    "sources": [
@@ -5910,6 +6180,54 @@
     ],
     "PY": [
      "Disney+ Premium"
+    ],
+    "SA": [
+     "MBC Shahid",
+     "beIN Sports MAX 7"
+    ],
+    "QA": [
+     "MBC Shahid",
+     "beIN Sports MAX 7"
+    ],
+    "AE": [
+     "MBC Shahid",
+     "beIN Sports MAX 7"
+    ],
+    "EG": [
+     "MBC Shahid",
+     "beIN Sports MAX 7"
+    ],
+    "DZ": [
+     "MBC Shahid",
+     "beIN Sports MAX 7"
+    ],
+    "TN": [
+     "MBC Shahid",
+     "beIN Sports MAX 7"
+    ],
+    "IQ": [
+     "MBC Shahid",
+     "beIN Sports MAX 7"
+    ],
+    "JO": [
+     "MBC Shahid",
+     "beIN Sports MAX 7"
+    ],
+    "OM": [
+     "MBC Shahid",
+     "beIN Sports MAX 7"
+    ],
+    "LY": [
+     "MBC Shahid",
+     "beIN Sports MAX 7"
+    ],
+    "KW": [
+     "MBC Shahid",
+     "beIN Sports MAX 7"
+    ],
+    "BH": [
+     "MBC Shahid",
+     "beIN Sports MAX 7"
     ]
    },
    "sources": [
@@ -5961,6 +6279,107 @@
    },
    "sources": [
     "sporekrani.com"
+   ]
+  },
+  {
+   "id": "football-20261213-sabah-shafa",
+   "sport": "football",
+   "competitionId": "aze_pl",
+   "tier": "regional",
+   "competition": {
+    "tr": "Azerbaycan Premyer Liqası",
+    "en": "Azerbaijan Premier League",
+    "de": "Aserbaidschanische Premier League",
+    "es": "Liga Premier de Azerbaiyán",
+    "fr": "Premier League azerbaïdjanaise",
+    "it": "Premier League azera",
+    "pt": "Primeira Liga do Azerbaijão",
+    "ar": "الدوري الأذربيجاني الممتاز"
+   },
+   "home": "Sabah",
+   "away": "Shafa",
+   "homeNames": {
+    "tr": "Sabah",
+    "en": "Sabah FK",
+    "de": "Sabah FK",
+    "es": "Sabah FK",
+    "fr": "Sabah FK",
+    "it": "Sabah FK",
+    "pt": "Sabah FK",
+    "ar": "صباح"
+   },
+   "awayNames": {
+    "tr": "Shafa",
+    "en": "Shafa",
+    "de": "Shafa",
+    "es": "Shafa",
+    "fr": "Shafa",
+    "it": "Shafa",
+    "pt": "Shafa",
+    "ar": "شافا"
+   },
+   "kickoffUtc": "2026-12-13T14:30:00Z",
+   "broadcasts": {
+    "TR": [
+     "Idman TV"
+    ],
+    "AZ": [
+     "CBC Sport",
+     "Idman TV"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
+   ]
+  },
+  {
+   "id": "football-20261213-mtk-budapest-debrecen",
+   "sport": "football",
+   "competitionId": "hu_nb1",
+   "tier": "regional",
+   "competition": {
+    "tr": "Macaristan NB I",
+    "en": "Hungarian NB I",
+    "de": "Ungarische NB I",
+    "es": "NB I de Hungría",
+    "fr": "NB I hongroise",
+    "it": "NB I ungherese",
+    "pt": "NB I da Hungria",
+    "ar": "الدوري المجري",
+    "hu": "NB I"
+   },
+   "home": "MTK Budapest",
+   "away": "Debrecen",
+   "homeNames": {
+    "tr": "MTK Budapest",
+    "en": "MTK Budapest",
+    "de": "MTK Budapest",
+    "es": "MTK Budapest",
+    "fr": "MTK Budapest",
+    "it": "MTK Budapest",
+    "pt": "MTK Budapest",
+    "ar": "إم تي ك هنجاريا"
+   },
+   "awayNames": {
+    "tr": "Debrecen",
+    "en": "Debrecen",
+    "de": "Debrecen",
+    "es": "Debrecen",
+    "fr": "Debrecen",
+    "it": "Debrecen",
+    "pt": "Debrecen",
+    "ar": "ديبريتشين"
+   },
+   "kickoffUtc": "2026-12-13T14:45:00Z",
+   "broadcasts": {
+    "HU": [
+     "M4 Sport"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
    ]
   },
   {
@@ -6158,6 +6577,56 @@
    },
    "sources": [
     "sporekrani.com"
+   ]
+  },
+  {
+   "id": "football-20261213-atromitos-olympiacos",
+   "sport": "football",
+   "competitionId": "greek_sl",
+   "tier": "regional",
+   "competition": {
+    "tr": "Yunanistan Süper Ligi",
+    "en": "Greek Super League",
+    "de": "Griechische Super League",
+    "es": "Superliga de Grecia",
+    "fr": "Super League grecque",
+    "it": "Super League greca",
+    "pt": "Superliga Grega",
+    "ar": "الدوري اليوناني",
+    "el": "Super League Ελλάδας"
+   },
+   "home": "Atromitos",
+   "away": "Olympiacos",
+   "homeNames": {
+    "tr": "Atromitos",
+    "en": "Atromitos",
+    "de": "Atromitos",
+    "es": "Atromitos",
+    "fr": "Atromitos",
+    "it": "Atromitos",
+    "pt": "Atromitos",
+    "ar": "أتروميتوس"
+   },
+   "awayNames": {
+    "tr": "Olympiacos",
+    "en": "Olympiacos",
+    "de": "Olympiacos",
+    "es": "Olympiacos",
+    "fr": "Olympiacos",
+    "it": "Olympiacos",
+    "pt": "Olympiacos",
+    "ar": "أولمبياكوس"
+   },
+   "kickoffUtc": "2026-12-13T15:00:00Z",
+   "broadcasts": {
+    "GR": [
+     "Cosmote Sport",
+     "Nova Sports"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
    ]
   },
   {
@@ -6714,6 +7183,56 @@
    ]
   },
   {
+   "id": "football-20261213-fc-voluntari-dinamo-bucuresti",
+   "sport": "football",
+   "competitionId": "ro_liga1",
+   "tier": "regional",
+   "competition": {
+    "tr": "Romanya SuperLiga",
+    "en": "Romanian SuperLiga",
+    "de": "Rumänische SuperLiga",
+    "es": "SuperLiga de Rumanía",
+    "fr": "SuperLiga roumaine",
+    "it": "SuperLiga rumena",
+    "pt": "SuperLiga Romena",
+    "ar": "الدوري الروماني",
+    "ro": "SuperLiga"
+   },
+   "home": "FC Voluntari",
+   "away": "Dinamo Bucuresti",
+   "homeNames": {
+    "tr": "FC Voluntari",
+    "en": "FC Voluntari",
+    "de": "FC Voluntari",
+    "es": "FC Voluntari",
+    "fr": "FC Voluntari",
+    "it": "FC Voluntari",
+    "pt": "FC Voluntari",
+    "ar": "فولونتاري"
+   },
+   "awayNames": {
+    "tr": "Dinamo Bucuresti",
+    "en": "Dinamo Bucuresti",
+    "de": "Dinamo Bucuresti",
+    "es": "Dinamo Bucuresti",
+    "fr": "Dinamo Bucuresti",
+    "it": "Dinamo Bucuresti",
+    "pt": "Dinamo Bucuresti",
+    "ar": "دينامو بوخارست"
+   },
+   "kickoffUtc": "2026-12-13T15:45:00Z",
+   "broadcasts": {
+    "RO": [
+     "Digi Sport",
+     "Prima Sport"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
+   ]
+  },
+  {
    "id": "football-20261213-bodo-glimt-sarpsborg-08",
    "sport": "football",
    "competitionId": "eliteserien",
@@ -7257,6 +7776,58 @@
     ],
     "DE": [
      "Digiturk Euro"
+    ],
+    "SA": [
+     "beIN Sports MENA 6",
+     "beIN Sports MAX 4"
+    ],
+    "QA": [
+     "beIN Sports MENA 6",
+     "beIN Sports MAX 4"
+    ],
+    "AE": [
+     "beIN Sports MENA 6",
+     "beIN Sports MAX 4"
+    ],
+    "EG": [
+     "beIN Sports MENA 6",
+     "beIN Sports MAX 4"
+    ],
+    "MA": [
+     "beIN Sports MENA 6",
+     "beIN Sports MAX 4"
+    ],
+    "DZ": [
+     "beIN Sports MENA 6",
+     "beIN Sports MAX 4"
+    ],
+    "TN": [
+     "beIN Sports MENA 6",
+     "beIN Sports MAX 4"
+    ],
+    "IQ": [
+     "beIN Sports MENA 6",
+     "beIN Sports MAX 4"
+    ],
+    "JO": [
+     "beIN Sports MENA 6",
+     "beIN Sports MAX 4"
+    ],
+    "OM": [
+     "beIN Sports MENA 6",
+     "beIN Sports MAX 4"
+    ],
+    "LY": [
+     "beIN Sports MENA 6",
+     "beIN Sports MAX 4"
+    ],
+    "KW": [
+     "beIN Sports MENA 6",
+     "beIN Sports MAX 4"
+    ],
+    "BH": [
+     "beIN Sports MENA 6",
+     "beIN Sports MAX 4"
     ]
    },
    "sources": [
@@ -7357,6 +7928,104 @@
    },
    "sources": [
     "fotmob"
+   ]
+  },
+  {
+   "id": "football-20261213-lillestroem-tromsoe",
+   "sport": "football",
+   "competitionId": "eliteserien",
+   "tier": "regional",
+   "competition": {
+    "tr": "Norveç Eliteserien",
+    "en": "Eliteserien",
+    "de": "Eliteserien",
+    "es": "Eliteserien",
+    "fr": "Eliteserien",
+    "it": "Eliteserien",
+    "pt": "Eliteserien",
+    "ar": "الدوري النرويجي",
+    "nb": "Eliteserien"
+   },
+   "home": "Lillestroem",
+   "away": "Tromsoe",
+   "homeNames": {
+    "tr": "Lillestroem",
+    "en": "Lillestroem",
+    "de": "Lillestroem",
+    "es": "Lillestroem",
+    "fr": "Lillestroem",
+    "it": "Lillestroem",
+    "pt": "Lillestroem",
+    "ar": "ليلستروم"
+   },
+   "awayNames": {
+    "tr": "Tromsoe",
+    "en": "Tromsoe",
+    "de": "Tromsoe",
+    "es": "Tromsoe",
+    "fr": "Tromsoe",
+    "it": "Tromsoe",
+    "pt": "Tromsoe",
+    "ar": "ترومسو"
+   },
+   "kickoffUtc": "2026-12-13T16:00:00Z",
+   "broadcasts": {
+    "NO": [
+     "TV 2 Play"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
+   ]
+  },
+  {
+   "id": "football-20261213-sandefjord-vaalerenga",
+   "sport": "football",
+   "competitionId": "eliteserien",
+   "tier": "regional",
+   "competition": {
+    "tr": "Norveç Eliteserien",
+    "en": "Eliteserien",
+    "de": "Eliteserien",
+    "es": "Eliteserien",
+    "fr": "Eliteserien",
+    "it": "Eliteserien",
+    "pt": "Eliteserien",
+    "ar": "الدوري النرويجي",
+    "nb": "Eliteserien"
+   },
+   "home": "Sandefjord",
+   "away": "Vaalerenga",
+   "homeNames": {
+    "tr": "Sandefjord",
+    "en": "Sandefjord",
+    "de": "Sandefjord",
+    "es": "Sandefjord",
+    "fr": "Sandefjord",
+    "it": "Sandefjord",
+    "pt": "Sandefjord",
+    "ar": "سانديفيورد"
+   },
+   "awayNames": {
+    "tr": "Vaalerenga",
+    "en": "Vaalerenga",
+    "de": "Vaalerenga",
+    "es": "Vaalerenga",
+    "fr": "Vaalerenga",
+    "it": "Vaalerenga",
+    "pt": "Vaalerenga",
+    "ar": "فاليرينجا"
+   },
+   "kickoffUtc": "2026-12-13T16:00:00Z",
+   "broadcasts": {
+    "NO": [
+     "TV 2 Play"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
    ]
   },
   {
@@ -8083,6 +8752,54 @@
     "PY": [
      "ESPN",
      "Disney+ Premium"
+    ],
+    "SA": [
+     "MBC Shahid",
+     "beIN Sports MAX 5"
+    ],
+    "QA": [
+     "MBC Shahid",
+     "beIN Sports MAX 5"
+    ],
+    "AE": [
+     "MBC Shahid",
+     "beIN Sports MAX 5"
+    ],
+    "EG": [
+     "MBC Shahid",
+     "beIN Sports MAX 5"
+    ],
+    "DZ": [
+     "MBC Shahid",
+     "beIN Sports MAX 5"
+    ],
+    "TN": [
+     "MBC Shahid",
+     "beIN Sports MAX 5"
+    ],
+    "IQ": [
+     "MBC Shahid",
+     "beIN Sports MAX 5"
+    ],
+    "JO": [
+     "MBC Shahid",
+     "beIN Sports MAX 5"
+    ],
+    "OM": [
+     "MBC Shahid",
+     "beIN Sports MAX 5"
+    ],
+    "LY": [
+     "MBC Shahid",
+     "beIN Sports MAX 5"
+    ],
+    "KW": [
+     "MBC Shahid",
+     "beIN Sports MAX 5"
+    ],
+    "BH": [
+     "MBC Shahid",
+     "beIN Sports MAX 5"
     ]
    },
    "sources": [
@@ -8384,6 +9101,56 @@
    },
    "sources": [
     "fotmob"
+   ]
+  },
+  {
+   "id": "football-20261213-aek-athens-nfc-volos",
+   "sport": "football",
+   "competitionId": "greek_sl",
+   "tier": "regional",
+   "competition": {
+    "tr": "Yunanistan Süper Ligi",
+    "en": "Greek Super League",
+    "de": "Griechische Super League",
+    "es": "Superliga de Grecia",
+    "fr": "Super League grecque",
+    "it": "Super League greca",
+    "pt": "Superliga Grega",
+    "ar": "الدوري اليوناني",
+    "el": "Super League Ελλάδας"
+   },
+   "home": "AEK Athens",
+   "away": "NFC Volos",
+   "homeNames": {
+    "tr": "AEK Athens",
+    "en": "AEK Athens",
+    "de": "AEK Athens",
+    "es": "AEK Athens",
+    "fr": "AEK Athens",
+    "it": "AEK Athens",
+    "pt": "AEK Athens",
+    "ar": "أيك أثينا"
+   },
+   "awayNames": {
+    "tr": "NFC Volos",
+    "en": "NFC Volos",
+    "de": "NFC Volos",
+    "es": "NFC Volos",
+    "fr": "NFC Volos",
+    "it": "NFC Volos",
+    "pt": "NFC Volos",
+    "ar": "فولوس"
+   },
+   "kickoffUtc": "2026-12-13T17:00:00Z",
+   "broadcasts": {
+    "GR": [
+     "Cosmote Sport",
+     "Nova Sports"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
    ]
   },
   {
@@ -8784,6 +9551,56 @@
    },
    "sources": [
     "fotmob"
+   ]
+  },
+  {
+   "id": "football-20261213-paok-thessaloniki-fc-panathinaikos",
+   "sport": "football",
+   "competitionId": "greek_sl",
+   "tier": "regional",
+   "competition": {
+    "tr": "Yunanistan Süper Ligi",
+    "en": "Greek Super League",
+    "de": "Griechische Super League",
+    "es": "Superliga de Grecia",
+    "fr": "Super League grecque",
+    "it": "Super League greca",
+    "pt": "Superliga Grega",
+    "ar": "الدوري اليوناني",
+    "el": "Super League Ελλάδας"
+   },
+   "home": "PAOK Thessaloniki FC",
+   "away": "Panathinaikos",
+   "homeNames": {
+    "tr": "PAOK Thessaloniki FC",
+    "en": "PAOK Thessaloniki FC",
+    "de": "PAOK Thessaloniki FC",
+    "es": "PAOK Thessaloniki FC",
+    "fr": "PAOK Thessaloniki FC",
+    "it": "PAOK Thessaloniki FC",
+    "pt": "PAOK Thessaloniki FC",
+    "ar": "باوك سالونيكا"
+   },
+   "awayNames": {
+    "tr": "Panathinaikos",
+    "en": "Panathinaikos",
+    "de": "Panathinaikos",
+    "es": "Panathinaikos",
+    "fr": "Panathinaikos",
+    "it": "Panathinaikos",
+    "pt": "Panathinaikos",
+    "ar": "باناثينايكوس"
+   },
+   "kickoffUtc": "2026-12-13T17:30:00Z",
+   "broadcasts": {
+    "GR": [
+     "Cosmote Sport",
+     "Nova Sports"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
    ]
   },
   {
@@ -9272,6 +10089,56 @@
    "sources": [
     "fotmob",
     "kooora"
+   ]
+  },
+  {
+   "id": "football-20261213-rapid-bucuresti-uta-arad",
+   "sport": "football",
+   "competitionId": "ro_liga1",
+   "tier": "regional",
+   "competition": {
+    "tr": "Romanya SuperLiga",
+    "en": "Romanian SuperLiga",
+    "de": "Rumänische SuperLiga",
+    "es": "SuperLiga de Rumanía",
+    "fr": "SuperLiga roumaine",
+    "it": "SuperLiga rumena",
+    "pt": "SuperLiga Romena",
+    "ar": "الدوري الروماني",
+    "ro": "SuperLiga"
+   },
+   "home": "Rapid Bucuresti",
+   "away": "UTA Arad",
+   "homeNames": {
+    "tr": "Rapid Bucuresti",
+    "en": "Rapid Bucuresti",
+    "de": "Rapid Bucuresti",
+    "es": "Rapid Bucuresti",
+    "fr": "Rapid Bucuresti",
+    "it": "Rapid Bucuresti",
+    "pt": "Rapid Bucuresti",
+    "ar": "رابيد بوخارست"
+   },
+   "awayNames": {
+    "tr": "UTA Arad",
+    "en": "UTA Arad",
+    "de": "UTA Arad",
+    "es": "UTA Arad",
+    "fr": "UTA Arad",
+    "it": "UTA Arad",
+    "pt": "UTA Arad",
+    "ar": "أوت آراد"
+   },
+   "kickoffUtc": "2026-12-13T18:30:00Z",
+   "broadcasts": {
+    "RO": [
+     "Digi Sport",
+     "Prima Sport"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
    ]
   },
   {
@@ -12445,6 +13312,9 @@
     ],
     "US": [
      "Telemundo"
+    ],
+    "BR": [
+     "SportyNet"
     ]
    },
    "sources": [
