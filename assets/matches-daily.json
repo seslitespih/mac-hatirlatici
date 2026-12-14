@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-14T01:33:43.000Z",
+ "generated_at": "2026-12-14T05:25:02.000Z",
  "date": "2026-12-14",
  "model": "user-provided",
  "stats": {
-  "total": 30,
-  "withChannel": 30,
+  "total": 40,
+  "withChannel": 40,
   "bySport": {
    "basketball": 12,
-   "football": 18
+   "football": 28
   },
   "warnings": 0,
   "searches": 0
@@ -639,6 +639,254 @@
    ]
   },
   {
+   "id": "football-20261214-turan-tovuz-araz-pfk",
+   "sport": "football",
+   "competitionId": "aze_pl",
+   "tier": "regional",
+   "competition": {
+    "tr": "Azerbaycan Premyer Liqası",
+    "en": "Azerbaijan Premier League",
+    "de": "Aserbaidschanische Premier League",
+    "es": "Liga Premier de Azerbaiyán",
+    "fr": "Premier League azerbaïdjanaise",
+    "it": "Premier League azera",
+    "pt": "Primeira Liga do Azerbaijão",
+    "ar": "الدوري الأذربيجاني الممتاز"
+   },
+   "home": "Turan Tovuz",
+   "away": "Araz PFK",
+   "homeNames": {
+    "tr": "Turan Tovuz",
+    "en": "Turan Tovuz",
+    "de": "Turan Tovuz",
+    "es": "Turan Tovuz",
+    "fr": "Turan Tovuz",
+    "it": "Turan Tovuz",
+    "pt": "Turan Tovuz",
+    "ar": "توران توفوز"
+   },
+   "awayNames": {
+    "tr": "Araz PFK",
+    "en": "Araz PFK",
+    "de": "Araz PFK",
+    "es": "Araz PFK",
+    "fr": "Araz PFK",
+    "it": "Araz PFK",
+    "pt": "Araz PFK",
+    "ar": "اراز"
+   },
+   "kickoffUtc": "2026-12-14T13:00:00Z",
+   "broadcasts": {
+    "TR": [
+     "Idman TV"
+    ],
+    "AZ": [
+     "CBC Sport",
+     "Idman TV"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
+   ]
+  },
+  {
+   "id": "football-20261214-es-ben-aknoun-mc-alger",
+   "sport": "football",
+   "competitionId": "alg_l1",
+   "tier": "regional",
+   "competition": {
+    "tr": "Cezayir Ligue 1",
+    "en": "Algerian Ligue 1",
+    "de": "Algerische Ligue 1",
+    "es": "Liga de Argelia",
+    "fr": "Ligue 1 Mobilis",
+    "it": "Ligue 1 algerina",
+    "pt": "Liga Argelina",
+    "ar": "الرابطة الجزائرية المحترفة الأولى"
+   },
+   "home": "ES Ben Aknoun",
+   "away": "MC Alger",
+   "homeNames": {
+    "tr": "ES Ben Aknoun",
+    "en": "ES Ben Aknoun",
+    "de": "ES Ben Aknoun",
+    "es": "ES Ben Aknoun",
+    "fr": "ES Ben Aknoun",
+    "it": "ES Ben Aknoun",
+    "pt": "ES Ben Aknoun",
+    "ar": "نجم بن عكنون"
+   },
+   "awayNames": {
+    "tr": "MC Alger",
+    "en": "MC Alger",
+    "de": "MC Alger",
+    "es": "MC Alger",
+    "fr": "MC Alger",
+    "it": "MC Alger",
+    "pt": "MC Alger",
+    "ar": "مولودية الجزائر"
+   },
+   "kickoffUtc": "2026-12-14T14:00:00Z",
+   "broadcasts": {
+    "DZ": [
+     "ENTV"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
+   ]
+  },
+  {
+   "id": "football-20261214-smouha-sc-zamalek-sc",
+   "sport": "football",
+   "competitionId": "egypt_pl",
+   "tier": "regional",
+   "competition": {
+    "tr": "Mısır Premier Ligi",
+    "en": "Egyptian Premier League",
+    "de": "Ägyptische Premier League",
+    "es": "Liga Premier de Egipto",
+    "fr": "Championnat d'Égypte",
+    "it": "Premier League egiziana",
+    "pt": "Liga Premier do Egito",
+    "ar": "الدوري المصري الممتاز"
+   },
+   "home": "Smouha SC",
+   "away": "Zamalek SC",
+   "homeNames": {
+    "tr": "Smouha SC",
+    "en": "Smouha SC",
+    "de": "Smouha SC",
+    "es": "Smouha SC",
+    "fr": "Smouha SC",
+    "it": "Smouha SC",
+    "pt": "Smouha SC",
+    "ar": "سموحة"
+   },
+   "awayNames": {
+    "tr": "Zamalek SC",
+    "en": "Zamalek SC",
+    "de": "Zamalek SC",
+    "es": "Zamalek SC",
+    "fr": "Zamalek SC",
+    "it": "Zamalek SC",
+    "pt": "Zamalek SC",
+    "ar": "الزمالك"
+   },
+   "kickoffUtc": "2026-12-14T15:00:00Z",
+   "broadcasts": {
+    "EG": [
+     "On Sport Plus"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
+   ]
+  },
+  {
+   "id": "football-20261214-zed-fc-suez-petrojet",
+   "sport": "football",
+   "competitionId": "egypt_pl",
+   "tier": "regional",
+   "competition": {
+    "tr": "Mısır Premier Ligi",
+    "en": "Egyptian Premier League",
+    "de": "Ägyptische Premier League",
+    "es": "Liga Premier de Egipto",
+    "fr": "Championnat d'Égypte",
+    "it": "Premier League egiziana",
+    "pt": "Liga Premier do Egito",
+    "ar": "الدوري المصري الممتاز"
+   },
+   "home": "ZED FC",
+   "away": "Suez Petrojet",
+   "homeNames": {
+    "tr": "ZED FC",
+    "en": "ZED FC",
+    "de": "ZED FC",
+    "es": "ZED FC",
+    "fr": "ZED FC",
+    "it": "ZED FC",
+    "pt": "ZED FC",
+    "ar": "زد"
+   },
+   "awayNames": {
+    "tr": "Suez Petrojet",
+    "en": "Suez Petrojet",
+    "de": "Suez Petrojet",
+    "es": "Suez Petrojet",
+    "fr": "Suez Petrojet",
+    "it": "Suez Petrojet",
+    "pt": "Suez Petrojet",
+    "ar": "السويس بتروجيت"
+   },
+   "kickoffUtc": "2026-12-14T15:00:00Z",
+   "broadcasts": {
+    "EG": [
+     "On Sport Max"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
+   ]
+  },
+  {
+   "id": "football-20261214-fk-neftchi-imisli-fk",
+   "sport": "football",
+   "competitionId": "aze_pl",
+   "tier": "regional",
+   "competition": {
+    "tr": "Azerbaycan Premyer Liqası",
+    "en": "Azerbaijan Premier League",
+    "de": "Aserbaidschanische Premier League",
+    "es": "Liga Premier de Azerbaiyán",
+    "fr": "Premier League azerbaïdjanaise",
+    "it": "Premier League azera",
+    "pt": "Primeira Liga do Azerbaijão",
+    "ar": "الدوري الأذربيجاني الممتاز"
+   },
+   "home": "FK Neftchi",
+   "away": "Imisli FK",
+   "homeNames": {
+    "tr": "FK Neftchi",
+    "en": "FK Neftchi",
+    "de": "FK Neftchi",
+    "es": "FK Neftchi",
+    "fr": "FK Neftchi",
+    "it": "FK Neftchi",
+    "pt": "FK Neftchi",
+    "ar": "إف ك نيفتكي"
+   },
+   "awayNames": {
+    "tr": "Imisli FK",
+    "en": "Imisli FK",
+    "de": "Imisli FK",
+    "es": "Imisli FK",
+    "fr": "Imisli FK",
+    "it": "Imisli FK",
+    "pt": "Imisli FK",
+    "ar": "Imisli FK"
+   },
+   "kickoffUtc": "2026-12-14T15:15:00Z",
+   "broadcasts": {
+    "TR": [
+     "Idman TV"
+    ],
+    "AZ": [
+     "CBC Sport",
+     "Idman TV"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
+   ]
+  },
+  {
    "id": "football-20261214-karpaty-kryvbas",
    "sport": "football",
    "competitionId": "ukr_pl",
@@ -847,6 +1095,45 @@
     ],
     "DE": [
      "Digiturk Euro"
+    ],
+    "SA": [
+     "beIN Sports MENA 2"
+    ],
+    "QA": [
+     "beIN Sports MENA 2"
+    ],
+    "AE": [
+     "beIN Sports MENA 2"
+    ],
+    "EG": [
+     "beIN Sports MENA 2"
+    ],
+    "MA": [
+     "beIN Sports MENA 2"
+    ],
+    "DZ": [
+     "beIN Sports MENA 2"
+    ],
+    "TN": [
+     "beIN Sports MENA 2"
+    ],
+    "IQ": [
+     "beIN Sports MENA 2"
+    ],
+    "JO": [
+     "beIN Sports MENA 2"
+    ],
+    "OM": [
+     "beIN Sports MENA 2"
+    ],
+    "LY": [
+     "beIN Sports MENA 2"
+    ],
+    "KW": [
+     "beIN Sports MENA 2"
+    ],
+    "BH": [
+     "beIN Sports MENA 2"
     ]
    },
    "sources": [
@@ -895,10 +1182,99 @@
     "TR": [
      "TRT Spor",
      "beIN Sports 2"
+    ],
+    "SA": [
+     "TOD TV"
+    ],
+    "QA": [
+     "TOD TV"
+    ],
+    "AE": [
+     "TOD TV"
+    ],
+    "EG": [
+     "TOD TV"
+    ],
+    "MA": [
+     "TOD TV"
+    ],
+    "DZ": [
+     "TOD TV"
+    ],
+    "TN": [
+     "TOD TV"
+    ],
+    "IQ": [
+     "TOD TV"
+    ],
+    "JO": [
+     "TOD TV"
+    ],
+    "OM": [
+     "TOD TV"
+    ],
+    "LY": [
+     "TOD TV"
+    ],
+    "KW": [
+     "TOD TV"
+    ],
+    "BH": [
+     "TOD TV"
     ]
    },
    "sources": [
     "fotmob"
+   ]
+  },
+  {
+   "id": "football-20261214-kifisia-fc-ofi-crete",
+   "sport": "football",
+   "competitionId": "greek_sl",
+   "tier": "regional",
+   "competition": {
+    "tr": "Yunanistan Süper Ligi",
+    "en": "Greek Super League",
+    "de": "Griechische Super League",
+    "es": "Superliga de Grecia",
+    "fr": "Super League grecque",
+    "it": "Super League greca",
+    "pt": "Superliga Grega",
+    "ar": "الدوري اليوناني",
+    "el": "Super League Ελλάδας"
+   },
+   "home": "Kifisia FC",
+   "away": "OFI Crete",
+   "homeNames": {
+    "tr": "Kifisia FC",
+    "en": "Kifisia FC",
+    "de": "Kifisia FC",
+    "es": "Kifisia FC",
+    "fr": "Kifisia FC",
+    "it": "Kifisia FC",
+    "pt": "Kifisia FC",
+    "ar": "كيفيسيا"
+   },
+   "awayNames": {
+    "tr": "OFI Crete",
+    "en": "OFI Crete",
+    "de": "OFI Crete",
+    "es": "OFI Crete",
+    "fr": "OFI Crete",
+    "it": "OFI Crete",
+    "pt": "OFI Crete",
+    "ar": "أو إف آي كريتي"
+   },
+   "kickoffUtc": "2026-12-14T17:00:00Z",
+   "broadcasts": {
+    "GR": [
+     "Cosmote Sport",
+     "Nova Sports"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
    ]
   },
   {
@@ -1109,6 +1485,56 @@
    ]
   },
   {
+   "id": "football-20261214-otelul-galati-petrolul-ploiesti",
+   "sport": "football",
+   "competitionId": "ro_liga1",
+   "tier": "regional",
+   "competition": {
+    "tr": "Romanya SuperLiga",
+    "en": "Romanian SuperLiga",
+    "de": "Rumänische SuperLiga",
+    "es": "SuperLiga de Rumanía",
+    "fr": "SuperLiga roumaine",
+    "it": "SuperLiga rumena",
+    "pt": "SuperLiga Romena",
+    "ar": "الدوري الروماني",
+    "ro": "SuperLiga"
+   },
+   "home": "Otelul Galati",
+   "away": "Petrolul Ploiesti",
+   "homeNames": {
+    "tr": "Otelul Galati",
+    "en": "Otelul Galati",
+    "de": "Otelul Galati",
+    "es": "Otelul Galati",
+    "fr": "Otelul Galati",
+    "it": "Otelul Galati",
+    "pt": "Otelul Galati",
+    "ar": "أوتيلول جالاتي"
+   },
+   "awayNames": {
+    "tr": "Petrolul Ploiesti",
+    "en": "Petrolul Ploiesti",
+    "de": "Petrolul Ploiesti",
+    "es": "Petrolul Ploiesti",
+    "fr": "Petrolul Ploiesti",
+    "it": "Petrolul Ploiesti",
+    "pt": "Petrolul Ploiesti",
+    "ar": "بترولول"
+   },
+   "kickoffUtc": "2026-12-14T17:30:00Z",
+   "broadcasts": {
+    "RO": [
+     "Digi Sport",
+     "Prima Sport"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
+   ]
+  },
+  {
    "id": "football-20261214-piast-gliwice-zaglebie-lubin",
    "sport": "football",
    "competitionId": "ekstraklasa",
@@ -1249,6 +1675,151 @@
    },
    "sources": [
     "fotmob"
+   ]
+  },
+  {
+   "id": "football-20261214-al-ahly-sc-asyut-petroleum",
+   "sport": "football",
+   "competitionId": "egypt_pl",
+   "tier": "regional",
+   "competition": {
+    "tr": "Mısır Premier Ligi",
+    "en": "Egyptian Premier League",
+    "de": "Ägyptische Premier League",
+    "es": "Liga Premier de Egipto",
+    "fr": "Championnat d'Égypte",
+    "it": "Premier League egiziana",
+    "pt": "Liga Premier do Egito",
+    "ar": "الدوري المصري الممتاز"
+   },
+   "home": "Al Ahly SC",
+   "away": "Asyut Petroleum",
+   "homeNames": {
+    "tr": "Al Ahly SC",
+    "en": "Al Ahly SC",
+    "de": "Al Ahly SC",
+    "es": "Al Ahly SC",
+    "fr": "Al Ahly SC",
+    "it": "Al Ahly SC",
+    "pt": "Al Ahly SC",
+    "ar": "الأهلي"
+   },
+   "awayNames": {
+    "tr": "Asyut Petroleum",
+    "en": "Asyut Petroleum",
+    "de": "Asyut Petroleum",
+    "es": "Asyut Petroleum",
+    "fr": "Asyut Petroleum",
+    "it": "Asyut Petroleum",
+    "pt": "Asyut Petroleum",
+    "ar": "بترول أسيوط"
+   },
+   "kickoffUtc": "2026-12-14T18:00:00Z",
+   "broadcasts": {
+    "EG": [
+     "On Sport"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
+   ]
+  },
+  {
+   "id": "football-20261214-pyramids-fc-national-bank",
+   "sport": "football",
+   "competitionId": "egypt_pl",
+   "tier": "regional",
+   "competition": {
+    "tr": "Mısır Premier Ligi",
+    "en": "Egyptian Premier League",
+    "de": "Ägyptische Premier League",
+    "es": "Liga Premier de Egipto",
+    "fr": "Championnat d'Égypte",
+    "it": "Premier League egiziana",
+    "pt": "Liga Premier do Egito",
+    "ar": "الدوري المصري الممتاز"
+   },
+   "home": "Pyramids FC",
+   "away": "National Bank",
+   "homeNames": {
+    "tr": "Pyramids FC",
+    "en": "Pyramids FC",
+    "de": "Pyramids FC",
+    "es": "Pyramids FC",
+    "fr": "Pyramids FC",
+    "it": "Pyramids FC",
+    "pt": "Pyramids FC",
+    "ar": "بيراميدز"
+   },
+   "awayNames": {
+    "tr": "National Bank",
+    "en": "National Bank",
+    "de": "National Bank",
+    "es": "National Bank",
+    "fr": "National Bank",
+    "it": "National Bank",
+    "pt": "National Bank",
+    "ar": "البنك الأهلي"
+   },
+   "kickoffUtc": "2026-12-14T18:00:00Z",
+   "broadcasts": {
+    "EG": [
+     "On Sport Max"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
+   ]
+  },
+  {
+   "id": "football-20261214-ferencvaros-puskas-fc-academy",
+   "sport": "football",
+   "competitionId": "hu_nb1",
+   "tier": "regional",
+   "competition": {
+    "tr": "Macaristan NB I",
+    "en": "Hungarian NB I",
+    "de": "Ungarische NB I",
+    "es": "NB I de Hungría",
+    "fr": "NB I hongroise",
+    "it": "NB I ungherese",
+    "pt": "NB I da Hungria",
+    "ar": "الدوري المجري",
+    "hu": "NB I"
+   },
+   "home": "Ferencvaros",
+   "away": "Puskas FC Academy",
+   "homeNames": {
+    "tr": "Ferencváros",
+    "en": "Ferencváros",
+    "de": "Ferencváros",
+    "es": "Ferencváros",
+    "fr": "Ferencváros",
+    "it": "Ferencváros",
+    "pt": "Ferencváros",
+    "ar": "فيرينتسفاروشي"
+   },
+   "awayNames": {
+    "tr": "Puskas FC Academy",
+    "en": "Puskas FC Academy",
+    "de": "Puskas FC Academy",
+    "es": "Puskas FC Academy",
+    "fr": "Puskas FC Academy",
+    "it": "Puskas FC Academy",
+    "pt": "Puskas FC Academy",
+    "ar": "بوشكاش"
+   },
+   "kickoffUtc": "2026-12-14T18:30:00Z",
+   "broadcasts": {
+    "HU": [
+     "M4 Sport"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
    ]
   },
   {
@@ -1666,6 +2237,9 @@
      "beIN Sports XTRA (US)",
      "beIN Sports CONNECT (US)",
      "Fawesome (US)"
+    ],
+    "MA": [
+     "beIN Sports 4"
     ]
    },
    "sources": [
@@ -1896,6 +2470,14 @@
     "GT": [
      "FOX Sports",
      "TNT Sports"
+    ],
+    "KW": [
+     "beIN Sports MENA 1",
+     "TOD TV"
+    ],
+    "BH": [
+     "beIN Sports MENA 1",
+     "TOD TV"
     ]
    },
    "sources": [
@@ -2114,6 +2696,14 @@
     ],
     "ML": [
      "Canal+"
+    ],
+    "KW": [
+     "beIN Sports MENA 2",
+     "TOD TV"
+    ],
+    "BH": [
+     "beIN Sports MENA 2",
+     "TOD TV"
     ]
    },
    "sources": [
