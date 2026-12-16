@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-16T07:16:18.000Z",
+ "generated_at": "2026-12-16T09:31:06.000Z",
  "date": "2026-12-16",
  "model": "user-provided",
  "stats": {
-  "total": 50,
-  "withChannel": 50,
+  "total": 55,
+  "withChannel": 55,
   "bySport": {
    "basketball": 34,
-   "football": 16
+   "football": 21
   },
   "warnings": 0,
   "searches": 0
@@ -514,6 +514,109 @@
    ]
   },
   {
+   "id": "football-20261216-al-fateh-fc-al-kholood",
+   "sport": "football",
+   "competitionId": "saudi_pl",
+   "tier": "global",
+   "competition": {
+    "tr": "Suudi Pro Lig",
+    "en": "Saudi Pro League",
+    "de": "Saudi Pro League",
+    "es": "Liga Profesional Saudí",
+    "fr": "Saudi Pro League",
+    "it": "Saudi Pro League",
+    "pt": "Liga Saudita",
+    "ar": "دوري روشن السعودي"
+   },
+   "home": "Al Fateh FC",
+   "away": "Al Kholood",
+   "homeNames": {
+    "tr": "Al Fateh FC",
+    "en": "Al Fateh FC",
+    "de": "Al Fateh FC",
+    "es": "Al Fateh FC",
+    "fr": "Al Fateh FC",
+    "it": "Al Fateh FC",
+    "pt": "Al Fateh FC",
+    "ar": "الفتح"
+   },
+   "awayNames": {
+    "tr": "Al Kholood",
+    "en": "Al Kholood",
+    "de": "Al Kholood",
+    "es": "Al Kholood",
+    "fr": "Al Kholood",
+    "it": "Al Kholood",
+    "pt": "Al Kholood",
+    "ar": "الخلود"
+   },
+   "kickoffUtc": "2026-12-16T14:30:00Z",
+   "broadcasts": {
+    "SA": [
+     "Thmanyah"
+    ],
+    "QA": [
+     "Thmanyah"
+    ],
+    "AE": [
+     "Thmanyah"
+    ],
+    "EG": [
+     "Thmanyah"
+    ],
+    "MA": [
+     "Thmanyah"
+    ],
+    "DZ": [
+     "Thmanyah"
+    ],
+    "TN": [
+     "Thmanyah"
+    ],
+    "IQ": [
+     "Thmanyah"
+    ],
+    "JO": [
+     "Thmanyah"
+    ],
+    "OM": [
+     "Thmanyah"
+    ],
+    "LY": [
+     "Thmanyah"
+    ],
+    "KW": [
+     "Thmanyah"
+    ],
+    "BH": [
+     "Thmanyah"
+    ],
+    "TR": [
+     "HT Spor",
+     "S Sport Plus"
+    ],
+    "DE": [
+     "DAZN"
+    ],
+    "AT": [
+     "DAZN"
+    ],
+    "CH": [
+     "DAZN"
+    ],
+    "FR": [
+     "DAZN"
+    ],
+    "US": [
+     "Fox Sports"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
+   ]
+  },
+  {
    "id": "football-20261216-al-shabab-neom",
    "sport": "football",
    "competitionId": "saudi_pl",
@@ -618,6 +721,54 @@
    },
    "sources": [
     "fotmob"
+   ]
+  },
+  {
+   "id": "football-20261216-al-mokawloon-al-arab-modern-sport-fc",
+   "sport": "football",
+   "competitionId": "egypt_pl",
+   "tier": "regional",
+   "competition": {
+    "tr": "Mısır Premier Ligi",
+    "en": "Egyptian Premier League",
+    "de": "Ägyptische Premier League",
+    "es": "Liga Premier de Egipto",
+    "fr": "Championnat d'Égypte",
+    "it": "Premier League egiziana",
+    "pt": "Liga Premier do Egito",
+    "ar": "الدوري المصري الممتاز"
+   },
+   "home": "Al Mokawloon Al Arab",
+   "away": "Modern Sport FC",
+   "homeNames": {
+    "tr": "Al Mokawloon Al Arab",
+    "en": "Al Mokawloon Al Arab",
+    "de": "Al Mokawloon Al Arab",
+    "es": "Al Mokawloon Al Arab",
+    "fr": "Al Mokawloon Al Arab",
+    "it": "Al Mokawloon Al Arab",
+    "pt": "Al Mokawloon Al Arab",
+    "ar": "المقاولون العرب"
+   },
+   "awayNames": {
+    "tr": "Modern Sport FC",
+    "en": "Modern Sport FC",
+    "de": "Modern Sport FC",
+    "es": "Modern Sport FC",
+    "fr": "Modern Sport FC",
+    "it": "Modern Sport FC",
+    "pt": "Modern Sport FC",
+    "ar": "مودرن سبورت"
+   },
+   "kickoffUtc": "2026-12-16T15:00:00Z",
+   "broadcasts": {
+    "EG": [
+     "On Sport"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
    ]
   },
   {
@@ -791,6 +942,9 @@
     ],
     "BH": [
      "beIN Sports MENA 1"
+    ],
+    "PT": [
+     "Fanatiz"
     ]
    },
    "sources": [
@@ -929,6 +1083,42 @@
     "SA": [
      "Thmanyah",
      "STC TV"
+    ],
+    "QA": [
+     "Thmanyah"
+    ],
+    "AE": [
+     "Thmanyah"
+    ],
+    "EG": [
+     "Thmanyah"
+    ],
+    "MA": [
+     "Thmanyah"
+    ],
+    "DZ": [
+     "Thmanyah"
+    ],
+    "TN": [
+     "Thmanyah"
+    ],
+    "IQ": [
+     "Thmanyah"
+    ],
+    "JO": [
+     "Thmanyah"
+    ],
+    "OM": [
+     "Thmanyah"
+    ],
+    "LY": [
+     "Thmanyah"
+    ],
+    "KW": [
+     "Thmanyah"
+    ],
+    "BH": [
+     "Thmanyah"
     ]
    },
    "sources": [
@@ -1360,6 +1550,56 @@
    ]
   },
   {
+   "id": "football-20261216-atromitos-aek-athens",
+   "sport": "football",
+   "competitionId": "greek_sl",
+   "tier": "regional",
+   "competition": {
+    "tr": "Yunanistan Süper Ligi",
+    "en": "Greek Super League",
+    "de": "Griechische Super League",
+    "es": "Superliga de Grecia",
+    "fr": "Super League grecque",
+    "it": "Super League greca",
+    "pt": "Superliga Grega",
+    "ar": "الدوري اليوناني",
+    "el": "Super League Ελλάδας"
+   },
+   "home": "Atromitos",
+   "away": "AEK Athens",
+   "homeNames": {
+    "tr": "Atromitos",
+    "en": "Atromitos",
+    "de": "Atromitos",
+    "es": "Atromitos",
+    "fr": "Atromitos",
+    "it": "Atromitos",
+    "pt": "Atromitos",
+    "ar": "أتروميتوس"
+   },
+   "awayNames": {
+    "tr": "AEK Athens",
+    "en": "AEK Athens",
+    "de": "AEK Athens",
+    "es": "AEK Athens",
+    "fr": "AEK Athens",
+    "it": "AEK Athens",
+    "pt": "AEK Athens",
+    "ar": "أيك أثينا"
+   },
+   "kickoffUtc": "2026-12-16T17:00:00Z",
+   "broadcasts": {
+    "GR": [
+     "Cosmote Sport",
+     "Nova Sports"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
+   ]
+  },
+  {
    "id": "basketball-20261216-cedevita-olimpija-riga-zelli",
    "sport": "basketball",
    "competitionId": "eurocup",
@@ -1504,6 +1744,45 @@
     ],
     "PY": [
      "Disney+ Premium"
+    ],
+    "SA": [
+     "MBC Shahid"
+    ],
+    "QA": [
+     "MBC Shahid"
+    ],
+    "AE": [
+     "MBC Shahid"
+    ],
+    "EG": [
+     "MBC Shahid"
+    ],
+    "MA": [
+     "MBC Shahid"
+    ],
+    "DZ": [
+     "MBC Shahid"
+    ],
+    "TN": [
+     "MBC Shahid"
+    ],
+    "IQ": [
+     "MBC Shahid"
+    ],
+    "JO": [
+     "MBC Shahid"
+    ],
+    "OM": [
+     "MBC Shahid"
+    ],
+    "LY": [
+     "MBC Shahid"
+    ],
+    "KW": [
+     "MBC Shahid"
+    ],
+    "BH": [
+     "MBC Shahid"
     ]
    },
    "sources": [
@@ -1589,6 +1868,45 @@
     ],
     "PY": [
      "Disney+ Premium"
+    ],
+    "SA": [
+     "MBC Shahid"
+    ],
+    "QA": [
+     "MBC Shahid"
+    ],
+    "AE": [
+     "MBC Shahid"
+    ],
+    "EG": [
+     "MBC Shahid"
+    ],
+    "MA": [
+     "MBC Shahid"
+    ],
+    "DZ": [
+     "MBC Shahid"
+    ],
+    "TN": [
+     "MBC Shahid"
+    ],
+    "IQ": [
+     "MBC Shahid"
+    ],
+    "JO": [
+     "MBC Shahid"
+    ],
+    "OM": [
+     "MBC Shahid"
+    ],
+    "LY": [
+     "MBC Shahid"
+    ],
+    "KW": [
+     "MBC Shahid"
+    ],
+    "BH": [
+     "MBC Shahid"
     ]
    },
    "sources": [
@@ -1693,6 +2011,45 @@
     ],
     "PY": [
      "Disney+ Premium"
+    ],
+    "SA": [
+     "MBC Shahid"
+    ],
+    "QA": [
+     "MBC Shahid"
+    ],
+    "AE": [
+     "MBC Shahid"
+    ],
+    "EG": [
+     "MBC Shahid"
+    ],
+    "MA": [
+     "MBC Shahid"
+    ],
+    "DZ": [
+     "MBC Shahid"
+    ],
+    "TN": [
+     "MBC Shahid"
+    ],
+    "IQ": [
+     "MBC Shahid"
+    ],
+    "JO": [
+     "MBC Shahid"
+    ],
+    "OM": [
+     "MBC Shahid"
+    ],
+    "LY": [
+     "MBC Shahid"
+    ],
+    "KW": [
+     "MBC Shahid"
+    ],
+    "BH": [
+     "MBC Shahid"
     ]
    },
    "sources": [
@@ -1838,6 +2195,102 @@
    },
    "sources": [
     "euroleague.net"
+   ]
+  },
+  {
+   "id": "football-20261216-al-masry-sc-ghazl-al-mahalla",
+   "sport": "football",
+   "competitionId": "egypt_pl",
+   "tier": "regional",
+   "competition": {
+    "tr": "Mısır Premier Ligi",
+    "en": "Egyptian Premier League",
+    "de": "Ägyptische Premier League",
+    "es": "Liga Premier de Egipto",
+    "fr": "Championnat d'Égypte",
+    "it": "Premier League egiziana",
+    "pt": "Liga Premier do Egito",
+    "ar": "الدوري المصري الممتاز"
+   },
+   "home": "Al Masry SC",
+   "away": "Ghazl Al Mahalla",
+   "homeNames": {
+    "tr": "Al Masry SC",
+    "en": "Al Masry SC",
+    "de": "Al Masry SC",
+    "es": "Al Masry SC",
+    "fr": "Al Masry SC",
+    "it": "Al Masry SC",
+    "pt": "Al Masry SC",
+    "ar": "المصري"
+   },
+   "awayNames": {
+    "tr": "Ghazl Al Mahalla",
+    "en": "Ghazl Al Mahalla",
+    "de": "Ghazl Al Mahalla",
+    "es": "Ghazl Al Mahalla",
+    "fr": "Ghazl Al Mahalla",
+    "it": "Ghazl Al Mahalla",
+    "pt": "Ghazl Al Mahalla",
+    "ar": "غزل المحلة"
+   },
+   "kickoffUtc": "2026-12-16T18:00:00Z",
+   "broadcasts": {
+    "EG": [
+     "On Sport"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
+   ]
+  },
+  {
+   "id": "football-20261216-al-sharkeyah-enppi-tala-ea-el-gaish",
+   "sport": "football",
+   "competitionId": "egypt_pl",
+   "tier": "regional",
+   "competition": {
+    "tr": "Mısır Premier Ligi",
+    "en": "Egyptian Premier League",
+    "de": "Ägyptische Premier League",
+    "es": "Liga Premier de Egipto",
+    "fr": "Championnat d'Égypte",
+    "it": "Premier League egiziana",
+    "pt": "Liga Premier do Egito",
+    "ar": "الدوري المصري الممتاز"
+   },
+   "home": "Al Sharkeyah-ENPPI",
+   "away": "Tala'ea El Gaish",
+   "homeNames": {
+    "tr": "Al Sharkeyah-ENPPI",
+    "en": "Al Sharkeyah-ENPPI",
+    "de": "Al Sharkeyah-ENPPI",
+    "es": "Al Sharkeyah-ENPPI",
+    "fr": "Al Sharkeyah-ENPPI",
+    "it": "Al Sharkeyah-ENPPI",
+    "pt": "Al Sharkeyah-ENPPI",
+    "ar": "الشرقية إنبي"
+   },
+   "awayNames": {
+    "tr": "Tala'ea El Gaish",
+    "en": "Tala'ea El Gaish",
+    "de": "Tala'ea El Gaish",
+    "es": "Tala'ea El Gaish",
+    "fr": "Tala'ea El Gaish",
+    "it": "Tala'ea El Gaish",
+    "pt": "Tala'ea El Gaish",
+    "ar": "الجيش"
+   },
+   "kickoffUtc": "2026-12-16T18:00:00Z",
+   "broadcasts": {
+    "EG": [
+     "On Sport Max"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
    ]
   },
   {
@@ -3130,6 +3583,45 @@
     ],
     "PY": [
      "Disney+ Premium"
+    ],
+    "SA": [
+     "MBC Shahid"
+    ],
+    "QA": [
+     "MBC Shahid"
+    ],
+    "AE": [
+     "MBC Shahid"
+    ],
+    "EG": [
+     "MBC Shahid"
+    ],
+    "MA": [
+     "MBC Shahid"
+    ],
+    "DZ": [
+     "MBC Shahid"
+    ],
+    "TN": [
+     "MBC Shahid"
+    ],
+    "IQ": [
+     "MBC Shahid"
+    ],
+    "JO": [
+     "MBC Shahid"
+    ],
+    "OM": [
+     "MBC Shahid"
+    ],
+    "LY": [
+     "MBC Shahid"
+    ],
+    "KW": [
+     "MBC Shahid"
+    ],
+    "BH": [
+     "MBC Shahid"
     ]
    },
    "sources": [
