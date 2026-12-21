@@ -3,7 +3,7 @@
  * (scripts/anket-kurallari.test.mjs).
  */
 
-export type SurveySource = 'bildirim-1gun' | 'bildirim-kapatti' | 'takim-birakti';
+export type SurveySource = 'bildirim-2gun' | 'bildirim-kapatti' | 'takim-birakti';
 
 export type SurveyReason =
   | 'ok'
@@ -25,6 +25,8 @@ export const SURVEY_RULES = {
   inAppGapMs: 60 * DAY_MS,
   /** Son takımı çıkarınca sormak için en az kaç farklı gün kullanmış olmalı (ilk kurulumda deneme yanılma sorulmasın) */
   minDaysForTeamDrop: 2,
+  /** Anket bildirimi ilk açılıştan kaç gün sonra (Esat 21 Ara: "2-3 gün sonra") */
+  notifDelayDays: 2,
   /** Anket bildirimi bu saatlerin dışına düşmesin (yerel saat) */
   earliestHour: 10,
   latestHour: 21,
@@ -32,9 +34,9 @@ export const SURVEY_RULES = {
   eveningHour: 19,
 };
 
-/** Anket bildiriminin zamanı: ~1 gün sonra, gece yarısı ya da sabah erken çalmasın. */
+/** Anket bildiriminin zamanı: ~2 gün sonra, gece yarısı ya da sabah erken çalmasın. */
 export function surveyFireTime(fromMs: number): Date {
-  const d = new Date(fromMs + DAY_MS);
+  const d = new Date(fromMs + SURVEY_RULES.notifDelayDays * DAY_MS);
   const h = d.getHours();
   if (h < SURVEY_RULES.earliestHour) d.setHours(SURVEY_RULES.earliestHour, 0, 0, 0);
   else if (h >= SURVEY_RULES.latestHour) d.setHours(SURVEY_RULES.eveningHour, 0, 0, 0);
@@ -54,16 +56,16 @@ export function droppedLastTeam(p: { before: number; after: number; usageDays: n
 
 /**
  * Gösterilecek seçenekler.
- * - "İşime yarıyor" yalnız 1 gün sonraki ankette (bildirimi kapatana "işine yarıyor mu" sorulmaz).
+ * - "İşime yarıyor" yalnız 2 gün sonraki ankette (bildirimi kapatana "işine yarıyor mu" sorulmaz).
  * - "Ücretli olması" yalnız iPhone'da (Android ücretsiz).
  * - "Ara veriyorum" yalnız uygulama içi tetiklerde.
  */
 export function reasonsFor(source: SurveySource, platform: string): SurveyReason[] {
   const r: SurveyReason[] = [];
-  if (source === 'bildirim-1gun') r.push('ok');
+  if (source === 'bildirim-2gun') r.push('ok');
   r.push('wrong_channel', 'missing_team', 'no_notification', 'too_many');
   if (platform === 'ios') r.push('price');
-  if (source !== 'bildirim-1gun') r.push('pause');
+  if (source !== 'bildirim-2gun') r.push('pause');
   r.push('other');
   return r;
 }
@@ -81,7 +83,7 @@ export const REASON_LABEL_TR: Record<SurveyReason, string> = {
 };
 
 export const SOURCE_LABEL_TR: Record<SurveySource, string> = {
-  'bildirim-1gun': '1 gün sonra gelen anket bildirimi',
+  'bildirim-2gun': '2 gün sonra gelen anket bildirimi',
   'bildirim-kapatti': 'Uygulamadan bildirimleri kapattı',
   'takim-birakti': 'Son favori takımını çıkardı',
 };

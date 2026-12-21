@@ -37,10 +37,10 @@ export default function SurveyHost() {
     const req = response.notification.request;
     const data = req.content.data as { tur?: string; kaynak?: SurveySource } | null;
     if (data?.tur !== SURVEY_NOTIF_TYPE) return;
-    openSurveyFromNotification(req.identifier, data.kaynak ?? 'bildirim-1gun');
+    openSurveyFromNotification(req.identifier, data.kaynak ?? 'bildirim-2gun');
   }, [response]);
 
-  // 1 gün sonraki anket bildirimini kur (bir kez; izin sonradan gelirse sonraki açılışta)
+  // 2 gün sonraki anket bildirimini kur (bir kez; izin sonradan gelirse sonraki açılışta)
   useEffect(() => {
     const plan = () => scheduleSurveyNotification(t('survey.notifTitle'), t('survey.notifBody'));
     const timer = setTimeout(plan, 3000);   // ilk açılıştaki izin penceresine fırsat ver
@@ -93,7 +93,7 @@ function SurveyModal({ source, onClose }: { source: SurveySource | null; onClose
   };
 
   if (!source) return null;
-  const title = source === 'bildirim-1gun' ? t('survey.title') : t('survey.titleWhy');
+  const title = source === 'bildirim-2gun' ? t('survey.title') : t('survey.titleWhy');
 
   return (
     <Modal visible transparent animationType="slide" onRequestClose={close}>

@@ -6,7 +6,7 @@
  * (e-posta yok; Apple/Google uygulamaya "silindi" demez) → silmeden ÖNCE sorulur.
  *
  * Ne zaman sorulur:
- *  1. Bu sürümün ilk açılışından ~1 gün sonra telefonun kendi kurduğu TEK yerel bildirim
+ *  1. Bu sürümün ilk açılışından ~2 gün sonra (Esat: "2-3 gün") telefonun kurduğu TEK yerel bildirim
  *     (sunucu gerekmez). Silmeler çoğunlukla ilk günlerde → erken sorar. Eski kullanıcıya da
  *     güncellemeden sonra bir kez sorulmuş olur. Bildirime dokununca anket açılır.
  *  2. Uygulamadan bildirimleri kapatınca.
@@ -29,7 +29,7 @@ export type { SurveyReason, SurveySource } from './surveyRules';
 export { SURVEY_NOTIF_TYPE, reasonsFor } from './surveyRules';
 
 const K = {
-  planned: 'anket_planlandi',      // 1 gün sonraki bildirim kuruldu ya da artık gerekmiyor
+  planned: 'anket_planlandi',      // 2 gün sonraki bildirim kuruldu ya da artık gerekmiyor
   notifId: 'anket_bildirim_id',
   lastShown: 'anket_son_gosterim', // ms
   answered: 'anket_cevap',         // ms
@@ -110,7 +110,7 @@ export async function markSurveyShown(): Promise<void> {
   } catch {}
 }
 
-// ─── 1 gün sonraki anket bildirimi ───────────────────────────────────────────
+// ─── 2 gün sonraki anket bildirimi ───────────────────────────────────────────
 
 /**
  * Bu sürümün ilk açılışında bir kez kurulur. Bildirim izni yoksa ya da kullanıcı
@@ -128,7 +128,7 @@ export async function scheduleSurveyNotification(title: string, body: string): P
         title,
         body,
         sound: true,
-        data: { tur: SURVEY_NOTIF_TYPE, kaynak: 'bildirim-1gun' },
+        data: { tur: SURVEY_NOTIF_TYPE, kaynak: 'bildirim-2gun' },
       },
       trigger: {
         type: Notifications.SchedulableTriggerInputTypes.DATE,
