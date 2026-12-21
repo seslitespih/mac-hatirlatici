@@ -10,8 +10,8 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import { Match } from '../constants/matches';
 import { takimSporu } from '../constants/teams';
 import { formatLocalTime, getDeviceTimezone } from '../utils/timezone';
-import { pushKaydiniGuncelle } from './pushService';
-import { getNotifySports, NotifySport } from './storageService';
+import { pushKaydiniGuncelle, pushKaydiniSil } from './pushService';
+import { getNotificationsEnabled, getNotifySports, NotifySport } from './storageService';
 import { SURVEY_NOTIF_TYPE } from './surveyRules';
 
 const REMINDERS_KEY         = 'match_reminders';
@@ -292,6 +292,14 @@ export async function scheduleAllNotifications(
   lang = 'tr',
 ): Promise<void> {
   await cancelAllNotifications();
+
+  // Kullanıcı uygulamadan bildirimleri kapattıysa hiçbir şey kurma, sunucu kaydını da sil.
+  // 21 Ara 2026 düzeltmesi: useMatches maç listesi her yüklendiğinde bu fonksiyonu ayarı
+  // sormadan çağırıyordu → kapalı anahtar hiç çalışmıyordu (yerel + sunucu bildirimi sürüyordu).
+  if (!(await getNotificationsEnabled())) {
+    await pushKaydiniSil();
+    return;
+  }
 
   // Push sunucusunu güncel takım seçimiyle bilgilendir — boş liste dahil, takip
   // bırakılınca sunucu göndermeyi kesmeli. Push aktifse küratörlü (`daily_`) maçların

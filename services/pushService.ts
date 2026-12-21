@@ -81,6 +81,42 @@ function govdeImzasi(
 }
 
 /**
+ * Kullanıcı uygulamadan bildirimleri kapattı → sunucudaki kaydı sil (boş takım listesi =
+ * sunucu aboneliği siler). 21 Ara 2026'ya kadar yalnız yerel bildirimler siliniyordu;
+ * sunucu maç bildirimini ve sabah özetini göndermeye devam ediyordu.
+ * Hiç kayıt yoksa ağa çıkmaz. Başarısızsa kayıt durumu kalır, sonraki açılışta yeniden dener.
+ * ASLA hata fırlatmaz.
+ */
+export async function pushKaydiniSil(): Promise<boolean> {
+  try {
+    const onceki = await durumOku();
+    if (!onceki) return true;
+    const govde = { ...JSON.parse(onceki.imza), takimlar: [] };
+    const ctrl = new AbortController();
+    const zamanlayici = setTimeout(() => ctrl.abort(), ZAMAN_ASIMI_MS);
+    try {
+      const yanit = await fetch(`${PUSH_API_URL}/kayit`, {
+        method:  'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body:    JSON.stringify(govde),
+        signal:  ctrl.signal,
+      });
+      if (yanit.ok) {
+        await AsyncStorage.removeItem(KAYIT_KEY);
+        return true;
+      }
+    } catch {
+      // ağ hatası — sonraki açılışta yeniden denenir
+    } finally {
+      clearTimeout(zamanlayici);
+    }
+    return false;
+  } catch {
+    return false;
+  }
+}
+
+/**
  * Seçili takımları push sunucusuna bildirir.
  *
  * @returns `true` → sunucu bu kullanıcının GÜNCEL takım listesini biliyor; küratörlü

@@ -5,27 +5,69 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Match Reminder — Privacy Policy</title>
 <style>
-  body { font-family: -apple-system, sans-serif; max-width: 600px; margin: 60px auto; padding: 20px; color: #333; }
+  body { font-family: -apple-system, sans-serif; max-width: 640px; margin: 60px auto; padding: 20px; color: #333; line-height: 1.55; }
   h1 { color: #1a1a2e; }
+  h2 { color: #1a1a2e; margin-top: 2em; font-size: 1.2em; }
   a { color: #4f46e5; }
+  li { margin: 0.3em 0; }
 </style>
 </head>
 <body>
   <h1>Privacy Policy</h1>
-  <p><strong>Last updated:</strong> June 2026</p>
+  <p><strong>Last updated:</strong> December 21, 2026</p>
 
-  <p>Match Reminder: Sports TV Guide ("the App") is developed by Muhammet Esat Sağlam. This page informs you of our policies regarding the collection, use, and disclosure of personal information.</p>
+  <p>Match Reminder: Sports TV Guide ("the App") is developed by Muhammet Esat Sağlam. This page explains what data the App uses, why, and what your choices are.</p>
 
-  <h2>Information We Collect</h2>
-  <p>The App does <strong>not</strong> collect or store any personal data. No account registration is required.</p>
+  <h2>In short</h2>
+  <ul>
+    <li>No account, no name, no phone number. You never sign up.</li>
+    <li>No ads, no tracking across other apps or websites, no analytics tools.</li>
+    <li>We never sell your data or share it for advertising.</li>
+    <li>The App sends only what it needs to deliver match reminders, plus anything you choose to send us as feedback.</li>
+  </ul>
 
-  <h2>Notifications</h2>
-  <p>With your permission, the App sends local push notifications to remind you of upcoming matches. These notifications are processed entirely on your device and no data is sent to external servers.</p>
+  <h2>Data that stays on your device</h2>
+  <p>Your favorite teams, country, language, theme and notification settings are stored on your device. Uninstalling the App deletes them.</p>
 
-  <h2>Third-Party Services</h2>
-  <p>The App uses <strong>RevenueCat</strong> to process in-app subscriptions. RevenueCat may collect anonymized purchase data. See their privacy policy at <a href="https://www.revenuecat.com/privacy">revenuecat.com/privacy</a>.</p>
+  <h2>Match reminders (notification server)</h2>
+  <p>So that reminders arrive even when the App is closed, the App sends the following to our notification server:</p>
+  <ul>
+    <li>a push notification token: a random code that Apple, Google and Expo create for your device so notifications can reach it,</li>
+    <li>your favorite teams and the sports you want reminders for,</li>
+    <li>your language, the country you chose for TV channels, your time zone and your platform (iOS or Android).</li>
+  </ul>
+  <p>We use this only to send match reminders and the morning match summary. It is not linked to your name or email address. The record is deleted when you remove all your favorite teams, and automatically when the token stops working (for example after you uninstall the App). The server runs on Cloudflare. Notifications are delivered through the Expo Push Service, the Apple Push Notification service and Firebase Cloud Messaging.</p>
+
+  <h2>Feedback and the short in-app question</h2>
+  <p>You can send us feedback from Settings ("Suggestion / report a problem"), and the App may ask you one short question such as "Is the app useful to you?" or why you turned notifications off. Answering is always optional. If you send something, we receive:</p>
+  <ul>
+    <li>your message or the option you tapped,</li>
+    <li>your email address, only if you type it (so we can reply),</li>
+    <li>the app version, your platform, language and country setting,</li>
+    <li>for the short question: your favorite teams and how many days you have used the App, so we can fix the right channel or team.</li>
+  </ul>
+  <p>This reaches the developer as an email (sent through Cloudflare). We use it only to fix problems and improve the App. You can ask us to delete it at any time.</p>
+
+  <h2>Subscriptions (iPhone and iPad)</h2>
+  <p>On iOS the App uses <strong>RevenueCat</strong> to manage in-app subscriptions. RevenueCat receives an anonymous app user ID and your purchase information. Payments are handled by Apple; we never see your payment details. See <a href="https://www.revenuecat.com/privacy">revenuecat.com/privacy</a>. The Android version is free and has no purchases.</p>
+
+  <h2>Match and channel data</h2>
+  <p>To show match schedules and TV channels, the App downloads public data (for example from GitHub, TheSportsDB, ESPN and Jolpica, and asks Groq for the day's schedule in some countries). These requests contain only the country and date, never personal data. As with any internet request, these services can see your IP address. Our own servers do not store IP addresses.</p>
+
+  <h2>Children</h2>
+  <p>The App is not directed at children under 13 and does not knowingly collect their data.</p>
+
+  <h2>Your choices</h2>
+  <ul>
+    <li>Turn notifications off, or remove all favorite teams, and the notification server stops and deletes your record.</li>
+    <li>Uninstall the App to delete everything stored on your device.</li>
+    <li>Email us to delete any feedback you sent.</li>
+  </ul>
+
+  <h2>Changes</h2>
+  <p>If this policy changes, we will update this page and the date above.</p>
 
   <h2>Contact</h2>
-  <p>For privacy-related inquiries: <a href="mailto:ssaglamess@gmail.com">ssaglamess@gmail.com</a></p>
+  <p>For privacy-related questions or deletion requests: <a href="mailto:ssaglamess@gmail.com">ssaglamess@gmail.com</a></p>
 </body>
 </html>

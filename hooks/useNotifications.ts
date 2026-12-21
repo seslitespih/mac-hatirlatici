@@ -13,6 +13,7 @@ import {
 import { fetchTRMatches } from '../services/hangikanalda';
 import { fetchSportsDbMatches } from '../services/sportsDbService';
 import { onNotificationsTurnedOff } from '../services/surveyService';
+import { pushKaydiniSil } from '../services/pushService';
 import { Match } from '../constants/matches';
 import { useTranslation } from 'react-i18next';
 
@@ -43,6 +44,9 @@ export function useNotifications(selectedTeamIds: string[]) {
         setPermissionGranted(granted);
         setIsLoading(false);
       }
+
+      // Eski sürümde kapatıp sunucuda kaydı kalanlar için: kapalıysa kaydı sil (kayıt yoksa ağa çıkmaz)
+      if (!enabled) pushKaydiniSil();
 
       if (granted && enabled) {
         const countryCode = (await getCountry()) ?? 'TR';
@@ -111,6 +115,7 @@ export function useNotifications(selectedTeamIds: string[]) {
       await scheduleAllNotifications(selectedTeamIds, matchesRef.current, i18n.language);
     } else {
       await cancelAllNotifications();
+      pushKaydiniSil();             // sunucu da göndermeyi kessin
       onNotificationsTurnedOff();   // "Neden?" anketi (en çok 60 günde bir)
     }
   }
