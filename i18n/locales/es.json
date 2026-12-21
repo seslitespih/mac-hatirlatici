@@ -127,5 +127,26 @@
     "sent": "¡Gracias! Tu mensaje ha llegado.",
     "failed": "No se pudo enviar. Revisa tu conexión a internet e inténtalo de nuevo.",
     "close": "Aceptar"
+  },
+  "survey": {
+    "title": "¿Te resulta útil la app?",
+    "titleWhy": "¿Por qué? Dínoslo con un toque",
+    "desc": "Con un toque basta. Tu respuesta llega directamente al desarrollador, junto con tu país y tus equipos.",
+    "reasons": {
+      "ok": "👍 Sí, me resulta útil",
+      "wrong_channel": "La información del canal estaba mal",
+      "missing_team": "Falta mi equipo o mi liga",
+      "no_notification": "La notificación no llegó o llegó tarde",
+      "too_many": "Demasiadas notificaciones",
+      "price": "No es gratis",
+      "pause": "Solo me estoy tomando un descanso",
+      "other": "Otra cosa"
+    },
+    "notePlaceholder": "Si quieres, cuéntanos más: qué equipo, qué canal… (opcional)",
+    "otherPlaceholder": "¿Qué pasó? Escríbelo brevemente",
+    "send": "Enviar",
+    "thanks": "¡Gracias! Recibimos tu respuesta y la usaremos para mejorar la app.",
+    "notifTitle": "Una pregunta rápida 👋",
+    "notifBody": "¿Te sirven las notificaciones de partidos? Dínoslo con un toque."
   }
 }

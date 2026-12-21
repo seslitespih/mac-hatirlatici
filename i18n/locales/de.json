@@ -127,5 +127,26 @@
     "sent": "Danke! Deine Nachricht ist angekommen.",
     "failed": "Senden fehlgeschlagen. Prüfe deine Internetverbindung und versuche es erneut.",
     "close": "OK"
+  },
+  "survey": {
+    "title": "Ist die App für dich nützlich?",
+    "titleWhy": "Warum? Sag es uns mit einem Tipp",
+    "desc": "Ein Tipp genügt. Deine Antwort geht direkt an den Entwickler, zusammen mit deinem Land und deinen Teams.",
+    "reasons": {
+      "ok": "👍 Ja, sie ist nützlich",
+      "wrong_channel": "Die Senderangabe war falsch",
+      "missing_team": "Mein Team oder meine Liga fehlt",
+      "no_notification": "Die Benachrichtigung kam nicht oder zu spät",
+      "too_many": "Zu viele Benachrichtigungen",
+      "price": "Sie ist nicht kostenlos",
+      "pause": "Ich mache nur eine Pause",
+      "other": "Etwas anderes"
+    },
+    "notePlaceholder": "Wenn du magst, erzähl mehr: welches Team, welcher Sender … (optional)",
+    "otherPlaceholder": "Was ist passiert? Schreib es kurz",
+    "send": "Senden",
+    "thanks": "Danke! Deine Antwort ist angekommen, wir nutzen sie, um die App zu verbessern.",
+    "notifTitle": "Kurze Frage 👋",
+    "notifBody": "Sind die Spiel-Benachrichtigungen für dich nützlich? Sag es uns mit einem Tipp."
   }
 }

@@ -127,5 +127,26 @@
     "sent": "Merci ! Votre message est bien arrivé.",
     "failed": "Échec de l'envoi. Vérifiez votre connexion Internet et réessayez.",
     "close": "OK"
+  },
+  "survey": {
+    "title": "L'application vous est-elle utile ?",
+    "titleWhy": "Pourquoi ? Répondez en un clic",
+    "desc": "Un clic suffit. Votre réponse arrive directement au développeur, avec votre pays et vos équipes.",
+    "reasons": {
+      "ok": "👍 Oui, elle m'est utile",
+      "wrong_channel": "L'info sur la chaîne était fausse",
+      "missing_team": "Mon équipe ou mon championnat manque",
+      "no_notification": "La notification n'est pas arrivée ou est arrivée en retard",
+      "too_many": "Trop de notifications",
+      "price": "Elle n'est pas gratuite",
+      "pause": "Je fais juste une pause",
+      "other": "Autre chose"
+    },
+    "notePlaceholder": "Si vous voulez, précisez : quelle équipe, quelle chaîne… (facultatif)",
+    "otherPlaceholder": "Que s'est-il passé ? Écrivez en quelques mots",
+    "send": "Envoyer",
+    "thanks": "Merci ! Votre réponse est bien arrivée, elle nous aidera à améliorer l'application.",
+    "notifTitle": "Une petite question 👋",
+    "notifBody": "Les notifications de matchs vous sont-elles utiles ? Répondez en un clic."
   }
 }

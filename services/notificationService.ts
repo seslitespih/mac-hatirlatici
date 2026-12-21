@@ -12,6 +12,7 @@ import { takimSporu } from '../constants/teams';
 import { formatLocalTime, getDeviceTimezone } from '../utils/timezone';
 import { pushKaydiniGuncelle } from './pushService';
 import { getNotifySports, NotifySport } from './storageService';
+import { SURVEY_NOTIF_TYPE } from './surveyRules';
 
 const REMINDERS_KEY         = 'match_reminders';
 const REMIND_BEFORE_MINUTES = 15;
@@ -367,10 +368,21 @@ export async function scheduleAllNotifications(
 }
 
 /**
- * Tüm zamanlanmış bildirimleri iptal eder.
+ * Tüm zamanlanmış MAÇ bildirimlerini iptal eder.
+ * Anket bildirimi (surveyService, data.tur === 'anket') maç bildirimi değil: her açılışta
+ * yapılan yeniden kurulumda silinmesin. Liste okunamazsa eski yol (hepsini sil).
  */
 export async function cancelAllNotifications(): Promise<void> {
-  await Notifications.cancelAllScheduledNotificationsAsync();
+  try {
+    const hepsi = await Notifications.getAllScheduledNotificationsAsync();
+    await Promise.all(
+      hepsi
+        .filter((n) => (n.content.data as { tur?: string } | null)?.tur !== SURVEY_NOTIF_TYPE)
+        .map((n) => Notifications.cancelScheduledNotificationAsync(n.identifier).catch(() => {})),
+    );
+  } catch {
+    await Notifications.cancelAllScheduledNotificationsAsync();
+  }
   await AsyncStorage.removeItem(REMINDERS_KEY);
 }
 

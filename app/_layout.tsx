@@ -15,6 +15,7 @@ import PaywallScreen from '../components/PaywallScreen';
 import { ThemeProvider } from '../contexts/ThemeContext';
 import { CountryProvider } from '../contexts/CountryContext';
 import ErrorBoundary from '../components/ErrorBoundary';
+import SurveyHost from '../components/SurveyHost';
 
 SplashScreen.preventAutoHideAsync().catch(() => {});
 
@@ -83,6 +84,7 @@ export default function RootLayout() {
           <I18nextProvider i18n={i18n}>
             <StatusBar style="dark" backgroundColor="#F0F5FF" />
             <PaywallScreen onSubscribed={() => setShowPaywall(false)} />
+            <SurveyHost />
           </I18nextProvider>
         </ThemeProvider>
       </ErrorBoundary>
@@ -99,6 +101,7 @@ export default function RootLayout() {
               <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
               <Stack.Screen name="+not-found" />
             </Stack>
+            <SurveyHost />
           </CountryProvider>
         </I18nextProvider>
       </ThemeProvider>

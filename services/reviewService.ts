@@ -73,6 +73,15 @@ export async function recordAppOpen(): Promise<number> {
   }
 }
 
+/** Şimdiye kadar kaç farklı günde açıldı (anket kuralları da kullanır). */
+export async function getUsageDays(): Promise<number> {
+  try {
+    return await num(K.days);
+  } catch {
+    return 0;
+  }
+}
+
 /** Aynı bildirime ikinci kez "hatırlatmadan geldi" denmesin. */
 export async function isNewNotificationTap(id: string): Promise<boolean> {
   try {

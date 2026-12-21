@@ -1,6 +1,7 @@
 import { useState, useEffect, useMemo, useCallback } from 'react';
 import { TEAMS, LEAGUES, Team } from '../constants/teams';
 import { getSelectedTeams, saveSelectedTeams } from '../services/storageService';
+import { onTeamsChanged } from '../services/surveyService';
 import { useCountry } from '../contexts/CountryContext';
 
 export function useTeams() {
@@ -26,6 +27,7 @@ export function useTeams() {
 
     setSelectedTeamIds(updated);
     await saveSelectedTeams(updated);
+    onTeamsChanged(selectedTeamIds.length, updated.length).catch(() => {});   // son takımı çıkardıysa "Neden?"
   };
 
   const isSelected = (teamId: string) => selectedTeamIds.includes(teamId);

@@ -2,6 +2,7 @@ import { useEffect, useRef } from 'react';
 import { AppState } from 'react-native';
 import * as Notifications from 'expo-notifications';
 import { isNewNotificationTap, maybeAskForReview, recordAppOpen } from '../services/reviewService';
+import { SURVEY_NOTIF_TYPE, surveyShownThisSession } from '../services/surveyService';
 
 /** Bildirim ile uygulamaya giriş bu kadar yeniyse "hatırlatmadan geldi" sayılır. */
 const TAP_WINDOW_MS = 6 * 60 * 60 * 1000;
@@ -21,9 +22,11 @@ export function useReviewPrompt() {
     if (!response) return;
     const n = response.notification;
     if (Date.now() - n.date > TAP_WINDOW_MS) return;
+    // Anket bildirimini SurveyHost açar; üstüne mağaza penceresi gelmesin.
+    if ((n.request.content.data as { tur?: string } | null)?.tur === SURVEY_NOTIF_TYPE) return;
     let timer: ReturnType<typeof setTimeout> | undefined;
     isNewNotificationTap(n.request.identifier).then((yeni) => {
-      if (yeni) timer = setTimeout(() => maybeAskForReview(true), 2500);
+      if (yeni) timer = setTimeout(() => !surveyShownThisSession() && maybeAskForReview(true), 2500);
     });
     return () => timer && clearTimeout(timer);
   }, [response]);
@@ -33,7 +36,7 @@ export function useReviewPrompt() {
     let timer: ReturnType<typeof setTimeout> | undefined;
     const schedule = () => {
       if (timer) clearTimeout(timer);
-      timer = setTimeout(() => maybeAskForReview(false), 4000);
+      timer = setTimeout(() => !surveyShownThisSession() && maybeAskForReview(false), 4000);
     };
     if (!handledLaunch.current) {
       handledLaunch.current = true;

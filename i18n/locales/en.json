@@ -127,5 +127,26 @@
     "sent": "Thank you! Your message was sent.",
     "failed": "Could not send. Check your internet connection and try again.",
     "close": "OK"
+  },
+  "survey": {
+    "title": "Is the app useful to you?",
+    "titleWhy": "Why? Tell us with one tap",
+    "desc": "One tap is enough. Your answer goes straight to the developer, together with your country and team settings.",
+    "reasons": {
+      "ok": "👍 Yes, it's useful",
+      "wrong_channel": "The channel info was wrong",
+      "missing_team": "My team or league is missing",
+      "no_notification": "Notifications didn't arrive or came late",
+      "too_many": "Too many notifications",
+      "price": "It's not free",
+      "pause": "Just taking a break",
+      "other": "Something else"
+    },
+    "notePlaceholder": "Tell us more if you like: which team, which channel… (optional)",
+    "otherPlaceholder": "What happened? Write it briefly",
+    "send": "Send",
+    "thanks": "Thank you! We got your answer and will use it to improve the app.",
+    "notifTitle": "Quick question 👋",
+    "notifBody": "Are the match notifications useful to you? Tell us with one tap."
   }
 }

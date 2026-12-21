@@ -127,5 +127,26 @@
     "sent": "Hvala! Tvoja poruka je stigla.",
     "failed": "Slanje nije uspjelo. Provjeri internetsku vezu i pokušaj ponovno.",
     "close": "U redu"
+  },
+  "survey": {
+    "title": "Je li ti aplikacija korisna?",
+    "titleWhy": "Zašto? Reci nam jednim dodirom",
+    "desc": "Dovoljan je jedan dodir. Tvoj odgovor ide izravno programeru, zajedno s tvojom državom i momčadima.",
+    "reasons": {
+      "ok": "👍 Da, korisna je",
+      "wrong_channel": "Podatak o kanalu bio je pogrešan",
+      "missing_team": "Nema moje momčadi ili lige",
+      "no_notification": "Obavijest nije stigla ili je kasnila",
+      "too_many": "Previše obavijesti",
+      "price": "Nije besplatna",
+      "pause": "Samo malo pauziram",
+      "other": "Nešto drugo"
+    },
+    "notePlaceholder": "Ako želiš, napiši više: koja momčad, koji kanal… (neobavezno)",
+    "otherPlaceholder": "Što se dogodilo? Napiši ukratko",
+    "send": "Pošalji",
+    "thanks": "Hvala! Primili smo tvoj odgovor i iskoristit ćemo ga da poboljšamo aplikaciju.",
+    "notifTitle": "Kratko pitanje 👋",
+    "notifBody": "Jesu li ti obavijesti o utakmicama korisne? Reci nam jednim dodirom."
   }
 }

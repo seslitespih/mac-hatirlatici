@@ -12,6 +12,7 @@ import {
 } from '../services/storageService';
 import { fetchTRMatches } from '../services/hangikanalda';
 import { fetchSportsDbMatches } from '../services/sportsDbService';
+import { onNotificationsTurnedOff } from '../services/surveyService';
 import { Match } from '../constants/matches';
 import { useTranslation } from 'react-i18next';
 
@@ -110,6 +111,7 @@ export function useNotifications(selectedTeamIds: string[]) {
       await scheduleAllNotifications(selectedTeamIds, matchesRef.current, i18n.language);
     } else {
       await cancelAllNotifications();
+      onNotificationsTurnedOff();   // "Neden?" anketi (en çok 60 günde bir)
     }
   }
 
