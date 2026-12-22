@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-22T02:43:08.000Z",
+ "generated_at": "2026-12-22T10:55:48.000Z",
  "date": "2026-12-22",
  "model": "user-provided",
  "stats": {
-  "total": 45,
-  "withChannel": 45,
+  "total": 51,
+  "withChannel": 51,
   "bySport": {
    "basketball": 26,
    "volleyball": 8,
-   "football": 11
+   "football": 17
   },
   "warnings": 0,
   "searches": 0
@@ -2986,6 +2986,154 @@
    ]
   },
   {
+   "id": "football-20261222-sumqayit-fc-kapaz",
+   "sport": "football",
+   "competitionId": "aze_pl",
+   "tier": "regional",
+   "competition": {
+    "tr": "Azerbaycan Premyer Liqası",
+    "en": "Azerbaijan Premier League",
+    "de": "Aserbaidschanische Premier League",
+    "es": "Liga Premier de Azerbaiyán",
+    "fr": "Premier League azerbaïdjanaise",
+    "it": "Premier League azera",
+    "pt": "Primeira Liga do Azerbaijão",
+    "ar": "الدوري الأذربيجاني الممتاز"
+   },
+   "home": "Sumqayit",
+   "away": "FC Kapaz",
+   "homeNames": {
+    "tr": "Sumqayıt",
+    "en": "Sumqayit",
+    "de": "Sumqayit",
+    "es": "Sumqayit",
+    "fr": "Sumqayit",
+    "it": "Sumqayit",
+    "pt": "Sumqayit",
+    "ar": "سومقايت"
+   },
+   "awayNames": {
+    "tr": "FC Kapaz",
+    "en": "FC Kapaz",
+    "de": "FC Kapaz",
+    "es": "FC Kapaz",
+    "fr": "FC Kapaz",
+    "it": "FC Kapaz",
+    "pt": "FC Kapaz",
+    "ar": "جانيا"
+   },
+   "kickoffUtc": "2026-12-22T15:00:00Z",
+   "broadcasts": {
+    "TR": [
+     "Idman TV"
+    ],
+    "AZ": [
+     "CBC Sport",
+     "Idman TV"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
+   ]
+  },
+  {
+   "id": "football-20261222-abo-qir-semad-wadi-degla-fc",
+   "sport": "football",
+   "competitionId": "egypt_pl",
+   "tier": "regional",
+   "competition": {
+    "tr": "Mısır Premier Ligi",
+    "en": "Egyptian Premier League",
+    "de": "Ägyptische Premier League",
+    "es": "Liga Premier de Egipto",
+    "fr": "Championnat d'Égypte",
+    "it": "Premier League egiziana",
+    "pt": "Liga Premier do Egito",
+    "ar": "الدوري المصري الممتاز"
+   },
+   "home": "Abo Qir Semad",
+   "away": "Wadi Degla FC",
+   "homeNames": {
+    "tr": "Abo Qir Semad",
+    "en": "Abo Qir Semad",
+    "de": "Abo Qir Semad",
+    "es": "Abo Qir Semad",
+    "fr": "Abo Qir Semad",
+    "it": "Abo Qir Semad",
+    "pt": "Abo Qir Semad",
+    "ar": "أبو قير للأسمدة"
+   },
+   "awayNames": {
+    "tr": "Wadi Degla FC",
+    "en": "Wadi Degla FC",
+    "de": "Wadi Degla FC",
+    "es": "Wadi Degla FC",
+    "fr": "Wadi Degla FC",
+    "it": "Wadi Degla FC",
+    "pt": "Wadi Degla FC",
+    "ar": "وادي دجلة"
+   },
+   "kickoffUtc": "2026-12-22T15:00:00Z",
+   "broadcasts": {
+    "EG": [
+     "On Sport Max"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
+   ]
+  },
+  {
+   "id": "football-20261222-asyut-petroleum-al-sharkeyah-enppi",
+   "sport": "football",
+   "competitionId": "egypt_pl",
+   "tier": "regional",
+   "competition": {
+    "tr": "Mısır Premier Ligi",
+    "en": "Egyptian Premier League",
+    "de": "Ägyptische Premier League",
+    "es": "Liga Premier de Egipto",
+    "fr": "Championnat d'Égypte",
+    "it": "Premier League egiziana",
+    "pt": "Liga Premier do Egito",
+    "ar": "الدوري المصري الممتاز"
+   },
+   "home": "Asyut Petroleum",
+   "away": "Al Sharkeyah-ENPPI",
+   "homeNames": {
+    "tr": "Asyut Petroleum",
+    "en": "Asyut Petroleum",
+    "de": "Asyut Petroleum",
+    "es": "Asyut Petroleum",
+    "fr": "Asyut Petroleum",
+    "it": "Asyut Petroleum",
+    "pt": "Asyut Petroleum",
+    "ar": "بترول أسيوط"
+   },
+   "awayNames": {
+    "tr": "Al Sharkeyah-ENPPI",
+    "en": "Al Sharkeyah-ENPPI",
+    "de": "Al Sharkeyah-ENPPI",
+    "es": "Al Sharkeyah-ENPPI",
+    "fr": "Al Sharkeyah-ENPPI",
+    "it": "Al Sharkeyah-ENPPI",
+    "pt": "Al Sharkeyah-ENPPI",
+    "ar": "الشرقية إنبي"
+   },
+   "kickoffUtc": "2026-12-22T15:00:00Z",
+   "broadcasts": {
+    "EG": [
+     "On Sport Plus"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
+   ]
+  },
+  {
    "id": "football-20261222-basaksehir-bursaspor",
    "sport": "football",
    "competitionId": "turkiye_kupasi",
@@ -3662,6 +3810,102 @@
    ]
   },
   {
+   "id": "football-20261222-ghazl-al-mahalla-al-mokawloon-al-arab",
+   "sport": "football",
+   "competitionId": "egypt_pl",
+   "tier": "regional",
+   "competition": {
+    "tr": "Mısır Premier Ligi",
+    "en": "Egyptian Premier League",
+    "de": "Ägyptische Premier League",
+    "es": "Liga Premier de Egipto",
+    "fr": "Championnat d'Égypte",
+    "it": "Premier League egiziana",
+    "pt": "Liga Premier do Egito",
+    "ar": "الدوري المصري الممتاز"
+   },
+   "home": "Ghazl Al Mahalla",
+   "away": "Al Mokawloon Al Arab",
+   "homeNames": {
+    "tr": "Ghazl Al Mahalla",
+    "en": "Ghazl Al Mahalla",
+    "de": "Ghazl Al Mahalla",
+    "es": "Ghazl Al Mahalla",
+    "fr": "Ghazl Al Mahalla",
+    "it": "Ghazl Al Mahalla",
+    "pt": "Ghazl Al Mahalla",
+    "ar": "غزل المحلة"
+   },
+   "awayNames": {
+    "tr": "Al Mokawloon Al Arab",
+    "en": "Al Mokawloon Al Arab",
+    "de": "Al Mokawloon Al Arab",
+    "es": "Al Mokawloon Al Arab",
+    "fr": "Al Mokawloon Al Arab",
+    "it": "Al Mokawloon Al Arab",
+    "pt": "Al Mokawloon Al Arab",
+    "ar": "المقاولون العرب"
+   },
+   "kickoffUtc": "2026-12-22T18:00:00Z",
+   "broadcasts": {
+    "EG": [
+     "On Sport"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
+   ]
+  },
+  {
+   "id": "football-20261222-national-bank-olympic-el-qanah-fc",
+   "sport": "football",
+   "competitionId": "egypt_pl",
+   "tier": "regional",
+   "competition": {
+    "tr": "Mısır Premier Ligi",
+    "en": "Egyptian Premier League",
+    "de": "Ägyptische Premier League",
+    "es": "Liga Premier de Egipto",
+    "fr": "Championnat d'Égypte",
+    "it": "Premier League egiziana",
+    "pt": "Liga Premier do Egito",
+    "ar": "الدوري المصري الممتاز"
+   },
+   "home": "National Bank",
+   "away": "Olympic El Qanah FC",
+   "homeNames": {
+    "tr": "National Bank",
+    "en": "National Bank",
+    "de": "National Bank",
+    "es": "National Bank",
+    "fr": "National Bank",
+    "it": "National Bank",
+    "pt": "National Bank",
+    "ar": "البنك الأهلي"
+   },
+   "awayNames": {
+    "tr": "Olympic El Qanah FC",
+    "en": "Olympic El Qanah FC",
+    "de": "Olympic El Qanah FC",
+    "es": "Olympic El Qanah FC",
+    "fr": "Olympic El Qanah FC",
+    "it": "Olympic El Qanah FC",
+    "pt": "Olympic El Qanah FC",
+    "ar": "القناة"
+   },
+   "kickoffUtc": "2026-12-22T18:00:00Z",
+   "broadcasts": {
+    "EG": [
+     "On Sport Max"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
+   ]
+  },
+  {
    "id": "football-20261222-braga-academico-viseu",
    "sport": "football",
    "competitionId": "primeira",
@@ -3720,6 +3964,45 @@
     "TR": [
      "beIN Sports 3",
      "Tivibu Spor 1"
+    ],
+    "SA": [
+     "beIN Sports MAX 5"
+    ],
+    "QA": [
+     "beIN Sports MAX 5"
+    ],
+    "AE": [
+     "beIN Sports MAX 5"
+    ],
+    "EG": [
+     "beIN Sports MAX 5"
+    ],
+    "MA": [
+     "beIN Sports MAX 5"
+    ],
+    "DZ": [
+     "beIN Sports MAX 5"
+    ],
+    "TN": [
+     "beIN Sports MAX 5"
+    ],
+    "IQ": [
+     "beIN Sports MAX 5"
+    ],
+    "JO": [
+     "beIN Sports MAX 5"
+    ],
+    "OM": [
+     "beIN Sports MAX 5"
+    ],
+    "LY": [
+     "beIN Sports MAX 5"
+    ],
+    "KW": [
+     "beIN Sports MAX 5"
+    ],
+    "BH": [
+     "beIN Sports MAX 5"
     ]
    },
    "sources": [
@@ -3866,6 +4149,54 @@
    },
    "sources": [
     "euroleague.net"
+   ]
+  },
+  {
+   "id": "football-20261222-cr-belouizdad-js-kabylie",
+   "sport": "football",
+   "competitionId": "alg_l1",
+   "tier": "regional",
+   "competition": {
+    "tr": "Cezayir Ligue 1",
+    "en": "Algerian Ligue 1",
+    "de": "Algerische Ligue 1",
+    "es": "Liga de Argelia",
+    "fr": "Ligue 1 Mobilis",
+    "it": "Ligue 1 algerina",
+    "pt": "Liga Argelina",
+    "ar": "الرابطة الجزائرية المحترفة الأولى"
+   },
+   "home": "CR Belouizdad",
+   "away": "JS Kabylie",
+   "homeNames": {
+    "tr": "CR Belouizdad",
+    "en": "CR Belouizdad",
+    "de": "CR Belouizdad",
+    "es": "CR Belouizdad",
+    "fr": "CR Belouizdad",
+    "it": "CR Belouizdad",
+    "pt": "CR Belouizdad",
+    "ar": "شباب بلوزداد"
+   },
+   "awayNames": {
+    "tr": "JS Kabylie",
+    "en": "JS Kabylie",
+    "de": "JS Kabylie",
+    "es": "JS Kabylie",
+    "fr": "JS Kabylie",
+    "it": "JS Kabylie",
+    "pt": "JS Kabylie",
+    "ar": "شبيبة القبائل"
+   },
+   "kickoffUtc": "2026-12-22T19:00:00Z",
+   "broadcasts": {
+    "DZ": [
+     "ENTV"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
    ]
   },
   {
@@ -4093,6 +4424,45 @@
      "CBS Sports Network",
      "Universo",
      "NBC Sports app"
+    ],
+    "SA": [
+     "MBC Shahid"
+    ],
+    "QA": [
+     "MBC Shahid"
+    ],
+    "AE": [
+     "MBC Shahid"
+    ],
+    "EG": [
+     "MBC Shahid"
+    ],
+    "MA": [
+     "MBC Shahid"
+    ],
+    "DZ": [
+     "MBC Shahid"
+    ],
+    "TN": [
+     "MBC Shahid"
+    ],
+    "IQ": [
+     "MBC Shahid"
+    ],
+    "JO": [
+     "MBC Shahid"
+    ],
+    "OM": [
+     "MBC Shahid"
+    ],
+    "LY": [
+     "MBC Shahid"
+    ],
+    "KW": [
+     "MBC Shahid"
+    ],
+    "BH": [
+     "MBC Shahid"
     ]
    },
    "sources": [
@@ -4289,6 +4659,45 @@
     ],
     "GH": [
      "Sporty TV"
+    ],
+    "SA": [
+     "beIN Sports MAX 6"
+    ],
+    "QA": [
+     "beIN Sports MAX 6"
+    ],
+    "AE": [
+     "beIN Sports MAX 6"
+    ],
+    "EG": [
+     "beIN Sports MAX 6"
+    ],
+    "MA": [
+     "beIN Sports MAX 6"
+    ],
+    "DZ": [
+     "beIN Sports MAX 6"
+    ],
+    "TN": [
+     "beIN Sports MAX 6"
+    ],
+    "IQ": [
+     "beIN Sports MAX 6"
+    ],
+    "JO": [
+     "beIN Sports MAX 6"
+    ],
+    "OM": [
+     "beIN Sports MAX 6"
+    ],
+    "LY": [
+     "beIN Sports MAX 6"
+    ],
+    "KW": [
+     "beIN Sports MAX 6"
+    ],
+    "BH": [
+     "beIN Sports MAX 6"
     ]
    },
    "sources": [
