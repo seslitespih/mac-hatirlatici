@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-23T01:27:46.000Z",
+ "generated_at": "2026-12-23T11:04:32.000Z",
  "date": "2026-12-23",
  "model": "user-provided",
  "stats": {
-  "total": 43,
-  "withChannel": 43,
+  "total": 47,
+  "withChannel": 47,
   "bySport": {
    "basketball": 29,
-   "football": 13,
+   "football": 17,
    "volleyball": 1
   },
   "warnings": 0,
@@ -932,6 +932,10 @@
    "broadcasts": {
     "TR": [
      "A Haber"
+    ],
+    "AT": [
+     "Sportdigital+ App",
+     "Sportdigital.de"
     ]
    },
    "sources": [
@@ -1030,10 +1034,62 @@
     "HR": [
      "MAXtv To Go",
      "SportKlub 5"
+    ],
+    "AT": [
+     "Sportdigital+ App",
+     "Sportdigital.de"
     ]
    },
    "sources": [
     "fotmob"
+   ]
+  },
+  {
+   "id": "football-20261223-al-masry-sc-el-gouna-fc",
+   "sport": "football",
+   "competitionId": "egypt_pl",
+   "tier": "regional",
+   "competition": {
+    "tr": "Mısır Premier Ligi",
+    "en": "Egyptian Premier League",
+    "de": "Ägyptische Premier League",
+    "es": "Liga Premier de Egipto",
+    "fr": "Championnat d'Égypte",
+    "it": "Premier League egiziana",
+    "pt": "Liga Premier do Egito",
+    "ar": "الدوري المصري الممتاز"
+   },
+   "home": "Al Masry SC",
+   "away": "El Gouna FC",
+   "homeNames": {
+    "tr": "Al Masry SC",
+    "en": "Al Masry SC",
+    "de": "Al Masry SC",
+    "es": "Al Masry SC",
+    "fr": "Al Masry SC",
+    "it": "Al Masry SC",
+    "pt": "Al Masry SC",
+    "ar": "المصري"
+   },
+   "awayNames": {
+    "tr": "El Gouna FC",
+    "en": "El Gouna FC",
+    "de": "El Gouna FC",
+    "es": "El Gouna FC",
+    "fr": "El Gouna FC",
+    "it": "El Gouna FC",
+    "pt": "El Gouna FC",
+    "ar": "الجونة"
+   },
+   "kickoffUtc": "2026-12-23T15:00:00Z",
+   "broadcasts": {
+    "EG": [
+     "On Sport Plus"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
    ]
   },
   {
@@ -1077,6 +1133,10 @@
    "broadcasts": {
     "TR": [
      "A Spor"
+    ],
+    "AT": [
+     "Sportdigital+ App",
+     "Sportdigital.de"
     ]
    },
    "sources": [
@@ -1236,7 +1296,8 @@
    "kickoffUtc": "2026-12-23T16:00:00Z",
    "broadcasts": {
     "TR": [
-     "S Sport Plus"
+     "S Sport Plus",
+     "S Sport"
     ]
    },
    "sources": [
@@ -1330,7 +1391,7 @@
    "kickoffUtc": "2026-12-23T16:30:00Z",
    "broadcasts": {
     "TR": [
-     "Euroleague TV"
+     "TRT Spor Yıldız"
     ]
    },
    "sources": [
@@ -1377,7 +1438,7 @@
    "kickoffUtc": "2026-12-23T17:00:00Z",
    "broadcasts": {
     "TR": [
-     "Euroleague TV"
+     "tabii Spor 6"
     ]
    },
    "sources": [
@@ -1683,7 +1744,8 @@
    "kickoffUtc": "2026-12-23T18:00:00Z",
    "broadcasts": {
     "TR": [
-     "S Sport Plus"
+     "S Sport Plus",
+     "S Sport 2"
     ]
    },
    "sources": [
@@ -1735,6 +1797,152 @@
    },
    "sources": [
     "euroleague.net"
+   ]
+  },
+  {
+   "id": "football-20261223-smouha-sc-pyramids-fc",
+   "sport": "football",
+   "competitionId": "egypt_pl",
+   "tier": "regional",
+   "competition": {
+    "tr": "Mısır Premier Ligi",
+    "en": "Egyptian Premier League",
+    "de": "Ägyptische Premier League",
+    "es": "Liga Premier de Egipto",
+    "fr": "Championnat d'Égypte",
+    "it": "Premier League egiziana",
+    "pt": "Liga Premier do Egito",
+    "ar": "الدوري المصري الممتاز"
+   },
+   "home": "Smouha SC",
+   "away": "Pyramids FC",
+   "homeNames": {
+    "tr": "Smouha SC",
+    "en": "Smouha SC",
+    "de": "Smouha SC",
+    "es": "Smouha SC",
+    "fr": "Smouha SC",
+    "it": "Smouha SC",
+    "pt": "Smouha SC",
+    "ar": "سموحة"
+   },
+   "awayNames": {
+    "tr": "Pyramids FC",
+    "en": "Pyramids FC",
+    "de": "Pyramids FC",
+    "es": "Pyramids FC",
+    "fr": "Pyramids FC",
+    "it": "Pyramids FC",
+    "pt": "Pyramids FC",
+    "ar": "بيراميدز"
+   },
+   "kickoffUtc": "2026-12-23T18:00:00Z",
+   "broadcasts": {
+    "EG": [
+     "On Sport Max"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
+   ]
+  },
+  {
+   "id": "football-20261223-zamalek-sc-tala-ea-el-gaish",
+   "sport": "football",
+   "competitionId": "egypt_pl",
+   "tier": "regional",
+   "competition": {
+    "tr": "Mısır Premier Ligi",
+    "en": "Egyptian Premier League",
+    "de": "Ägyptische Premier League",
+    "es": "Liga Premier de Egipto",
+    "fr": "Championnat d'Égypte",
+    "it": "Premier League egiziana",
+    "pt": "Liga Premier do Egito",
+    "ar": "الدوري المصري الممتاز"
+   },
+   "home": "Zamalek SC",
+   "away": "Tala'ea El Gaish",
+   "homeNames": {
+    "tr": "Zamalek SC",
+    "en": "Zamalek SC",
+    "de": "Zamalek SC",
+    "es": "Zamalek SC",
+    "fr": "Zamalek SC",
+    "it": "Zamalek SC",
+    "pt": "Zamalek SC",
+    "ar": "الزمالك"
+   },
+   "awayNames": {
+    "tr": "Tala'ea El Gaish",
+    "en": "Tala'ea El Gaish",
+    "de": "Tala'ea El Gaish",
+    "es": "Tala'ea El Gaish",
+    "fr": "Tala'ea El Gaish",
+    "it": "Tala'ea El Gaish",
+    "pt": "Tala'ea El Gaish",
+    "ar": "الجيش"
+   },
+   "kickoffUtc": "2026-12-23T18:00:00Z",
+   "broadcasts": {
+    "EG": [
+     "On Sport"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
+   ]
+  },
+  {
+   "id": "football-20261223-olympiacos-aek-athens",
+   "sport": "football",
+   "competitionId": "greek_sl",
+   "tier": "regional",
+   "competition": {
+    "tr": "Yunanistan Süper Ligi",
+    "en": "Greek Super League",
+    "de": "Griechische Super League",
+    "es": "Superliga de Grecia",
+    "fr": "Super League grecque",
+    "it": "Super League greca",
+    "pt": "Superliga Grega",
+    "ar": "الدوري اليوناني",
+    "el": "Super League Ελλάδας"
+   },
+   "home": "Olympiacos",
+   "away": "AEK Athens",
+   "homeNames": {
+    "tr": "Olympiacos",
+    "en": "Olympiacos",
+    "de": "Olympiacos",
+    "es": "Olympiacos",
+    "fr": "Olympiacos",
+    "it": "Olympiacos",
+    "pt": "Olympiacos",
+    "ar": "أولمبياكوس"
+   },
+   "awayNames": {
+    "tr": "AEK Athens",
+    "en": "AEK Athens",
+    "de": "AEK Athens",
+    "es": "AEK Athens",
+    "fr": "AEK Athens",
+    "it": "AEK Athens",
+    "pt": "AEK Athens",
+    "ar": "أيك أثينا"
+   },
+   "kickoffUtc": "2026-12-23T18:00:00Z",
+   "broadcasts": {
+    "GR": [
+     "Cosmote Sport",
+     "Nova Sports"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
    ]
   },
   {
@@ -1918,7 +2126,8 @@
    "kickoffUtc": "2026-12-23T19:05:00Z",
    "broadcasts": {
     "TR": [
-     "S Sport Plus"
+     "S Sport Plus",
+     "S Sport"
     ]
    },
    "sources": [
