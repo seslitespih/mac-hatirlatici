@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-24T01:31:48.000Z",
+ "generated_at": "2026-12-24T11:04:53.000Z",
  "date": "2026-12-24",
  "model": "user-provided",
  "stats": {
-  "total": 20,
-  "withChannel": 20,
+  "total": 24,
+  "withChannel": 24,
   "bySport": {
    "basketball": 15,
-   "football": 5
+   "football": 9
   },
   "warnings": 0,
   "searches": 0
@@ -3954,6 +3954,54 @@
    ]
   },
   {
+   "id": "football-20261224-al-ittihad-alexandria-zed-fc",
+   "sport": "football",
+   "competitionId": "egypt_pl",
+   "tier": "regional",
+   "competition": {
+    "tr": "Mısır Premier Ligi",
+    "en": "Egyptian Premier League",
+    "de": "Ägyptische Premier League",
+    "es": "Liga Premier de Egipto",
+    "fr": "Championnat d'Égypte",
+    "it": "Premier League egiziana",
+    "pt": "Liga Premier do Egito",
+    "ar": "الدوري المصري الممتاز"
+   },
+   "home": "Al Ittihad Alexandria",
+   "away": "ZED FC",
+   "homeNames": {
+    "tr": "Al Ittihad Alexandria",
+    "en": "Al Ittihad Alexandria",
+    "de": "Al Ittihad Alexandria",
+    "es": "Al Ittihad Alexandria",
+    "fr": "Al Ittihad Alexandria",
+    "it": "Al Ittihad Alexandria",
+    "pt": "Al Ittihad Alexandria",
+    "ar": "الاتحاد"
+   },
+   "awayNames": {
+    "tr": "ZED FC",
+    "en": "ZED FC",
+    "de": "ZED FC",
+    "es": "ZED FC",
+    "fr": "ZED FC",
+    "it": "ZED FC",
+    "pt": "ZED FC",
+    "ar": "زد"
+   },
+   "kickoffUtc": "2026-12-24T15:00:00Z",
+   "broadcasts": {
+    "EG": [
+     "On Sport Plus"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
+   ]
+  },
+  {
    "id": "football-20261224-trabzonspor-sebat-genclik-spor",
    "sport": "football",
    "competitionId": "fm_151",
@@ -4085,6 +4133,151 @@
    },
    "sources": [
     "fotmob"
+   ]
+  },
+  {
+   "id": "football-20261224-raja-casablanca-wydad-casablanca",
+   "sport": "football",
+   "competitionId": "botola",
+   "tier": "regional",
+   "competition": {
+    "tr": "Fas Botola Pro",
+    "en": "Botola Pro",
+    "de": "Botola Pro",
+    "es": "Botola Pro",
+    "fr": "Botola Pro",
+    "it": "Botola Pro",
+    "pt": "Botola Pro",
+    "ar": "البطولة الاحترافية"
+   },
+   "home": "Raja Casablanca",
+   "away": "Wydad Casablanca",
+   "homeNames": {
+    "tr": "Raja Casablanca",
+    "en": "Raja Casablanca",
+    "de": "Raja Casablanca",
+    "es": "Raja Casablanca",
+    "fr": "Raja Casablanca",
+    "it": "Raja Casablanca",
+    "pt": "Raja Casablanca",
+    "ar": "الرجاء البيضاوي"
+   },
+   "awayNames": {
+    "tr": "Wydad Casablanca",
+    "en": "Wydad Casablanca",
+    "de": "Wydad Casablanca",
+    "es": "Wydad Casablanca",
+    "fr": "Wydad Casablanca",
+    "it": "Wydad Casablanca",
+    "pt": "Wydad Casablanca",
+    "ar": "الوداد الرياضي"
+   },
+   "kickoffUtc": "2026-12-24T18:00:00Z",
+   "broadcasts": {
+    "MA": [
+     "SNRT Live",
+     "Arryadia"
+    ]
+   },
+   "sources": [
+    "fotmob",
+    "kooora"
+   ]
+  },
+  {
+   "id": "football-20261224-ceramica-cleopatra-al-ahly-sc",
+   "sport": "football",
+   "competitionId": "egypt_pl",
+   "tier": "regional",
+   "competition": {
+    "tr": "Mısır Premier Ligi",
+    "en": "Egyptian Premier League",
+    "de": "Ägyptische Premier League",
+    "es": "Liga Premier de Egipto",
+    "fr": "Championnat d'Égypte",
+    "it": "Premier League egiziana",
+    "pt": "Liga Premier do Egito",
+    "ar": "الدوري المصري الممتاز"
+   },
+   "home": "Ceramica Cleopatra",
+   "away": "Al Ahly SC",
+   "homeNames": {
+    "tr": "Ceramica Cleopatra",
+    "en": "Ceramica Cleopatra",
+    "de": "Ceramica Cleopatra",
+    "es": "Ceramica Cleopatra",
+    "fr": "Ceramica Cleopatra",
+    "it": "Ceramica Cleopatra",
+    "pt": "Ceramica Cleopatra",
+    "ar": "سيراميكا كليوباترا"
+   },
+   "awayNames": {
+    "tr": "Al Ahly SC",
+    "en": "Al Ahly SC",
+    "de": "Al Ahly SC",
+    "es": "Al Ahly SC",
+    "fr": "Al Ahly SC",
+    "it": "Al Ahly SC",
+    "pt": "Al Ahly SC",
+    "ar": "الأهلي"
+   },
+   "kickoffUtc": "2026-12-24T18:00:00Z",
+   "broadcasts": {
+    "EG": [
+     "On Sport"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
+   ]
+  },
+  {
+   "id": "football-20261224-suez-petrojet-modern-sport-fc",
+   "sport": "football",
+   "competitionId": "egypt_pl",
+   "tier": "regional",
+   "competition": {
+    "tr": "Mısır Premier Ligi",
+    "en": "Egyptian Premier League",
+    "de": "Ägyptische Premier League",
+    "es": "Liga Premier de Egipto",
+    "fr": "Championnat d'Égypte",
+    "it": "Premier League egiziana",
+    "pt": "Liga Premier do Egito",
+    "ar": "الدوري المصري الممتاز"
+   },
+   "home": "Suez Petrojet",
+   "away": "Modern Sport FC",
+   "homeNames": {
+    "tr": "Suez Petrojet",
+    "en": "Suez Petrojet",
+    "de": "Suez Petrojet",
+    "es": "Suez Petrojet",
+    "fr": "Suez Petrojet",
+    "it": "Suez Petrojet",
+    "pt": "Suez Petrojet",
+    "ar": "السويس بتروجيت"
+   },
+   "awayNames": {
+    "tr": "Modern Sport FC",
+    "en": "Modern Sport FC",
+    "de": "Modern Sport FC",
+    "es": "Modern Sport FC",
+    "fr": "Modern Sport FC",
+    "it": "Modern Sport FC",
+    "pt": "Modern Sport FC",
+    "ar": "مودرن سبورت"
+   },
+   "kickoffUtc": "2026-12-24T18:00:00Z",
+   "broadcasts": {
+    "EG": [
+     "On Sport Max"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
    ]
   }
  ]
