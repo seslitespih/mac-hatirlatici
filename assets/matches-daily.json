@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-27T00:53:56.000Z",
+ "generated_at": "2026-12-27T10:51:29.000Z",
  "date": "2026-12-27",
  "model": "user-provided",
  "stats": {
-  "total": 50,
-  "withChannel": 50,
+  "total": 53,
+  "withChannel": 53,
   "bySport": {
    "basketball": 23,
-   "football": 27
+   "football": 30
   },
   "warnings": 0,
   "searches": 0
@@ -1558,6 +1558,9 @@
     ],
     "ZA": [
      "ESPN Africa"
+    ],
+    "BR": [
+     "Canal GoLBrasil YouTube"
     ]
    },
    "sources": [
@@ -1935,6 +1938,14 @@
     "GT": [
      "FOX Sports",
      "TNT Sports"
+    ],
+    "KW": [
+     "beIN Sports MENA 1",
+     "TOD TV"
+    ],
+    "BH": [
+     "beIN Sports MENA 1",
+     "TOD TV"
     ]
    },
    "sources": [
@@ -2638,6 +2649,101 @@
    ]
   },
   {
+   "id": "football-20261227-al-sharkeyah-enppi-national-bank",
+   "sport": "football",
+   "competitionId": "egypt_pl",
+   "tier": "regional",
+   "competition": {
+    "tr": "Mısır Premier Ligi",
+    "en": "Egyptian Premier League",
+    "de": "Ägyptische Premier League",
+    "es": "Liga Premier de Egipto",
+    "fr": "Championnat d'Égypte",
+    "it": "Premier League egiziana",
+    "pt": "Liga Premier do Egito",
+    "ar": "الدوري المصري الممتاز"
+   },
+   "home": "Al Sharkeyah-ENPPI",
+   "away": "National Bank",
+   "homeNames": {
+    "tr": "Al Sharkeyah-ENPPI",
+    "en": "Al Sharkeyah-ENPPI",
+    "de": "Al Sharkeyah-ENPPI",
+    "es": "Al Sharkeyah-ENPPI",
+    "fr": "Al Sharkeyah-ENPPI",
+    "it": "Al Sharkeyah-ENPPI",
+    "pt": "Al Sharkeyah-ENPPI",
+    "ar": "الشرقية إنبي"
+   },
+   "awayNames": {
+    "tr": "National Bank",
+    "en": "National Bank",
+    "de": "National Bank",
+    "es": "National Bank",
+    "fr": "National Bank",
+    "it": "National Bank",
+    "pt": "National Bank",
+    "ar": "البنك الأهلي"
+   },
+   "kickoffUtc": "2026-12-27T15:00:00Z",
+   "broadcasts": {
+    "EG": [
+     "On Sport"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
+   ]
+  },
+  {
+   "id": "football-20261227-galatasaray-fenerbahce",
+   "sport": "football",
+   "competitionId": "turkiye_kupasi",
+   "tier": "regional",
+   "competition": {
+    "tr": "Ziraat Türkiye Kupası",
+    "en": "Turkish Cup",
+    "de": "Türkischer Pokal",
+    "es": "Copa de Turquía",
+    "fr": "Coupe de Turquie",
+    "it": "Coppa di Turchia",
+    "pt": "Taça da Turquia",
+    "ar": "كأس تركيا"
+   },
+   "home": "Galatasaray",
+   "away": "Fenerbahce",
+   "homeNames": {
+    "tr": "Galatasaray ÇF",
+    "en": "Galatasaray",
+    "de": "Galatasaray",
+    "es": "Galatasaray",
+    "fr": "Galatasaray",
+    "it": "Galatasaray",
+    "pt": "Galatasaray",
+    "ar": "غلطة سراي"
+   },
+   "awayNames": {
+    "tr": "Fenerbahçe Tarfin",
+    "en": "Fenerbahçe",
+    "de": "Fenerbahçe",
+    "es": "Fenerbahçe",
+    "fr": "Fenerbahçe",
+    "it": "Fenerbahçe",
+    "pt": "Fenerbahçe",
+    "ar": "فنربخشة"
+   },
+   "kickoffUtc": "2026-12-27T15:00:00Z",
+   "broadcasts": {
+    "TR": [
+     "HT Spor"
+    ]
+   },
+   "sources": [
+    "sporekrani.com"
+   ]
+  },
+  {
    "id": "football-20261227-santa-clara-estrela",
    "sport": "football",
    "competitionId": "primeira",
@@ -2821,6 +2927,59 @@
     "PY": [
      "ESPN 3",
      "Disney+ Premium"
+    ],
+    "MA": [
+     "beIN Sports MENA 2",
+     "TOD TV"
+    ],
+    "SA": [
+     "beIN Sports MENA 2",
+     "TOD TV"
+    ],
+    "QA": [
+     "beIN Sports MENA 2",
+     "ALKASS Five",
+     "TOD TV"
+    ],
+    "AE": [
+     "beIN Sports MENA 2",
+     "TOD TV"
+    ],
+    "EG": [
+     "beIN Sports MENA 2",
+     "TOD TV"
+    ],
+    "DZ": [
+     "beIN Sports MENA 2",
+     "TOD TV"
+    ],
+    "TN": [
+     "beIN Sports MENA 2",
+     "TOD TV"
+    ],
+    "IQ": [
+     "beIN Sports MENA 2",
+     "TOD TV"
+    ],
+    "JO": [
+     "beIN Sports MENA 2",
+     "TOD TV"
+    ],
+    "OM": [
+     "beIN Sports MENA 2",
+     "TOD TV"
+    ],
+    "LY": [
+     "beIN Sports MENA 2",
+     "TOD TV"
+    ],
+    "KW": [
+     "beIN Sports MENA 2",
+     "TOD TV"
+    ],
+    "BH": [
+     "beIN Sports MENA 2",
+     "TOD TV"
     ]
    },
    "sources": [
@@ -3201,6 +3360,14 @@
     "GT": [
      "FOX Sports",
      "TNT Sports"
+    ],
+    "KW": [
+     "beIN Sports MENA 1",
+     "TOD TV"
+    ],
+    "BH": [
+     "beIN Sports MENA 1",
+     "TOD TV"
     ]
    },
    "sources": [
@@ -3445,6 +3612,55 @@
    },
    "sources": [
     "sporekrani.com"
+   ]
+  },
+  {
+   "id": "football-20261227-pyramids-fc-zamalek-sc",
+   "sport": "football",
+   "competitionId": "egypt_pl",
+   "tier": "regional",
+   "competition": {
+    "tr": "Mısır Premier Ligi",
+    "en": "Egyptian Premier League",
+    "de": "Ägyptische Premier League",
+    "es": "Liga Premier de Egipto",
+    "fr": "Championnat d'Égypte",
+    "it": "Premier League egiziana",
+    "pt": "Liga Premier do Egito",
+    "ar": "الدوري المصري الممتاز"
+   },
+   "home": "Pyramids FC",
+   "away": "Zamalek SC",
+   "homeNames": {
+    "tr": "Pyramids FC",
+    "en": "Pyramids FC",
+    "de": "Pyramids FC",
+    "es": "Pyramids FC",
+    "fr": "Pyramids FC",
+    "it": "Pyramids FC",
+    "pt": "Pyramids FC",
+    "ar": "بيراميدز"
+   },
+   "awayNames": {
+    "tr": "Zamalek SC",
+    "en": "Zamalek SC",
+    "de": "Zamalek SC",
+    "es": "Zamalek SC",
+    "fr": "Zamalek SC",
+    "it": "Zamalek SC",
+    "pt": "Zamalek SC",
+    "ar": "الزمالك"
+   },
+   "kickoffUtc": "2026-12-27T18:00:00Z",
+   "broadcasts": {
+    "EG": [
+     "On Sport",
+     "On Sport Max"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
    ]
   },
   {
@@ -3821,6 +4037,14 @@
     "GT": [
      "FOX Sports",
      "TNT Sports"
+    ],
+    "KW": [
+     "beIN Sports MENA 1",
+     "TOD TV"
+    ],
+    "BH": [
+     "beIN Sports MENA 1",
+     "TOD TV"
     ]
    },
    "sources": [
