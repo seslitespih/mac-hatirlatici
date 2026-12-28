@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-28T01:17:25.000Z",
+ "generated_at": "2026-12-28T12:42:10.000Z",
  "date": "2026-12-28",
  "model": "user-provided",
  "stats": {
-  "total": 18,
-  "withChannel": 18,
+  "total": 23,
+  "withChannel": 23,
   "bySport": {
    "basketball": 15,
-   "football": 3
+   "football": 8
   },
   "warnings": 0,
   "searches": 0
@@ -2779,6 +2779,149 @@
    ]
   },
   {
+   "id": "football-20261228-al-mokawloon-al-arab-abo-qir-semad",
+   "sport": "football",
+   "competitionId": "egypt_pl",
+   "tier": "regional",
+   "competition": {
+    "tr": "Mısır Premier Ligi",
+    "en": "Egyptian Premier League",
+    "de": "Ägyptische Premier League",
+    "es": "Liga Premier de Egipto",
+    "fr": "Championnat d'Égypte",
+    "it": "Premier League egiziana",
+    "pt": "Liga Premier do Egito",
+    "ar": "الدوري المصري الممتاز"
+   },
+   "home": "Al Mokawloon Al Arab",
+   "away": "Abo Qir Semad",
+   "homeNames": {
+    "tr": "Al Mokawloon Al Arab",
+    "en": "Al Mokawloon Al Arab",
+    "de": "Al Mokawloon Al Arab",
+    "es": "Al Mokawloon Al Arab",
+    "fr": "Al Mokawloon Al Arab",
+    "it": "Al Mokawloon Al Arab",
+    "pt": "Al Mokawloon Al Arab",
+    "ar": "المقاولون العرب"
+   },
+   "awayNames": {
+    "tr": "Abo Qir Semad",
+    "en": "Abo Qir Semad",
+    "de": "Abo Qir Semad",
+    "es": "Abo Qir Semad",
+    "fr": "Abo Qir Semad",
+    "it": "Abo Qir Semad",
+    "pt": "Abo Qir Semad",
+    "ar": "أبو قير للأسمدة"
+   },
+   "kickoffUtc": "2026-12-28T15:00:00Z",
+   "broadcasts": {
+    "EG": [
+     "On Sport"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
+   ]
+  },
+  {
+   "id": "football-20261228-el-gouna-fc-ghazl-al-mahalla",
+   "sport": "football",
+   "competitionId": "egypt_pl",
+   "tier": "regional",
+   "competition": {
+    "tr": "Mısır Premier Ligi",
+    "en": "Egyptian Premier League",
+    "de": "Ägyptische Premier League",
+    "es": "Liga Premier de Egipto",
+    "fr": "Championnat d'Égypte",
+    "it": "Premier League egiziana",
+    "pt": "Liga Premier do Egito",
+    "ar": "الدوري المصري الممتاز"
+   },
+   "home": "El Gouna FC",
+   "away": "Ghazl Al Mahalla",
+   "homeNames": {
+    "tr": "El Gouna FC",
+    "en": "El Gouna FC",
+    "de": "El Gouna FC",
+    "es": "El Gouna FC",
+    "fr": "El Gouna FC",
+    "it": "El Gouna FC",
+    "pt": "El Gouna FC",
+    "ar": "الجونة"
+   },
+   "awayNames": {
+    "tr": "Ghazl Al Mahalla",
+    "en": "Ghazl Al Mahalla",
+    "de": "Ghazl Al Mahalla",
+    "es": "Ghazl Al Mahalla",
+    "fr": "Ghazl Al Mahalla",
+    "it": "Ghazl Al Mahalla",
+    "pt": "Ghazl Al Mahalla",
+    "ar": "غزل المحلة"
+   },
+   "kickoffUtc": "2026-12-28T15:00:00Z",
+   "broadcasts": {
+    "EG": [
+     "On Sport Plus"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
+   ]
+  },
+  {
+   "id": "football-20261228-galatasaray-fenerbahce",
+   "sport": "football",
+   "competitionId": "turkiye_kupasi",
+   "tier": "regional",
+   "competition": {
+    "tr": "Ziraat Türkiye Kupası",
+    "en": "Turkish Cup",
+    "de": "Türkischer Pokal",
+    "es": "Copa de Turquía",
+    "fr": "Coupe de Turquie",
+    "it": "Coppa di Turchia",
+    "pt": "Taça da Turquia",
+    "ar": "كأس تركيا"
+   },
+   "home": "Galatasaray",
+   "away": "Fenerbahce",
+   "homeNames": {
+    "tr": "Galatasaray ÇF",
+    "en": "Galatasaray",
+    "de": "Galatasaray",
+    "es": "Galatasaray",
+    "fr": "Galatasaray",
+    "it": "Galatasaray",
+    "pt": "Galatasaray",
+    "ar": "غلطة سراي"
+   },
+   "awayNames": {
+    "tr": "Fenerbahçe Tarfin",
+    "en": "Fenerbahçe",
+    "de": "Fenerbahçe",
+    "es": "Fenerbahçe",
+    "fr": "Fenerbahçe",
+    "it": "Fenerbahçe",
+    "pt": "Fenerbahçe",
+    "ar": "فنربخشة"
+   },
+   "kickoffUtc": "2026-12-28T15:00:00Z",
+   "broadcasts": {
+    "TR": [
+     "HT Spor"
+    ]
+   },
+   "sources": [
+    "sporekrani.com"
+   ]
+  },
+  {
    "id": "basketball-20261228-bursaspor-petkimspor",
    "sport": "basketball",
    "competitionId": "bsl",
@@ -2952,10 +3095,145 @@
      "DSports",
      "DGO",
      "Paramount+"
+    ],
+    "SA": [
+     "beIN Sports MAX 4"
+    ],
+    "QA": [
+     "beIN Sports MAX 4"
+    ],
+    "AE": [
+     "beIN Sports MAX 4"
+    ],
+    "EG": [
+     "beIN Sports MAX 4"
+    ],
+    "MA": [
+     "beIN Sports MAX 4"
+    ],
+    "DZ": [
+     "beIN Sports MAX 4"
+    ],
+    "TN": [
+     "beIN Sports MAX 4"
+    ],
+    "IQ": [
+     "beIN Sports MAX 4"
+    ],
+    "JO": [
+     "beIN Sports MAX 4"
+    ],
+    "OM": [
+     "beIN Sports MAX 4"
+    ],
+    "LY": [
+     "beIN Sports MAX 4"
+    ],
+    "KW": [
+     "beIN Sports MAX 4"
+    ],
+    "BH": [
+     "beIN Sports MAX 4"
     ]
    },
    "sources": [
     "fotmob"
+   ]
+  },
+  {
+   "id": "football-20261228-al-ahly-sc-al-ittihad-alexandria",
+   "sport": "football",
+   "competitionId": "egypt_pl",
+   "tier": "regional",
+   "competition": {
+    "tr": "Mısır Premier Ligi",
+    "en": "Egyptian Premier League",
+    "de": "Ägyptische Premier League",
+    "es": "Liga Premier de Egipto",
+    "fr": "Championnat d'Égypte",
+    "it": "Premier League egiziana",
+    "pt": "Liga Premier do Egito",
+    "ar": "الدوري المصري الممتاز"
+   },
+   "home": "Al Ahly SC",
+   "away": "Al Ittihad Alexandria",
+   "homeNames": {
+    "tr": "Al Ahly SC",
+    "en": "Al Ahly SC",
+    "de": "Al Ahly SC",
+    "es": "Al Ahly SC",
+    "fr": "Al Ahly SC",
+    "it": "Al Ahly SC",
+    "pt": "Al Ahly SC",
+    "ar": "الأهلي"
+   },
+   "awayNames": {
+    "tr": "Al Ittihad Alexandria",
+    "en": "Al Ittihad Alexandria",
+    "de": "Al Ittihad Alexandria",
+    "es": "Al Ittihad Alexandria",
+    "fr": "Al Ittihad Alexandria",
+    "it": "Al Ittihad Alexandria",
+    "pt": "Al Ittihad Alexandria",
+    "ar": "الاتحاد"
+   },
+   "kickoffUtc": "2026-12-28T18:00:00Z",
+   "broadcasts": {
+    "EG": [
+     "On Sport"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
+   ]
+  },
+  {
+   "id": "football-20261228-olympic-el-qanah-fc-suez-petrojet",
+   "sport": "football",
+   "competitionId": "egypt_pl",
+   "tier": "regional",
+   "competition": {
+    "tr": "Mısır Premier Ligi",
+    "en": "Egyptian Premier League",
+    "de": "Ägyptische Premier League",
+    "es": "Liga Premier de Egipto",
+    "fr": "Championnat d'Égypte",
+    "it": "Premier League egiziana",
+    "pt": "Liga Premier do Egito",
+    "ar": "الدوري المصري الممتاز"
+   },
+   "home": "Olympic El Qanah FC",
+   "away": "Suez Petrojet",
+   "homeNames": {
+    "tr": "Olympic El Qanah FC",
+    "en": "Olympic El Qanah FC",
+    "de": "Olympic El Qanah FC",
+    "es": "Olympic El Qanah FC",
+    "fr": "Olympic El Qanah FC",
+    "it": "Olympic El Qanah FC",
+    "pt": "Olympic El Qanah FC",
+    "ar": "القناة"
+   },
+   "awayNames": {
+    "tr": "Suez Petrojet",
+    "en": "Suez Petrojet",
+    "de": "Suez Petrojet",
+    "es": "Suez Petrojet",
+    "fr": "Suez Petrojet",
+    "it": "Suez Petrojet",
+    "pt": "Suez Petrojet",
+    "ar": "السويس بتروجيت"
+   },
+   "kickoffUtc": "2026-12-28T18:00:00Z",
+   "broadcasts": {
+    "EG": [
+     "On Sport Plus"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
    ]
   },
   {
