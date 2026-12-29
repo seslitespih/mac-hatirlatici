@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-29T03:44:50.000Z",
+ "generated_at": "2026-12-29T11:52:34.000Z",
  "date": "2026-12-29",
  "model": "user-provided",
  "stats": {
-  "total": 53,
-  "withChannel": 53,
+  "total": 59,
+  "withChannel": 59,
   "bySport": {
    "basketball": 23,
-   "football": 30
+   "football": 36
   },
   "warnings": 0,
   "searches": 0
@@ -1021,6 +1021,102 @@
    ]
   },
   {
+   "id": "football-20261229-tala-ea-el-gaish-ceramica-cleopatra",
+   "sport": "football",
+   "competitionId": "egypt_pl",
+   "tier": "regional",
+   "competition": {
+    "tr": "Mısır Premier Ligi",
+    "en": "Egyptian Premier League",
+    "de": "Ägyptische Premier League",
+    "es": "Liga Premier de Egipto",
+    "fr": "Championnat d'Égypte",
+    "it": "Premier League egiziana",
+    "pt": "Liga Premier do Egito",
+    "ar": "الدوري المصري الممتاز"
+   },
+   "home": "Tala'ea El Gaish",
+   "away": "Ceramica Cleopatra",
+   "homeNames": {
+    "tr": "Tala'ea El Gaish",
+    "en": "Tala'ea El Gaish",
+    "de": "Tala'ea El Gaish",
+    "es": "Tala'ea El Gaish",
+    "fr": "Tala'ea El Gaish",
+    "it": "Tala'ea El Gaish",
+    "pt": "Tala'ea El Gaish",
+    "ar": "الجيش"
+   },
+   "awayNames": {
+    "tr": "Ceramica Cleopatra",
+    "en": "Ceramica Cleopatra",
+    "de": "Ceramica Cleopatra",
+    "es": "Ceramica Cleopatra",
+    "fr": "Ceramica Cleopatra",
+    "it": "Ceramica Cleopatra",
+    "pt": "Ceramica Cleopatra",
+    "ar": "سيراميكا كليوباترا"
+   },
+   "kickoffUtc": "2026-12-29T15:00:00Z",
+   "broadcasts": {
+    "EG": [
+     "On Sport Max"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
+   ]
+  },
+  {
+   "id": "football-20261229-wadi-degla-fc-asyut-petroleum",
+   "sport": "football",
+   "competitionId": "egypt_pl",
+   "tier": "regional",
+   "competition": {
+    "tr": "Mısır Premier Ligi",
+    "en": "Egyptian Premier League",
+    "de": "Ägyptische Premier League",
+    "es": "Liga Premier de Egipto",
+    "fr": "Championnat d'Égypte",
+    "it": "Premier League egiziana",
+    "pt": "Liga Premier do Egito",
+    "ar": "الدوري المصري الممتاز"
+   },
+   "home": "Wadi Degla FC",
+   "away": "Asyut Petroleum",
+   "homeNames": {
+    "tr": "Wadi Degla FC",
+    "en": "Wadi Degla FC",
+    "de": "Wadi Degla FC",
+    "es": "Wadi Degla FC",
+    "fr": "Wadi Degla FC",
+    "it": "Wadi Degla FC",
+    "pt": "Wadi Degla FC",
+    "ar": "وادي دجلة"
+   },
+   "awayNames": {
+    "tr": "Asyut Petroleum",
+    "en": "Asyut Petroleum",
+    "de": "Asyut Petroleum",
+    "es": "Asyut Petroleum",
+    "fr": "Asyut Petroleum",
+    "it": "Asyut Petroleum",
+    "pt": "Asyut Petroleum",
+    "ar": "بترول أسيوط"
+   },
+   "kickoffUtc": "2026-12-29T15:00:00Z",
+   "broadcasts": {
+    "EG": [
+     "On Sport"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
+   ]
+  },
+  {
    "id": "basketball-20261229-turk-telekom-london-lions",
    "sport": "basketball",
    "competitionId": "eurocup",
@@ -1065,6 +1161,54 @@
    },
    "sources": [
     "euroleague.net"
+   ]
+  },
+  {
+   "id": "football-20261229-cr-temouchent-usm-alger",
+   "sport": "football",
+   "competitionId": "alg_l1",
+   "tier": "regional",
+   "competition": {
+    "tr": "Cezayir Ligue 1",
+    "en": "Algerian Ligue 1",
+    "de": "Algerische Ligue 1",
+    "es": "Liga de Argelia",
+    "fr": "Ligue 1 Mobilis",
+    "it": "Ligue 1 algerina",
+    "pt": "Liga Argelina",
+    "ar": "الرابطة الجزائرية المحترفة الأولى"
+   },
+   "home": "CR Temouchent",
+   "away": "USM Alger",
+   "homeNames": {
+    "tr": "CR Temouchent",
+    "en": "CR Temouchent",
+    "de": "CR Temouchent",
+    "es": "CR Temouchent",
+    "fr": "CR Temouchent",
+    "it": "CR Temouchent",
+    "pt": "CR Temouchent",
+    "ar": "CR Temouchent"
+   },
+   "awayNames": {
+    "tr": "USM Alger",
+    "en": "USM Alger",
+    "de": "USM Alger",
+    "es": "USM Alger",
+    "fr": "USM Alger",
+    "it": "USM Alger",
+    "pt": "USM Alger",
+    "ar": "اتحاد العاصمة"
+   },
+   "kickoffUtc": "2026-12-29T16:45:00Z",
+   "broadcasts": {
+    "DZ": [
+     "ENTV"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
    ]
   },
   {
@@ -1246,6 +1390,54 @@
     "PY": [
      "ESPN 5",
      "Disney+ Premium"
+    ],
+    "SA": [
+     "beIN Sports MENA 5",
+     "TOD TV"
+    ],
+    "QA": [
+     "beIN Sports MENA 5",
+     "TOD TV"
+    ],
+    "AE": [
+     "beIN Sports MENA 5",
+     "TOD TV"
+    ],
+    "EG": [
+     "beIN Sports MENA 5",
+     "TOD TV"
+    ],
+    "DZ": [
+     "beIN Sports MENA 5",
+     "TOD TV"
+    ],
+    "TN": [
+     "beIN Sports MENA 5",
+     "TOD TV"
+    ],
+    "IQ": [
+     "beIN Sports MENA 5",
+     "TOD TV"
+    ],
+    "JO": [
+     "beIN Sports MENA 5",
+     "TOD TV"
+    ],
+    "OM": [
+     "beIN Sports MENA 5",
+     "TOD TV"
+    ],
+    "LY": [
+     "beIN Sports MENA 5",
+     "TOD TV"
+    ],
+    "KW": [
+     "beIN Sports MENA 5",
+     "TOD TV"
+    ],
+    "BH": [
+     "beIN Sports MENA 5",
+     "TOD TV"
     ]
    },
    "sources": [
@@ -1345,6 +1537,102 @@
    },
    "sources": [
     "euroleague.net"
+   ]
+  },
+  {
+   "id": "football-20261229-modern-sport-fc-al-masry-sc",
+   "sport": "football",
+   "competitionId": "egypt_pl",
+   "tier": "regional",
+   "competition": {
+    "tr": "Mısır Premier Ligi",
+    "en": "Egyptian Premier League",
+    "de": "Ägyptische Premier League",
+    "es": "Liga Premier de Egipto",
+    "fr": "Championnat d'Égypte",
+    "it": "Premier League egiziana",
+    "pt": "Liga Premier do Egito",
+    "ar": "الدوري المصري الممتاز"
+   },
+   "home": "Modern Sport FC",
+   "away": "Al Masry SC",
+   "homeNames": {
+    "tr": "Modern Sport FC",
+    "en": "Modern Sport FC",
+    "de": "Modern Sport FC",
+    "es": "Modern Sport FC",
+    "fr": "Modern Sport FC",
+    "it": "Modern Sport FC",
+    "pt": "Modern Sport FC",
+    "ar": "مودرن سبورت"
+   },
+   "awayNames": {
+    "tr": "Al Masry SC",
+    "en": "Al Masry SC",
+    "de": "Al Masry SC",
+    "es": "Al Masry SC",
+    "fr": "Al Masry SC",
+    "it": "Al Masry SC",
+    "pt": "Al Masry SC",
+    "ar": "المصري"
+   },
+   "kickoffUtc": "2026-12-29T18:00:00Z",
+   "broadcasts": {
+    "EG": [
+     "On Sport"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
+   ]
+  },
+  {
+   "id": "football-20261229-zed-fc-smouha-sc",
+   "sport": "football",
+   "competitionId": "egypt_pl",
+   "tier": "regional",
+   "competition": {
+    "tr": "Mısır Premier Ligi",
+    "en": "Egyptian Premier League",
+    "de": "Ägyptische Premier League",
+    "es": "Liga Premier de Egipto",
+    "fr": "Championnat d'Égypte",
+    "it": "Premier League egiziana",
+    "pt": "Liga Premier do Egito",
+    "ar": "الدوري المصري الممتاز"
+   },
+   "home": "ZED FC",
+   "away": "Smouha SC",
+   "homeNames": {
+    "tr": "ZED FC",
+    "en": "ZED FC",
+    "de": "ZED FC",
+    "es": "ZED FC",
+    "fr": "ZED FC",
+    "it": "ZED FC",
+    "pt": "ZED FC",
+    "ar": "زد"
+   },
+   "awayNames": {
+    "tr": "Smouha SC",
+    "en": "Smouha SC",
+    "de": "Smouha SC",
+    "es": "Smouha SC",
+    "fr": "Smouha SC",
+    "it": "Smouha SC",
+    "pt": "Smouha SC",
+    "ar": "سموحة"
+   },
+   "kickoffUtc": "2026-12-29T18:00:00Z",
+   "broadcasts": {
+    "EG": [
+     "On Sport Max"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
    ]
   },
   {
@@ -1641,6 +1929,54 @@
    ]
   },
   {
+   "id": "football-20261229-mc-alger-js-saoura",
+   "sport": "football",
+   "competitionId": "alg_l1",
+   "tier": "regional",
+   "competition": {
+    "tr": "Cezayir Ligue 1",
+    "en": "Algerian Ligue 1",
+    "de": "Algerische Ligue 1",
+    "es": "Liga de Argelia",
+    "fr": "Ligue 1 Mobilis",
+    "it": "Ligue 1 algerina",
+    "pt": "Liga Argelina",
+    "ar": "الرابطة الجزائرية المحترفة الأولى"
+   },
+   "home": "MC Alger",
+   "away": "JS Saoura",
+   "homeNames": {
+    "tr": "MC Alger",
+    "en": "MC Alger",
+    "de": "MC Alger",
+    "es": "MC Alger",
+    "fr": "MC Alger",
+    "it": "MC Alger",
+    "pt": "MC Alger",
+    "ar": "مولودية الجزائر"
+   },
+   "awayNames": {
+    "tr": "JS Saoura",
+    "en": "JS Saoura",
+    "de": "JS Saoura",
+    "es": "JS Saoura",
+    "fr": "JS Saoura",
+    "it": "JS Saoura",
+    "pt": "JS Saoura",
+    "ar": "شبيبة الساورة"
+   },
+   "kickoffUtc": "2026-12-29T19:00:00Z",
+   "broadcasts": {
+    "DZ": [
+     "ENTV"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
+   ]
+  },
+  {
    "id": "football-20261229-hull-city-leeds-united",
    "sport": "football",
    "competitionId": "premier",
@@ -1844,6 +2180,12 @@
     "GT": [
      "FOX Sports",
      "TNT Sports"
+    ],
+    "KW": [
+     "beIN Sports MENA 3"
+    ],
+    "BH": [
+     "beIN Sports MENA 3"
     ]
    },
    "sources": [
@@ -2067,6 +2409,14 @@
     "GT": [
      "FOX Sports",
      "TNT Sports"
+    ],
+    "KW": [
+     "beIN Sports MENA 2",
+     "TOD TV"
+    ],
+    "BH": [
+     "beIN Sports MENA 2",
+     "TOD TV"
     ]
    },
    "sources": [
@@ -3649,6 +3999,14 @@
     "GT": [
      "FOX Sports",
      "TNT Sports"
+    ],
+    "KW": [
+     "beIN Sports MENA 1",
+     "TOD TV"
+    ],
+    "BH": [
+     "beIN Sports MENA 1",
+     "TOD TV"
     ]
    },
    "sources": [
@@ -3784,6 +4142,54 @@
     "PY": [
      "ESPN 5",
      "Disney+ Premium"
+    ],
+    "SA": [
+     "beIN Sports MENA 5",
+     "TOD TV"
+    ],
+    "QA": [
+     "beIN Sports MENA 5",
+     "TOD TV"
+    ],
+    "AE": [
+     "beIN Sports MENA 5",
+     "TOD TV"
+    ],
+    "EG": [
+     "beIN Sports MENA 5",
+     "TOD TV"
+    ],
+    "DZ": [
+     "beIN Sports MENA 5",
+     "TOD TV"
+    ],
+    "TN": [
+     "beIN Sports MENA 5",
+     "TOD TV"
+    ],
+    "IQ": [
+     "beIN Sports MENA 5",
+     "TOD TV"
+    ],
+    "JO": [
+     "beIN Sports MENA 5",
+     "TOD TV"
+    ],
+    "OM": [
+     "beIN Sports MENA 5",
+     "TOD TV"
+    ],
+    "LY": [
+     "beIN Sports MENA 5",
+     "TOD TV"
+    ],
+    "KW": [
+     "beIN Sports MENA 5",
+     "TOD TV"
+    ],
+    "BH": [
+     "beIN Sports MENA 5",
+     "TOD TV"
     ]
    },
    "sources": [
