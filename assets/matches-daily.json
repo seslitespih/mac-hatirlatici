@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-30T01:54:19.000Z",
+ "generated_at": "2026-12-30T11:27:57.000Z",
  "date": "2026-12-30",
  "model": "user-provided",
  "stats": {
-  "total": 48,
-  "withChannel": 48,
+  "total": 50,
+  "withChannel": 50,
   "bySport": {
    "basketball": 32,
-   "football": 16
+   "football": 18
   },
   "warnings": 0,
   "searches": 0
@@ -3222,6 +3222,54 @@
    ]
   },
   {
+   "id": "football-20261230-cr-belouizdad-cs-constantine",
+   "sport": "football",
+   "competitionId": "alg_l1",
+   "tier": "regional",
+   "competition": {
+    "tr": "Cezayir Ligue 1",
+    "en": "Algerian Ligue 1",
+    "de": "Algerische Ligue 1",
+    "es": "Liga de Argelia",
+    "fr": "Ligue 1 Mobilis",
+    "it": "Ligue 1 algerina",
+    "pt": "Liga Argelina",
+    "ar": "الرابطة الجزائرية المحترفة الأولى"
+   },
+   "home": "CR Belouizdad",
+   "away": "CS Constantine",
+   "homeNames": {
+    "tr": "CR Belouizdad",
+    "en": "CR Belouizdad",
+    "de": "CR Belouizdad",
+    "es": "CR Belouizdad",
+    "fr": "CR Belouizdad",
+    "it": "CR Belouizdad",
+    "pt": "CR Belouizdad",
+    "ar": "شباب بلوزداد"
+   },
+   "awayNames": {
+    "tr": "CS Constantine",
+    "en": "CS Constantine",
+    "de": "CS Constantine",
+    "es": "CS Constantine",
+    "fr": "CS Constantine",
+    "it": "CS Constantine",
+    "pt": "CS Constantine",
+    "ar": "شباب قسنطينة"
+   },
+   "kickoffUtc": "2026-12-30T19:00:00Z",
+   "broadcasts": {
+    "DZ": [
+     "ENTV"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
+   ]
+  },
+  {
    "id": "football-20261230-coventry-city-brentford",
    "sport": "football",
    "competitionId": "premier",
@@ -3416,6 +3464,17 @@
     "GT": [
      "FOX Sports",
      "TNT Sports"
+    ],
+    "CH": [
+     "SI Solocalcio"
+    ],
+    "KW": [
+     "beIN Sports MENA 7",
+     "TOD TV"
+    ],
+    "BH": [
+     "beIN Sports MENA 7",
+     "TOD TV"
     ]
    },
    "sources": [
@@ -3628,6 +3687,14 @@
     "GT": [
      "FOX Sports",
      "TNT Sports"
+    ],
+    "KW": [
+     "beIN Sports MENA 6",
+     "TOD TV"
+    ],
+    "BH": [
+     "beIN Sports MENA 6",
+     "TOD TV"
     ]
    },
    "sources": [
@@ -3856,6 +3923,14 @@
     "GT": [
      "FOX Sports",
      "TNT Sports"
+    ],
+    "KW": [
+     "beIN Sports MENA 1",
+     "TOD TV"
+    ],
+    "BH": [
+     "beIN Sports MENA 1",
+     "TOD TV"
     ]
    },
    "sources": [
@@ -4072,6 +4147,14 @@
     "GT": [
      "FOX Sports",
      "TNT Sports"
+    ],
+    "KW": [
+     "beIN Sports MENA 4",
+     "TOD TV"
+    ],
+    "BH": [
+     "beIN Sports MENA 4",
+     "TOD TV"
     ]
    },
    "sources": [
@@ -4286,6 +4369,14 @@
     "GT": [
      "FOX Sports",
      "TNT Sports"
+    ],
+    "KW": [
+     "beIN Sports MENA 5",
+     "TOD TV"
+    ],
+    "BH": [
+     "beIN Sports MENA 5",
+     "TOD TV"
     ]
    },
    "sources": [
@@ -4480,6 +4571,54 @@
    },
    "sources": [
     "euroleague.net"
+   ]
+  },
+  {
+   "id": "football-20261230-rangers-dundee-fc",
+   "sport": "football",
+   "competitionId": "scot_prem",
+   "tier": "regional",
+   "competition": {
+    "tr": "İskoçya Premiership",
+    "en": "Scottish Premiership",
+    "de": "Scottish Premiership",
+    "es": "Premiership de Escocia",
+    "fr": "Championnat ecossais",
+    "it": "Premiership scozzese",
+    "pt": "Premiership Escocesa",
+    "ar": "الدوري الاسكتلندي الممتاز"
+   },
+   "home": "Rangers",
+   "away": "Dundee FC",
+   "homeNames": {
+    "tr": "Rangers",
+    "en": "Rangers",
+    "de": "Rangers",
+    "es": "Rangers",
+    "fr": "Rangers",
+    "it": "Rangers",
+    "pt": "Rangers",
+    "ar": "رينجرز"
+   },
+   "awayNames": {
+    "tr": "Dundee FC",
+    "en": "Dundee FC",
+    "de": "Dundee FC",
+    "es": "Dundee FC",
+    "fr": "Dundee FC",
+    "it": "Dundee FC",
+    "pt": "Dundee FC",
+    "ar": "دندي إف سي"
+   },
+   "kickoffUtc": "2026-12-30T19:45:00Z",
+   "broadcasts": {
+    "BR": [
+     "Canal GoLBrasil YouTube"
+    ]
+   },
+   "sources": [
+    "fotmob",
+    "kooora"
    ]
   },
   {
@@ -4798,6 +4937,14 @@
     "GT": [
      "FOX Sports",
      "TNT Sports"
+    ],
+    "KW": [
+     "beIN Sports MENA 2",
+     "TOD TV"
+    ],
+    "BH": [
+     "beIN Sports MENA 2",
+     "TOD TV"
     ]
    },
    "sources": [
@@ -5007,6 +5154,14 @@
     "GT": [
      "FOX Sports",
      "TNT Sports"
+    ],
+    "KW": [
+     "beIN Sports MENA 3",
+     "TOD TV"
+    ],
+    "BH": [
+     "beIN Sports MENA 3",
+     "TOD TV"
     ]
    },
    "sources": [
