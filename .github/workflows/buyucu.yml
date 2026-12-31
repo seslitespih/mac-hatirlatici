@@ -1,0 +1,85 @@
+name: Büyücü Sensin iPhone
+on:
+  push:
+    branches: [buyucu-sensin]
+permissions:
+  contents: read
+jobs:
+  dene:
+    runs-on: macos-latest
+    strategy:
+      fail-fast: false
+      matrix: {grup: [bir, iki]}
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: maxim-lobanov/setup-xcode@v1
+        with: {xcode-version: latest-stable}
+      - uses: actions/setup-node@v4
+        with: {node-version: '22'}
+      - run: bash kitaplik.sh
+      - run: brew install xcodegen && xcodegen generate
+      - name: Sanal iPhone icin derle
+        run: |
+          set -o pipefail
+          xcodebuild build -project BuyucuSensin.xcodeproj -scheme BuyucuSensin -configuration Debug -sdk iphonesimulator \
+            -destination 'generic/platform=iOS Simulator' -derivedDataPath build CODE_SIGNING_ALLOWED=NO 2>&1 | tee /tmp/x.log | tail -5 || (grep -E "error:" /tmp/x.log | head -30; exit 1)
+      - run: bash dene.sh ${{ matrix.grup }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: 'resimler-${{ matrix.grup }}', path: cikti, retention-days: 7}
+  yukle:
+    if: contains(github.event.head_commit.message, '[yukle]') || contains(github.event.head_commit.message, '[imza]')
+    needs: dene
+    runs-on: macos-latest
+    timeout-minutes: 60
+    env: {KIMLIK: com.buyucusensin.app, ANAHTAR: 4V8WB44R99, YAYIN: c62db938-88be-40a4-94d5-0542ba1512ff, TAKIM: HJ55A5P4J8}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: maxim-lobanov/setup-xcode@v1
+        with: {xcode-version: latest-stable}
+      - uses: actions/setup-node@v4
+        with: {node-version: '22'}
+      - name: Uygulama kaydi var mi
+        if: contains(github.event.head_commit.message, '[yukle]')
+        env: {ASC_PRIVATE_KEY: '${{ secrets.ASC_PRIVATE_KEY }}'}
+        run: |
+          python3 -m venv /tmp/v && /tmp/v/bin/pip -q install pyjwt cryptography
+          /tmp/v/bin/python testflight.py kontrol
+      - run: bash kitaplik.sh
+      - run: brew install xcodegen && xcodegen generate
+      - name: Apple anahtari
+        env: {ASC_PRIVATE_KEY: '${{ secrets.ASC_PRIVATE_KEY }}'}
+        run: |
+          mkdir -p ~/.appstoreconnect/private_keys
+          printf '%s' "$ASC_PRIVATE_KEY" > ~/.appstoreconnect/private_keys/AuthKey_$ANAHTAR.p8
+          chmod 600 ~/.appstoreconnect/private_keys/AuthKey_$ANAHTAR.p8
+      - name: Imza dosyalari
+        env:
+          APP_STORE_CONNECT_KEY_IDENTIFIER: 4V8WB44R99
+          APP_STORE_CONNECT_ISSUER_ID: c62db938-88be-40a4-94d5-0542ba1512ff
+          APP_STORE_CONNECT_PRIVATE_KEY: ${{ secrets.ASC_PRIVATE_KEY }}
+          CERTIFICATE_PRIVATE_KEY: ${{ secrets.IOS_DIST_KEY }}
+        run: |
+          pip3 install codemagic-cli-tools -q --break-system-packages || pip3 install codemagic-cli-tools -q --user
+          keychain initialize
+          app-store-connect fetch-signing-files $KIMLIK --type IOS_APP_STORE --strict-match-identifier --create
+          keychain add-certificates
+          xcode-project use-profiles --project BuyucuSensin.xcodeproj
+      - name: Paketle
+        run: |
+          set -o pipefail
+          xcodebuild archive -project BuyucuSensin.xcodeproj -scheme BuyucuSensin -configuration Release -sdk iphoneos \
+            -destination 'generic/platform=iOS' -archivePath "$RUNNER_TEMP/bs.xcarchive" CURRENT_PROJECT_VERSION=${{ github.run_number }} 2>&1 | tee /tmp/x.log | tail -5 || (grep -E "error:" /tmp/x.log | head -30; exit 1)
+          xcodebuild -exportArchive -archivePath "$RUNNER_TEMP/bs.xcarchive" -exportPath "$RUNNER_TEMP/ipa" -exportOptionsPlist ~/export_options.plist | tail -5
+          ls -l "$RUNNER_TEMP/ipa"
+      - name: TestFlight'a yukle
+        if: contains(github.event.head_commit.message, '[yukle]')
+        run: xcrun altool --upload-app --type ios --file "$(find "$RUNNER_TEMP/ipa" -name '*.ipa' | head -1)" --apiKey "$ANAHTAR" --apiIssuer "$YAYIN"
+      - name: Deneyiciye ac
+        if: contains(github.event.head_commit.message, '[yukle]')
+        env: {ASC_PRIVATE_KEY: '${{ secrets.ASC_PRIVATE_KEY }}'}
+        run: /tmp/v/bin/python testflight.py ac ${{ github.run_number }}
+      - name: Temizle
+        if: always()
+        run: keychain delete 2>/dev/null || true; rm -rf ~/.appstoreconnect

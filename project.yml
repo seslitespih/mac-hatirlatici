@@ -1,0 +1,47 @@
+name: BuyucuSensin
+options:
+  bundleIdPrefix: com.buyucusensin
+  developmentLanguage: en
+  deploymentTarget:
+    iOS: "16.4"
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "1.0.0"
+    CURRENT_PROJECT_VERSION: "1"
+targets:
+  BuyucuSensin:
+    type: application
+    platform: iOS
+    sources:
+      - path: Uygulama
+      - path: Web
+        type: folder
+        buildPhase: resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.buyucusensin.app
+        PRODUCT_NAME: BuyucuSensin
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        TARGETED_DEVICE_FAMILY: "1"
+        GENERATE_INFOPLIST_FILE: NO
+    info:
+      path: Uygulama/Info.plist
+      properties:
+        CFBundleDisplayName: Büyücü Sensin
+        CFBundleShortVersionString: "$(MARKETING_VERSION)"
+        CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
+        CFBundleDevelopmentRegion: en
+        CFBundleLocalizations: [en, tr]
+        LSRequiresIPhoneOS: true
+        ITSAppUsesNonExemptEncryption: false
+        NSCameraUsageDescription: Havada çizdiğin büyü işaretlerini görmek için kamera kullanılır. Görüntün telefondan çıkmaz, kaydedilmez.
+        NSMicrophoneUsageDescription: Söylediğin büyü sözlerini tanımak için mikrofon kullanılır. Sesin telefondan çıkmaz, kaydedilmez.
+        UILaunchScreen:
+          UIColorName: Zemin
+        UIStatusBarHidden: true
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: false
+        UIViewControllerBasedStatusBarAppearance: true
+        UIRequiresFullScreen: true
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
