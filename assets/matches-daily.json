@@ -1,14 +1,14 @@
 {
- "generated_at": "2027-01-02T02:00:30.000Z",
+ "generated_at": "2027-01-02T10:59:17.000Z",
  "date": "2027-01-02",
  "model": "user-provided",
  "stats": {
-  "total": 68,
-  "withChannel": 68,
+  "total": 71,
+  "withChannel": 71,
   "bySport": {
    "basketball": 21,
    "volleyball": 5,
-   "football": 42
+   "football": 45
   },
   "warnings": 0,
   "searches": 0
@@ -2283,6 +2283,14 @@
     "GT": [
      "FOX Sports",
      "TNT Sports"
+    ],
+    "KW": [
+     "beIN Sports MENA 1",
+     "TOD TV"
+    ],
+    "BH": [
+     "beIN Sports MENA 1",
+     "TOD TV"
     ]
    },
    "sources": [
@@ -2555,6 +2563,12 @@
     ],
     "ML": [
      "Canal+"
+    ],
+    "KW": [
+     "beIN Sports MENA 3"
+    ],
+    "BH": [
+     "beIN Sports MENA 3"
     ]
    },
    "sources": [
@@ -2640,6 +2654,205 @@
    },
    "sources": [
     "fotmob"
+   ]
+  },
+  {
+   "id": "football-20270102-mb-rouissat-mc-oran",
+   "sport": "football",
+   "competitionId": "alg_l1",
+   "tier": "regional",
+   "competition": {
+    "tr": "Cezayir Ligue 1",
+    "en": "Algerian Ligue 1",
+    "de": "Algerische Ligue 1",
+    "es": "Liga de Argelia",
+    "fr": "Ligue 1 Mobilis",
+    "it": "Ligue 1 algerina",
+    "pt": "Liga Argelina",
+    "ar": "الرابطة الجزائرية المحترفة الأولى"
+   },
+   "home": "MB Rouissat",
+   "away": "MC Oran",
+   "homeNames": {
+    "tr": "MB Rouissat",
+    "en": "MB Rouissat",
+    "de": "MB Rouissat",
+    "es": "MB Rouissat",
+    "fr": "MB Rouissat",
+    "it": "MB Rouissat",
+    "pt": "MB Rouissat",
+    "ar": "مستقبل بلدية الرويسات"
+   },
+   "awayNames": {
+    "tr": "MC Oran",
+    "en": "MC Oran",
+    "de": "MC Oran",
+    "es": "MC Oran",
+    "fr": "MC Oran",
+    "it": "MC Oran",
+    "pt": "MC Oran",
+    "ar": "مولودية وهران"
+   },
+   "kickoffUtc": "2027-01-02T13:00:00Z",
+   "broadcasts": {
+    "DZ": [
+     "ENTV"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
+   ]
+  },
+  {
+   "id": "football-20270102-us-biskra-olympique-akbou",
+   "sport": "football",
+   "competitionId": "alg_l1",
+   "tier": "regional",
+   "competition": {
+    "tr": "Cezayir Ligue 1",
+    "en": "Algerian Ligue 1",
+    "de": "Algerische Ligue 1",
+    "es": "Liga de Argelia",
+    "fr": "Ligue 1 Mobilis",
+    "it": "Ligue 1 algerina",
+    "pt": "Liga Argelina",
+    "ar": "الرابطة الجزائرية المحترفة الأولى"
+   },
+   "home": "US Biskra",
+   "away": "Olympique Akbou",
+   "homeNames": {
+    "tr": "US Biskra",
+    "en": "US Biskra",
+    "de": "US Biskra",
+    "es": "US Biskra",
+    "fr": "US Biskra",
+    "it": "US Biskra",
+    "pt": "US Biskra",
+    "ar": "اتحاد بسكرة"
+   },
+   "awayNames": {
+    "tr": "Olympique Akbou",
+    "en": "Olympique Akbou",
+    "de": "Olympique Akbou",
+    "es": "Olympique Akbou",
+    "fr": "Olympique Akbou",
+    "it": "Olympique Akbou",
+    "pt": "Olympique Akbou",
+    "ar": "أولمبي أقبو"
+   },
+   "kickoffUtc": "2027-01-02T13:00:00Z",
+   "broadcasts": {
+    "DZ": [
+     "ENTV"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
+   ]
+  },
+  {
+   "id": "football-20270102-al-faisaly-al-riyadh",
+   "sport": "football",
+   "competitionId": "saudi_pl",
+   "tier": "global",
+   "competition": {
+    "tr": "Suudi Pro Lig",
+    "en": "Saudi Pro League",
+    "de": "Saudi Pro League",
+    "es": "Liga Profesional Saudí",
+    "fr": "Saudi Pro League",
+    "it": "Saudi Pro League",
+    "pt": "Liga Saudita",
+    "ar": "دوري روشن السعودي"
+   },
+   "home": "Al-Faisaly",
+   "away": "Al Riyadh",
+   "homeNames": {
+    "tr": "Al-Faisaly",
+    "en": "Al-Faisaly",
+    "de": "Al-Faisaly",
+    "es": "Al-Faisaly",
+    "fr": "Al-Faisaly",
+    "it": "Al-Faisaly",
+    "pt": "Al-Faisaly",
+    "ar": "الفيصلي"
+   },
+   "awayNames": {
+    "tr": "Al-Riyadh",
+    "en": "Al-Riyadh",
+    "de": "Al-Riyadh",
+    "es": "Al-Riyadh",
+    "fr": "Al-Riyadh",
+    "it": "Al-Riyadh",
+    "pt": "Al-Riyadh",
+    "ar": "الرياض"
+   },
+   "kickoffUtc": "2027-01-02T13:30:00Z",
+   "broadcasts": {
+    "SA": [
+     "Thmanyah"
+    ],
+    "QA": [
+     "Thmanyah"
+    ],
+    "AE": [
+     "Thmanyah"
+    ],
+    "EG": [
+     "Thmanyah"
+    ],
+    "MA": [
+     "Thmanyah"
+    ],
+    "DZ": [
+     "Thmanyah"
+    ],
+    "TN": [
+     "Thmanyah"
+    ],
+    "IQ": [
+     "Thmanyah"
+    ],
+    "JO": [
+     "Thmanyah"
+    ],
+    "OM": [
+     "Thmanyah"
+    ],
+    "LY": [
+     "Thmanyah"
+    ],
+    "KW": [
+     "Thmanyah"
+    ],
+    "BH": [
+     "Thmanyah"
+    ],
+    "TR": [
+     "HT Spor",
+     "S Sport Plus"
+    ],
+    "DE": [
+     "DAZN"
+    ],
+    "AT": [
+     "DAZN"
+    ],
+    "CH": [
+     "DAZN"
+    ],
+    "FR": [
+     "DAZN"
+    ],
+    "US": [
+     "Fox Sports"
+    ]
+   },
+   "sources": [
+    "kooora",
+    "goal.com"
    ]
   },
   {
@@ -3126,6 +3339,42 @@
     ],
     "US": [
      "Fox Sports"
+    ],
+    "QA": [
+     "Thmanyah"
+    ],
+    "AE": [
+     "Thmanyah"
+    ],
+    "EG": [
+     "Thmanyah"
+    ],
+    "MA": [
+     "Thmanyah"
+    ],
+    "DZ": [
+     "Thmanyah"
+    ],
+    "TN": [
+     "Thmanyah"
+    ],
+    "IQ": [
+     "Thmanyah"
+    ],
+    "JO": [
+     "Thmanyah"
+    ],
+    "OM": [
+     "Thmanyah"
+    ],
+    "LY": [
+     "Thmanyah"
+    ],
+    "KW": [
+     "Thmanyah"
+    ],
+    "BH": [
+     "Thmanyah"
     ]
    },
    "sources": [
@@ -3352,6 +3601,14 @@
     "GT": [
      "FOX Sports",
      "TNT Sports"
+    ],
+    "KW": [
+     "beIN Sports MENA 1",
+     "TOD TV"
+    ],
+    "BH": [
+     "beIN Sports MENA 1",
+     "TOD TV"
     ]
    },
    "sources": [
@@ -3556,6 +3813,14 @@
     "GT": [
      "FOX Sports",
      "TNT Sports"
+    ],
+    "KW": [
+     "beIN Sports MENA 4",
+     "TOD TV"
+    ],
+    "BH": [
+     "beIN Sports MENA 4",
+     "TOD TV"
     ]
    },
    "sources": [
@@ -3771,6 +4036,14 @@
     "GT": [
      "FOX Sports",
      "TNT Sports"
+    ],
+    "KW": [
+     "beIN Sports MENA 2",
+     "TOD TV"
+    ],
+    "BH": [
+     "beIN Sports MENA 2",
+     "TOD TV"
     ]
    },
    "sources": [
@@ -3975,6 +4248,14 @@
     "GT": [
      "FOX Sports",
      "TNT Sports"
+    ],
+    "KW": [
+     "beIN Sports MENA 6",
+     "TOD TV"
+    ],
+    "BH": [
+     "beIN Sports MENA 6",
+     "TOD TV"
     ]
    },
    "sources": [
@@ -4172,6 +4453,14 @@
     "GT": [
      "FOX Sports",
      "TNT Sports"
+    ],
+    "KW": [
+     "beIN Sports MENA 5",
+     "TOD TV"
+    ],
+    "BH": [
+     "beIN Sports MENA 5",
+     "TOD TV"
     ]
    },
    "sources": [
@@ -4588,6 +4877,12 @@
     ],
     "ML": [
      "Canal+"
+    ],
+    "KW": [
+     "beIN Sports MENA 3"
+    ],
+    "BH": [
+     "beIN Sports MENA 3"
     ]
    },
    "sources": [
@@ -4871,6 +5166,12 @@
     ],
     "ML": [
      "Canal+"
+    ],
+    "KW": [
+     "beIN Sports MENA 8"
+    ],
+    "BH": [
+     "beIN Sports MENA 8"
     ]
    },
    "sources": [
@@ -5136,6 +5437,42 @@
     "SA": [
      "Thmanyah",
      "STC TV"
+    ],
+    "QA": [
+     "Thmanyah"
+    ],
+    "AE": [
+     "Thmanyah"
+    ],
+    "EG": [
+     "Thmanyah"
+    ],
+    "MA": [
+     "Thmanyah"
+    ],
+    "DZ": [
+     "Thmanyah"
+    ],
+    "TN": [
+     "Thmanyah"
+    ],
+    "IQ": [
+     "Thmanyah"
+    ],
+    "JO": [
+     "Thmanyah"
+    ],
+    "OM": [
+     "Thmanyah"
+    ],
+    "LY": [
+     "Thmanyah"
+    ],
+    "KW": [
+     "Thmanyah"
+    ],
+    "BH": [
+     "Thmanyah"
     ]
    },
    "sources": [
@@ -5570,6 +5907,14 @@
     "GT": [
      "FOX Sports",
      "TNT Sports"
+    ],
+    "KW": [
+     "beIN Sports MENA 1",
+     "TOD TV"
+    ],
+    "BH": [
+     "beIN Sports MENA 1",
+     "TOD TV"
     ]
    },
    "sources": [
@@ -5782,6 +6127,12 @@
     ],
     "ML": [
      "Canal+"
+    ],
+    "KW": [
+     "beIN Sports MENA 3"
+    ],
+    "BH": [
+     "beIN Sports MENA 3"
     ]
    },
    "sources": [
@@ -5961,6 +6312,45 @@
    "broadcasts": {
     "FR": [
      "beIN Sports MAX 7 (FR)"
+    ],
+    "SA": [
+     "beIN Sports MAX 7"
+    ],
+    "QA": [
+     "beIN Sports MAX 7"
+    ],
+    "AE": [
+     "beIN Sports MAX 7"
+    ],
+    "EG": [
+     "beIN Sports MAX 7"
+    ],
+    "MA": [
+     "beIN Sports MAX 7"
+    ],
+    "DZ": [
+     "beIN Sports MAX 7"
+    ],
+    "TN": [
+     "beIN Sports MAX 7"
+    ],
+    "IQ": [
+     "beIN Sports MAX 7"
+    ],
+    "JO": [
+     "beIN Sports MAX 7"
+    ],
+    "OM": [
+     "beIN Sports MAX 7"
+    ],
+    "LY": [
+     "beIN Sports MAX 7"
+    ],
+    "KW": [
+     "beIN Sports MAX 7"
+    ],
+    "BH": [
+     "beIN Sports MAX 7"
     ]
    },
    "sources": [
@@ -6058,6 +6448,45 @@
    "broadcasts": {
     "FR": [
      "beIN Sports MAX 8 (FR)"
+    ],
+    "SA": [
+     "beIN Sports MAX 8"
+    ],
+    "QA": [
+     "beIN Sports MAX 8"
+    ],
+    "AE": [
+     "beIN Sports MAX 8"
+    ],
+    "EG": [
+     "beIN Sports MAX 8"
+    ],
+    "MA": [
+     "beIN Sports MAX 8"
+    ],
+    "DZ": [
+     "beIN Sports MAX 8"
+    ],
+    "TN": [
+     "beIN Sports MAX 8"
+    ],
+    "IQ": [
+     "beIN Sports MAX 8"
+    ],
+    "JO": [
+     "beIN Sports MAX 8"
+    ],
+    "OM": [
+     "beIN Sports MAX 8"
+    ],
+    "LY": [
+     "beIN Sports MAX 8"
+    ],
+    "KW": [
+     "beIN Sports MAX 8"
+    ],
+    "BH": [
+     "beIN Sports MAX 8"
     ]
    },
    "sources": [
@@ -6105,6 +6534,45 @@
    "broadcasts": {
     "FR": [
      "beIN Sports MAX 6 (FR)"
+    ],
+    "SA": [
+     "beIN Sports MAX 6"
+    ],
+    "QA": [
+     "beIN Sports MAX 6"
+    ],
+    "AE": [
+     "beIN Sports MAX 6"
+    ],
+    "EG": [
+     "beIN Sports MAX 6"
+    ],
+    "MA": [
+     "beIN Sports MAX 6"
+    ],
+    "DZ": [
+     "beIN Sports MAX 6"
+    ],
+    "TN": [
+     "beIN Sports MAX 6"
+    ],
+    "IQ": [
+     "beIN Sports MAX 6"
+    ],
+    "JO": [
+     "beIN Sports MAX 6"
+    ],
+    "OM": [
+     "beIN Sports MAX 6"
+    ],
+    "LY": [
+     "beIN Sports MAX 6"
+    ],
+    "KW": [
+     "beIN Sports MAX 6"
+    ],
+    "BH": [
+     "beIN Sports MAX 6"
     ]
    },
    "sources": [
@@ -6152,6 +6620,45 @@
    "broadcasts": {
     "FR": [
      "beIN Sports MAX 4 (FR)"
+    ],
+    "SA": [
+     "beIN Sports MAX 4"
+    ],
+    "QA": [
+     "beIN Sports MAX 4"
+    ],
+    "AE": [
+     "beIN Sports MAX 4"
+    ],
+    "EG": [
+     "beIN Sports MAX 4"
+    ],
+    "MA": [
+     "beIN Sports MAX 4"
+    ],
+    "DZ": [
+     "beIN Sports MAX 4"
+    ],
+    "TN": [
+     "beIN Sports MAX 4"
+    ],
+    "IQ": [
+     "beIN Sports MAX 4"
+    ],
+    "JO": [
+     "beIN Sports MAX 4"
+    ],
+    "OM": [
+     "beIN Sports MAX 4"
+    ],
+    "LY": [
+     "beIN Sports MAX 4"
+    ],
+    "KW": [
+     "beIN Sports MAX 4"
+    ],
+    "BH": [
+     "beIN Sports MAX 4"
     ]
    },
    "sources": [
@@ -6199,6 +6706,45 @@
    "broadcasts": {
     "FR": [
      "beIN Sports MAX 5 (FR)"
+    ],
+    "SA": [
+     "beIN Sports MAX 5"
+    ],
+    "QA": [
+     "beIN Sports MAX 5"
+    ],
+    "AE": [
+     "beIN Sports MAX 5"
+    ],
+    "EG": [
+     "beIN Sports MAX 5"
+    ],
+    "MA": [
+     "beIN Sports MAX 5"
+    ],
+    "DZ": [
+     "beIN Sports MAX 5"
+    ],
+    "TN": [
+     "beIN Sports MAX 5"
+    ],
+    "IQ": [
+     "beIN Sports MAX 5"
+    ],
+    "JO": [
+     "beIN Sports MAX 5"
+    ],
+    "OM": [
+     "beIN Sports MAX 5"
+    ],
+    "LY": [
+     "beIN Sports MAX 5"
+    ],
+    "KW": [
+     "beIN Sports MAX 5"
+    ],
+    "BH": [
+     "beIN Sports MAX 5"
     ]
    },
    "sources": [
@@ -6926,6 +7472,14 @@
     ],
     "ML": [
      "Canal+"
+    ],
+    "KW": [
+     "beIN Sports MENA 2",
+     "TOD TV"
+    ],
+    "BH": [
+     "beIN Sports MENA 2",
+     "TOD TV"
     ]
    },
    "sources": [
@@ -7128,6 +7682,14 @@
     ],
     "ML": [
      "Canal+"
+    ],
+    "KW": [
+     "beIN Sports MENA 4",
+     "TOD TV"
+    ],
+    "BH": [
+     "beIN Sports MENA 4",
+     "TOD TV"
     ]
    },
    "sources": [
@@ -7294,6 +7856,14 @@
     ],
     "ML": [
      "Canal+"
+    ],
+    "KW": [
+     "beIN Sports MENA 5",
+     "TOD TV"
+    ],
+    "BH": [
+     "beIN Sports MENA 5",
+     "TOD TV"
     ]
    },
    "sources": [
@@ -7467,6 +8037,14 @@
     ],
     "ML": [
      "Canal+"
+    ],
+    "KW": [
+     "beIN Sports MENA 6",
+     "TOD TV"
+    ],
+    "BH": [
+     "beIN Sports MENA 6",
+     "TOD TV"
     ]
    },
    "sources": [
@@ -7686,6 +8264,14 @@
     ],
     "ML": [
      "Canal+"
+    ],
+    "KW": [
+     "beIN Sports MENA 1",
+     "TOD TV"
+    ],
+    "BH": [
+     "beIN Sports MENA 1",
+     "TOD TV"
     ]
    },
    "sources": [
@@ -7982,6 +8568,45 @@
      "DSports",
      "DGO",
      "Paramount+"
+    ],
+    "SA": [
+     "beIN Sports MAX 4"
+    ],
+    "QA": [
+     "beIN Sports MAX 4"
+    ],
+    "AE": [
+     "beIN Sports MAX 4"
+    ],
+    "EG": [
+     "beIN Sports MAX 4"
+    ],
+    "MA": [
+     "beIN Sports MAX 4"
+    ],
+    "DZ": [
+     "beIN Sports MAX 4"
+    ],
+    "TN": [
+     "beIN Sports MAX 4"
+    ],
+    "IQ": [
+     "beIN Sports MAX 4"
+    ],
+    "JO": [
+     "beIN Sports MAX 4"
+    ],
+    "OM": [
+     "beIN Sports MAX 4"
+    ],
+    "LY": [
+     "beIN Sports MAX 4"
+    ],
+    "KW": [
+     "beIN Sports MAX 4"
+    ],
+    "BH": [
+     "beIN Sports MAX 4"
     ]
    },
    "sources": [
